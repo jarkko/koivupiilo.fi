@@ -1,0 +1,102 @@
+[
+  {
+    "lang": "fi",
+    "width": 390,
+    "privacy": {
+      "path": "/tietosuoja/",
+      "counters": 0,
+      "resources": 0,
+      "overflow": false,
+      "controller": "Rekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026."
+    },
+    "languageRoundTrip": true,
+    "otherLanguage": "/en/privacy/",
+    "focus": {
+      "label": "Siirry sisältöön",
+      "visible": true,
+      "outline": "solid"
+    },
+    "company": {
+      "path": "/yritys/",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "screenshot": "docs/design/reviews/evidence/96688bc6/live-privacy-fi-390.png"
+  },
+  {
+    "lang": "fi",
+    "width": 1440,
+    "privacy": {
+      "path": "/tietosuoja/",
+      "counters": 0,
+      "resources": 0,
+      "overflow": false,
+      "controller": "Rekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026."
+    },
+    "languageRoundTrip": true,
+    "otherLanguage": "/en/privacy/",
+    "focus": {
+      "label": "Siirry sisältöön",
+      "visible": true,
+      "outline": "solid"
+    },
+    "company": {
+      "path": "/yritys/",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "screenshot": "docs/design/reviews/evidence/96688bc6/live-privacy-fi-1440.png"
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "privacy": {
+      "path": "/en/privacy/",
+      "counters": 0,
+      "resources": 0,
+      "overflow": false,
+      "controller": "Controller\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026."
+    },
+    "languageRoundTrip": true,
+    "otherLanguage": "/tietosuoja/",
+    "focus": {
+      "label": "Skip to content",
+      "visible": true,
+      "outline": "solid"
+    },
+    "company": {
+      "path": "/en/company/",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "screenshot": "docs/design/reviews/evidence/96688bc6/live-privacy-en-390.png"
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "privacy": {
+      "path": "/en/privacy/",
+      "counters": 0,
+      "resources": 0,
+      "overflow": false,
+      "controller": "Controller\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026."
+    },
+    "languageRoundTrip": true,
+    "otherLanguage": "/tietosuoja/",
+    "focus": {
+      "label": "Skip to content",
+      "visible": true,
+      "outline": "solid"
+    },
+    "company": {
+      "path": "/en/company/",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "screenshot": "docs/design/reviews/evidence/96688bc6/live-privacy-en-1440.png"
+  }
+]
