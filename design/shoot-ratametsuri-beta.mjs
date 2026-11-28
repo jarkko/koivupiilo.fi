@@ -2,7 +2,7 @@
 // Usage: BRIDGETOWN_ENV=production bundle exec rake deploy && node design/shoot-ratametsuri-beta.mjs [label]
 //
 // Serves output/ locally; nothing leaves the machine. Matrix: fi/en x 390/768/1440 x light/dark, plus
-// large text (24 px default) at 390. Fails on horizontal overflow, console errors, requests to any other
+// large text (32 px default, as ds uses) at 390. Fails on horizontal overflow, console errors, requests to any other
 // origin, tap targets under 24 px, a robots meta other than noindex, the page in sitemap.xml, the
 // install link marker (data-beta-links-ready) disagreeing with the install links shown, and the install
 // card below the first 1440x900 screen.
@@ -99,7 +99,7 @@ for (const lang of ['fi', 'en'])
 await browser.close();
 
 // Large default text at phone width.
-const xl = await chromium.launchPersistentContext(fontDir(24), { executablePath: CHROME, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, reducedMotion: 'reduce' });
+const xl = await chromium.launchPersistentContext(fontDir(32), { executablePath: CHROME, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, reducedMotion: 'reduce' });
 for (const lang of ['fi', 'en']) {
   const p = await xl.newPage();
   const bad = await check(p);

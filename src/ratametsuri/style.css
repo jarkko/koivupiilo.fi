@@ -207,7 +207,6 @@ ol,ul{padding:0;list-style:none}
 /* The beta tester page (/ratametsuri/beta/, src/_layouts/ratametsuri-beta.erb): the same header,
    tokens and course line; the setup steps are the controls. Phone order is the DOM order: welcome,
    install, steps, help. Desktop: the steps along the course, install and help beside them. */
-.bp .mark a{text-decoration:none}
 .bp-main{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:1rem}
 .bp-main > *{margin-left:var(--g)}
 .bp-intro{margin-top:1.1rem}
@@ -235,7 +234,8 @@ kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--hair);border-b
 
 .bp-help{margin-top:1.5rem}
 .bp-help > p:not(.bp-mail){color:var(--muted);max-width:34rem}
-.bp-mail a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600;font-size:1.1875rem;color:var(--purple);text-decoration-thickness:1px}
+.bp-mail{overflow-wrap:anywhere}
+.bp-mail a{display:inline-block;max-width:100%;padding:.55rem 0;font-weight:600;font-size:1.1875rem;color:var(--purple);text-decoration-thickness:1px}
 .bp-mail a:hover{color:var(--purple-press)}
 
 @media (max-width:35.99rem){

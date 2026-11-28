@@ -10,7 +10,6 @@
   maker = site.data.ratametsuri[lang].maker_line
   install = site.data.ratametsuri.beta.install
   routes = site.data.routes.ratametsuri_beta
-  product = site.data.routes.ratametsuri[lang]
   privacy = site.data.routes.privacy[lang]
   origin = site.config.url
 
@@ -67,7 +66,7 @@
 <a class="skip" href="#main" data-ds-allow="tap-target: shown only while it has keyboard focus, so nobody taps it, and 44 px tall once shown"><%= t.skip_link %></a>
 <div class="course" id="course">
   <header class="top">
-    <p class="mark"><svg class="sym start" data-order="0" style="--fx:.5" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,4 26.39,22 5.61,22" transform="rotate(180 16 16)"/></svg><a href="<%= product %>">Ratametsuri</a></p>
+    <p class="mark"><svg class="sym start" data-order="0" style="--fx:.5" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,4 26.39,22 5.61,22" transform="rotate(180 16 16)"/></svg>Ratametsuri</p>
     <p class="state"><span class="pill"><svg class="dot" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg><%= t.pill %></span></p>
     <a class="lang" href="<%= routes[other] %>" lang="<%= other %>" hreflang="<%= other %>"><%= t.lang_link %></a>
   </header>
