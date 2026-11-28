@@ -1,0 +1,16 @@
+[
+  {
+    "route": "/ratametsuri/beta/",
+    "ready": true,
+    "noindex": true,
+    "inSitemap": false,
+    "installTestURL": true
+  },
+  {
+    "route": "/en/ratametsuri/beta/",
+    "ready": true,
+    "noindex": true,
+    "inSitemap": false,
+    "installTestURL": true
+  }
+]

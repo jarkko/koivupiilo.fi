@@ -31,7 +31,15 @@ Re-bound unchanged on 2026-11-24 to [critique `5b9534ad287eb70ffd653ad37f70131bc
 - **O-r3 (W0, J2 reference gap): Suitability information is split around the ask.** The Mac requirement precedes the field, but explicit language suitability is a later numbered feature on phone. Evidence and the CoolDock/Supaste/Wispr Flow comparisons live in the critique's second `short_of_references` point.
 - **O-r4 (W0, J3 reference gap): Phone readers can reach the invitation action before the detailed output qualifications.** The output block qualifies description editing and tested export scope after the form on phone, before it on desktop. Evidence and the Dave Cleaner/Mela/CleanShot X comparisons live in the critique's third `short_of_references` point. Consent bytes and the decided feature/platform claims remain fixed.
 
+### Ratametsuri beta guide, critique bc5730e7
+
+- **O-beta1 (W0, J1, source: critique `bc5730e76d4ce32fb1fc82743c9a0726923f3623acac32cd0d50668edbaca5da`, 2026-11-28):** An invited setter can follow four textual stops but has no visible tool/result checkpoint to compare with the app. The removal assessment keeps all current elements because each serves D28; the reference gap is recognition, especially compared with the live product page and the app-output mechanic in Flighty. Evidence and the full assessment live in the [independent critique](../../.ds/reviews/bc5730e76d4ce32fb1fc82743c9a0726923f3623acac32cd0d50668edbaca5da.critique.json), not here. Wording was outside this review's scope.
+
 ## Solutions
+
+### Candidate for O-beta1
+
+- **S-beta1 (O-beta1 → single 2x candidate):** One compact responsive annotated real-app still at the placement step, using authorised imagery and retaining the four-step structure. Proposed test target: halve a new tester's time to identify the placement tool and recognise a correctly placed control, without harming install/help findability. The strongest counter-argument is redundancy, screenshot maintenance and extra phone scrolling; reject it if useful detail cannot fit compactly or usability testing finds no benefit. No result, model change or publication permission is claimed. Source and evidence: the critique's `two_x` point above.
 
 <!-- Candidate solutions, each under the opportunity it serves. Several per opportunity; compare before building. -->
 
