@@ -1,0 +1,1025 @@
+{
+  "method": "Exact reversal using overflow-wrap:inherit; restores original computed break-word from body.",
+  "comparisons": [
+    {
+      "id": "fi-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "fi-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "fi-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "fi-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "fi-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "fi-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_tuotteet_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_studio_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_studio_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_studio_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_studio_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_studio_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_studio_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_valmennus_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_valmennus_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_valmennus_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_valmennus_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_valmennus_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_valmennus_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_yritys_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_yritys_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_yritys_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_yritys_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_yritys_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_yritys_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_tietosuoja_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "en-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "en-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "en-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "en-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "en-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "en-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_products_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_studio_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_studio_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_studio_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_studio_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_studio_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_studio_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_coaching_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_coaching_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_coaching_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_coaching_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_coaching_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_coaching_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    {
+      "id": "_en_company_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_company_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_company_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_company_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_company_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_company_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_privacy_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_404-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": false,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_ratametsuri_beta_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-320-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-320-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-390-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-390-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-1440-light-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    },
+    {
+      "id": "_en_ratametsuri_beta_-1440-dark-font16",
+      "geometryIdentical": true,
+      "pixelsIdentical": true,
+      "priorOverflow": 0,
+      "currentOverflow": 0,
+      "priorWorkWrap": []
+    }
+  ]
+}

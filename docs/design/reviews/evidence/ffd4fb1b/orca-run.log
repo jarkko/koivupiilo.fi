@@ -1,0 +1,25 @@
+file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:7
+function click(label){const ref=Object.keys(refs).find(k=>refs[k].name===label&&refs[k].role==='link');if(!ref)throw Error('missing label '+label);return call(['click','--page',page,'--element','@'+ref]);}
+                                                                                                                     ^
+
+Error: missing label English
+    at click (file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:7:118)
+    at file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:12:9
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.12.0
+file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:7
+function click(label){const ref=Object.keys(refs).find(k=>(refs[k].name===label||(label==='English'&&refs[k].name==='In English'))&&refs[k].role==='link');if(!ref)throw Error('missing label '+label);return call(['click','--page',page,'--element','@'+ref]);}
+                                                                                                                                                                         ^
+
+Error: missing label About studio
+    at click (file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:7:170)
+    at file:///Users/jarkko/orca/workspaces/koivupiilo.fi/umami-tracking/docs/design/reviews/evidence/ffd4fb1b/orca-journeys.mjs:15:23
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.12.0
+{"commands":81,"actions":22}

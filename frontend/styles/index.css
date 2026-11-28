@@ -443,11 +443,14 @@ main {
   padding-block-start: 0;
 }
 
+/* A flex item doesn't shrink below its longest word, so a long compound name (soft-hyphenated at
+   its seam in the copy) may still break anywhere rather than widen the page at large text. */
 .work-name {
   display: flex;
   align-items: center;
   min-height: var(--target);
   font-weight: var(--w-strong);
+  overflow-wrap: anywhere;
 }
 
 .work-name a {
@@ -662,8 +665,10 @@ main {
 .button {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   min-height: var(--sp-7);
-  padding-inline: var(--sp-5);
+  /* Capped in px: at large text the padding stops growing, so the label's longest word still fits a phone. */
+  padding-inline: min(var(--sp-5), 24px);
   background: var(--ink);
   color: var(--paper);
   border-radius: var(--radius);

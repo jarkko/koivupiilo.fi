@@ -81,9 +81,9 @@ fi:
       offers:
         - name: Lentopallo ja beach volley
           line: Seuroille, joukkueille ja pelaajille.
-        - name: Valmentajakoulutus
+        - name: "Valmentaja\u00ADkoulutus"
           line: Seurojen valmentajille.
-        - name: Esihenkilövalmennus
+        - name: "Esihenkilö\u00ADvalmennus"
           line: Vasta aloittaneille tiiminvetäjille.
       background_heading: Taustaa
       background:
