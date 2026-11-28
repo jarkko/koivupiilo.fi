@@ -61,6 +61,9 @@
 <link rel="stylesheet" href="/ratametsuri/style.css">
 <script>document.documentElement.classList.add("js")</script>
 <%= live_reload_dev_js %>
+<%# Site visit counts (the privacy page's "Evästeet ja kävijämäärät"): our own counter, cookieless, stores no IP.
+    data-domains keeps local and preview builds from counting; data-cfasync stops Rocket Loader rewriting it. %>
+<script defer src="https://umami.monitoring.koivupiilo.fi/script.js" data-website-id="ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7" data-domains="koivupiilo.fi" data-cfasync="false"></script>
 </head>
 <body class="bp">
 <a class="skip" href="#main" data-ds-allow="tap-target: shown only while it has keyboard focus, so nobody taps it, and 44 px tall once shown"><%= t.skip_link %></a>
