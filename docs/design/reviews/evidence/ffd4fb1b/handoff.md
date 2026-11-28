@@ -1,0 +1,11 @@
+# PR 16 UX review handoff
+
+**PASS, no findings.** Independent GPT reviewer of Claude implementation, source head `64dcb15fe2cc676cbefcb63e273f269a95cbc2e7`; UI hash `ffd4fb1bf6fc03670c1ac8f68a74e65565a7bb387ed950b73c3f41db5d85f260`. Task `task_0da0a2e8b42b`, dispatch `ctx_850c811bc87c`. Reviewer owns only review files; the coordinator owns push and the remaining PR gates.
+
+Production build, owned design gate and independent pinned visual comparison pass. Gate: **zero errors, 47 inherited warnings**, each listed in `gate-warnings.md`: 19 missing decision Supersedes fields, one missing model test-results warning, one accepted retrofit warning, 17 documented skip-link target warnings, nine existing manual contrast warnings. No budget, exception, baseline, content source or product code changed.
+
+All 204 configured route/width/theme/native-default cells have zero horizontal overflow, out-of-viewport text or header/footer link overlap. All 102 exact prior-inheritance default-size geometry comparisons match. Old CSS/copy reproduces 61 px coaching and 21 px Studio overflow at 320/default32; current rules remove both. Native zoom passes 48 cases; text spacing passes 16; keyboard/focus passes eight; legacy redirects pass 24. Orca records 22 link activations including all sixteen same-page language switches; 32 navigation frame strips preserve continuity.
+
+Selection retains one discretionary character in each of the two descriptive headings. The characters reach no title, metadata, structured data, URL, attribute, email address or subject; browser find matches the normal compounds. No system-clipboard sanitization, Finnish editorial, Safari, speech, physical-device or mail-client pass is claimed.
+
+The reviewer commits the defect verdict, executed steps and evidence on this branch without pushing, then verifies the committed files. `review-verify.json` records the final result. No critique is required for this routine fix. The coordinator's exact next action is to inspect the review commit, push it when appropriate and resume current-head PR gates; no reviewer blocker remains. The existing static servers remain with their original owner; the reviewer closes only the browser tab opened for this review.

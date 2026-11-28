@@ -1,0 +1,11 @@
+{
+  "head": "64dcb15fe2cc676cbefcb63e273f269a95cbc2e7",
+  "command": "BRIDGETOWN_ENV=production bundle exec rake deploy",
+  "exit_code": 0,
+  "result": "Bridgetown 2.0.3 production output generation completed; esbuild generated index.FWV7EXXZ.js and index.DDGI6WZU.css.",
+  "notices": [
+    "npm unknown user config 14.18",
+    "baseline-browser-mapping data over two months old",
+    "Browserslist caniuse-lite data 12 months old"
+  ]
+}
