@@ -1,0 +1,153 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "92ebf6a353b7089031ec2854464acdbaa5b7317c6af8f22bcac52549eff645cc",
+  "head_sha": "c59c5af49acc26de99c638277816a2fb65b1fcca",
+  "reviewer_run_id": "ctx_5e7cf72b965d / term_6133e3cd-c637-4f54-b119-d941bfefd362",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The changed header fits at 320/390/1440 with native defaults 16/32, both languages/themes. All six header links meet 44 px target minimums, and no logo/language overlap remains. System appearance, native links and existing content are preserved. Inherited extreme-size body overflow is recorded separately; no claim is made that all existing content is flawless.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/native-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/state-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "M2/W3 same-page language destinations pass 36 actual round trips. The bilingual 404 keeps recovery links. Header places and DOM focus order are preserved; no lifecycle, navigation destination, object or vocabulary change.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/route-journeys.json",
+        "docs/design/reviews/evidence/92ebf6a3/orca-journeys.json",
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The wordmark is legible at large text; the target-language link remains visible and operable. Existing navigation and current-page indication retain familiar structure. There is no destructive action or new error-recovery state.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/home-header-matrix.jpg",
+        "docs/design/reviews/evidence/92ebf6a3/state-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/native-keyboard.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Sixteen Orca keyboard/Enter walks and 24 native keyboard cases retain the skip link, home, four places, language sequence. Native focus rings remain visible and in bounds. Sixteen timed before/299.7–302.7-ms/after switches cover normal/reduced motion, both appearances/languages/default sizes, without a blank or wrong-language frame. Orca's embedded :focus-visible limitation is disclosed; native results establish focus visibility.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/orca-journeys.json",
+        "docs/design/reviews/evidence/92ebf6a3/native-keyboard.json",
+        "docs/design/reviews/evidence/92ebf6a3/state-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "156 native layout cases and 156 true Chrome page-zoom cases at every offered step from 100–200% have no changed-header clipping, overlap or lost control. Text contrast >=15.753:1; focus contrast >=5.351:1. Hover is outlined, the current place is filled, and the language link correctly does not claim the current page. Inherited combined 320/default-32 body overflow is unchanged. Safari, real devices and screen-reader speech are unclaimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/native-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/contrast.json",
+        "docs/design/reviews/evidence/92ebf6a3/state-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/native-keyboard.json"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "No theme toggle, visible UUID, third-party service, font, claim, client content or person image was added. Existing Finnish/English wording is unchanged and is not editorially assessed. Local test hosts make no production analytics event.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md",
+        "docs/design/reviews/evidence/92ebf6a3/native-report.json"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "fail",
+      "blocking": true,
+      "note": "Configured production build passes; design gate exits 0 with zero errors and 47 inherited warnings, all listed. Required visual comparison exits 1: /404.html desktop dark fi_FI and en_GB differ by 1740 pixels (0.104%, above 0.1%). F1 blocks this unexplained desktop spacing change. No baseline, budget or exception was modified; no new full Lighthouse run is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/build.log",
+        "docs/design/reviews/evidence/92ebf6a3/gate.json",
+        "docs/design/reviews/evidence/92ebf6a3/gate-warnings.md",
+        "docs/design/reviews/evidence/92ebf6a3/visual.json",
+        "docs/design/reviews/evidence/92ebf6a3/desktop-spacing-regression.jpg"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "fail",
+      "blocking": true,
+      "note": "The phone F1 fix works, but the dispatch and implementation commit explicitly require unchanged desktop spacing. Exact previous/current comparisons show all four desktop place links moved 8 px left at default 16 and 16 px at default 32. Brand, language link, target sizes and main-content start remain identical. Restore the previous desktop gap without losing phone wrapping.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/native-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/desktop-spacing-regression.jpg",
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing wordmark, Hanken type, system themes, colours and lenticel state treatment remain consistent. Phone wrapping addresses the approved accessibility defect. The unintended desktop gap is tracked under F1, plan-conformance and baseline rather than treated as an approved design change.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/home-header-matrix.jpg",
+        "docs/design/reviews/evidence/92ebf6a3/hover-fi-light-font16.png",
+        "docs/design/reviews/evidence/92ebf6a3/native-focus-en-dark-font32.png",
+        "docs/design/reviews/evidence/92ebf6a3/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "fail",
+      "blocking": true,
+      "note": "The visual difference is confined to the four shifted desktop navigation links. Two mandatory 404 dark cells exceed the approved tolerance. No baseline changes are approved while the verdict fails; fix desktop spacing and request a new hash-bound review.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/visual.json",
+        "docs/design/reviews/evidence/92ebf6a3/desktop-spacing-regression.jpg",
+        "docs/design/reviews/evidence/92ebf6a3/visual-404-desktop-dark-fi-FI.diff.png",
+        "docs/design/reviews/evidence/92ebf6a3/visual-404-desktop-dark-en-GB.diff.png"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "rubric": "baseline",
+      "walk": "W0",
+      "message": "The desktop-preserving header fix moves all four place links left by 8 px at default font 16 (16 px at font 32) while the wordmark and language link stay fixed. The mandatory visual comparison fails /404.html desktop/dark in fi_FI and en_GB: 1740 changed pixels, 0.104% against the 0.1% limit. Restore the previous desktop spacing by accounting for the parent header gap versus the former list gap, while retaining the successful phone wrapping. This is a new desktop regression, separate from the resolved prior F1 phone overlap.",
+      "evidence": [
+        "docs/design/reviews/evidence/92ebf6a3/native-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/visual.json",
+        "docs/design/reviews/evidence/92ebf6a3/desktop-spacing-regression.jpg",
+        "docs/design/reviews/evidence/92ebf6a3/visual-404-desktop-dark-fi-FI.expected.png",
+        "docs/design/reviews/evidence/92ebf6a3/visual-404-desktop-dark-fi-FI.actual.png"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Walked W0/W3 in FI and EN across all 13 shared-header pages: 156 native layout cases at 320/390/1440, both themes and actual defaults 16/32; 156 native page-zoom cases at 100/110/125/150/175/200%; 36 same-page round trips; 24 native keyboard checks; 16 Orca journeys and 16 timed normal/reduced-motion switch strips. Phone overlap is resolved; hover/current-page distinction, target size, focus rings, labels and destinations pass. The requested known 12 px front-page overflow at 320/font32 is confirmed inherited; every other shared-header route has matching previous/current body overflow too (FI Studio 21 px, FI coaching 61 px, otherwise 12 px). No new body overflow or additional header defect was found; all 47 existing gate warnings are preserved.",
+  "model_changes": [],
+  "baselines_approved": [],
+  "verdict": "fail"
+}
