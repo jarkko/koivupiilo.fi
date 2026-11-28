@@ -2,7 +2,7 @@ import {createRequire} from 'node:module';
 import {mkdtempSync,mkdirSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 const {chromium}=createRequire('/Users/jarkko/code/postiz-app/node_modules/')('playwright');
-const out=process.argv[2], origin='http://127.0.0.1:4190';
+const out=process.argv[2], origin='http://127.0.0.1:4191';
 const exe='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const res=[];
 for (const font of [16,32]) {

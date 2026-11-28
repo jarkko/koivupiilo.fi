@@ -253,7 +253,7 @@ main {
   .site-nav {
     order: 0;
     flex: 0 1 auto;
-    margin-inline-start: auto;
+    margin-inline: auto 0;
   }
 
   .site-nav ul {
@@ -262,8 +262,9 @@ main {
     column-gap: var(--sp-2);
   }
 
+  /* The header's column gap plus this matches the old in-list spacing (list gap plus --sp-5). */
   .site-head > .lang {
-    margin-inline-start: var(--sp-5);
+    margin-inline-start: var(--sp-2);
   }
 }
 
