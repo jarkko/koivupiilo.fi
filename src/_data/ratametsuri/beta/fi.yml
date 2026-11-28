@@ -25,15 +25,14 @@ steps:
     text: "Valitse **Uusi tapahtuma…** (⌘N), anna tapahtumalle nimi ja valitse tallennuspaikka."
   - title: "Avaa kartta"
     text: "Valitse **Avaa kartta…** (⇧⌘O). Kartta voi olla PDF tai PNG-, JPEG- tai TIFF-kuva. PDF:stä avautuu vain ensimmäinen sivu. Tarkista mittakaava. Jos kartta on kuva, anna myös paperin leveys millimetreinä."
-    note: "Jos kartta on Dropboxissa, lataa se ensin Maciin. Vain verkossa olevaa tiedostoa ei vielä voi avata."
   - title: "Sijoita lähtö, rastit ja maali"
     text: "Paina S ja napsauta karttaa lähdön kohdalla. Paina sitten C ja napsauta rastit paikoilleen järjestyksessä. Paina lopuksi F ja napsauta maalin kohtaa. Esc lopettaa lisäämisen. Osoittimen vieressä näkyy, mitä seuraava napsautus tekee."
-    note: "Lähennä ja loitonna karttaa näppäimillä ⌘+ ja ⌘−."
+    note: "Lähennä ja loitonna karttaa näppäinyhdistelmillä ⌘+ ja ⌘−."
   - title: "Vie radat MeOSiin"
-    text: "Valitse **Vie IOF XML…** ja tuo tiedosto MeOSiin. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
+    text: "Valitse **Vie IOF XML…** ja vie tiedosto MeOSiin. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
 
 help:
-  heading: "Apu ja palaute"
+  heading: "Tuki ja palaute"
   text: "Ratametsuri on vielä kehitteillä, joten virheitä tulee vastaan. Jos jäät jumiin tai jokin ei toimi, kirjoita meille. Kerro myös, mikä toimi ja mitä jäit kaipaamaan. Liitä mukaan kuvakaappaus, jos voit."
   email: "jarkko@koivupiilo.fi"
   mail_subject: "Ratametsurin beta"
