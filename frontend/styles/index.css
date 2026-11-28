@@ -190,6 +190,7 @@ main {
 }
 
 .site-nav {
+  order: 2;
   flex: 1 1 100%;
   margin-inline: calc(-1 * var(--sp-2));
 }
@@ -199,14 +200,15 @@ main {
   flex-wrap: wrap;
 }
 
-/* On a phone the language link sits on the wordmark's row, the four places below. */
-.site-nav .lang {
-  position: absolute;
-  inset-block-start: var(--sp-3);
-  inset-inline-end: calc(-1 * var(--sp-2));
+/* On a phone the language link sits on the wordmark's row and the four places go below. It is a
+   flex item, not positioned, so with large text it wraps under the wordmark instead of covering it. */
+.site-head > .lang {
+  order: 1;
+  margin-inline: auto calc(-1 * var(--sp-2));
 }
 
-.site-nav a {
+.site-nav a,
+.site-head > .lang {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -220,7 +222,8 @@ main {
 }
 
 /* Nav state is a lenticel under the word: open on hover, filled for the current page. */
-.site-nav a::after {
+.site-nav a::after,
+.site-head > .lang::after {
   content: "";
   position: absolute;
   inset-block-end: var(--sp-1);
@@ -231,7 +234,8 @@ main {
   translate: -50% 0;
 }
 
-.site-nav a:hover::after {
+.site-nav a:hover::after,
+.site-head > .lang:hover::after {
   border: var(--lenticel-line) solid currentColor;
 }
 
@@ -247,7 +251,9 @@ main {
   }
 
   .site-nav {
+    order: 0;
     flex: 0 1 auto;
+    margin-inline: auto 0;
   }
 
   .site-nav ul {
@@ -256,9 +262,9 @@ main {
     column-gap: var(--sp-2);
   }
 
-  .site-nav .lang {
-    position: static;
-    margin-inline-start: var(--sp-5);
+  /* The header's column gap plus this matches the old in-list spacing (list gap plus --sp-5). */
+  .site-head > .lang {
+    margin-inline-start: var(--sp-2);
   }
 }
 

@@ -1,0 +1,706 @@
+[
+  {
+    "width": 390,
+    "route": "/studio/",
+    "theme": "light",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Siirry sis\u00e4lt\u00f6\u00f6n",
+        "href": "#main",
+        "x": 44,
+        "y": -80,
+        "w": 132.0546875,
+        "h": 44,
+        "outline": "rgb(245, 243, 238) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "x": 44,
+        "y": 12,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "x": 36,
+        "y": 56,
+        "w": 72.3828125,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "x": 108.3828125,
+        "y": 56,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "x": 166.9296875,
+        "y": 56,
+        "w": 89.625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "x": 256.5546875,
+        "y": 56,
+        "w": 53.796875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "x": 318.328125,
+        "y": 12,
+        "w": 63.671875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-fi-390-light-no-preference.png",
+    "before": "switch-before-fi-390-light-no-preference.png",
+    "settledMs": 477,
+    "firstSettled": "switch-first-settled-fi-390-light-no-preference.png",
+    "destination": {
+      "path": "/en/studio/",
+      "lang": "en",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-fi-390-light-no-preference.png"
+  },
+  {
+    "width": 390,
+    "route": "/studio/",
+    "theme": "dark",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Siirry sis\u00e4lt\u00f6\u00f6n",
+        "href": "#main",
+        "x": 44,
+        "y": -80,
+        "w": 132.0546875,
+        "h": 44,
+        "outline": "rgb(18, 18, 16) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "x": 44,
+        "y": 12,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "x": 36,
+        "y": 56,
+        "w": 72.3828125,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "x": 108.3828125,
+        "y": 56,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "x": 166.9296875,
+        "y": 56,
+        "w": 89.625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "x": 256.5546875,
+        "y": 56,
+        "w": 53.796875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "x": 318.328125,
+        "y": 12,
+        "w": 63.671875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-fi-390-dark-no-preference.png",
+    "before": "switch-before-fi-390-dark-no-preference.png",
+    "settledMs": 486,
+    "firstSettled": "switch-first-settled-fi-390-dark-no-preference.png",
+    "destination": {
+      "path": "/en/studio/",
+      "lang": "en",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-fi-390-dark-no-preference.png"
+  },
+  {
+    "width": 390,
+    "route": "/en/studio/",
+    "theme": "light",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "x": 44,
+        "y": -80,
+        "w": 134.015625,
+        "h": 44,
+        "outline": "rgb(245, 243, 238) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "x": 44,
+        "y": 12,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "x": 36,
+        "y": 56,
+        "w": 75.9765625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "x": 111.9765625,
+        "y": 56,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "x": 170.5234375,
+        "y": 56,
+        "w": 78.9765625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "x": 249.5,
+        "y": 56,
+        "w": 80.578125,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "x": 301.28125,
+        "y": 12,
+        "w": 80.71875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-en-390-light-no-preference.png",
+    "before": "switch-before-en-390-light-no-preference.png",
+    "settledMs": 475,
+    "firstSettled": "switch-first-settled-en-390-light-no-preference.png",
+    "destination": {
+      "path": "/studio/",
+      "lang": "fi",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-en-390-light-no-preference.png"
+  },
+  {
+    "width": 390,
+    "route": "/en/studio/",
+    "theme": "dark",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "x": 44,
+        "y": -80,
+        "w": 134.015625,
+        "h": 44,
+        "outline": "rgb(18, 18, 16) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "x": 44,
+        "y": 12,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "x": 36,
+        "y": 56,
+        "w": 75.9765625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "x": 111.9765625,
+        "y": 56,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "x": 170.5234375,
+        "y": 56,
+        "w": 78.9765625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "x": 249.5,
+        "y": 56,
+        "w": 80.578125,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "x": 301.28125,
+        "y": 12,
+        "w": 80.71875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-en-390-dark-no-preference.png",
+    "before": "switch-before-en-390-dark-no-preference.png",
+    "settledMs": 474,
+    "firstSettled": "switch-first-settled-en-390-dark-no-preference.png",
+    "destination": {
+      "path": "/studio/",
+      "lang": "fi",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-en-390-dark-no-preference.png"
+  },
+  {
+    "width": 1440,
+    "route": "/studio/",
+    "theme": "light",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Siirry sis\u00e4lt\u00f6\u00f6n",
+        "href": "#main",
+        "x": 120,
+        "y": -80,
+        "w": 132.0546875,
+        "h": 44,
+        "outline": "rgb(245, 243, 238) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "x": 120,
+        "y": 24,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "x": 997.9765625,
+        "y": 24,
+        "w": 72.3828125,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "x": 1078.359375,
+        "y": 24,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "x": 1144.90625,
+        "y": 24,
+        "w": 89.625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "x": 1242.53125,
+        "y": 24,
+        "w": 53.796875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "x": 1328.328125,
+        "y": 24,
+        "w": 63.671875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-fi-1440-light-no-preference.png",
+    "before": "switch-before-fi-1440-light-no-preference.png",
+    "settledMs": 521,
+    "firstSettled": "switch-first-settled-fi-1440-light-no-preference.png",
+    "destination": {
+      "path": "/en/studio/",
+      "lang": "en",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-fi-1440-light-no-preference.png"
+  },
+  {
+    "width": 1440,
+    "route": "/studio/",
+    "theme": "dark",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Siirry sis\u00e4lt\u00f6\u00f6n",
+        "href": "#main",
+        "x": 120,
+        "y": -80,
+        "w": 132.0546875,
+        "h": 44,
+        "outline": "rgb(18, 18, 16) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "x": 120,
+        "y": 24,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "x": 997.9765625,
+        "y": 24,
+        "w": 72.3828125,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "x": 1078.359375,
+        "y": 24,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "x": 1144.90625,
+        "y": 24,
+        "w": 89.625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "x": 1242.53125,
+        "y": 24,
+        "w": 53.796875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "x": 1328.328125,
+        "y": 24,
+        "w": 63.671875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-fi-1440-dark-no-preference.png",
+    "before": "switch-before-fi-1440-dark-no-preference.png",
+    "settledMs": 548,
+    "firstSettled": "switch-first-settled-fi-1440-dark-no-preference.png",
+    "destination": {
+      "path": "/en/studio/",
+      "lang": "en",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-fi-1440-dark-no-preference.png"
+  },
+  {
+    "width": 1440,
+    "route": "/en/studio/",
+    "theme": "light",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "x": 120,
+        "y": -80,
+        "w": 134.015625,
+        "h": 44,
+        "outline": "rgb(245, 243, 238) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "x": 120,
+        "y": 24,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "x": 961.203125,
+        "y": 24,
+        "w": 75.9765625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "x": 1045.1796875,
+        "y": 24,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "x": 1111.7265625,
+        "y": 24,
+        "w": 78.9765625,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "x": 1198.703125,
+        "y": 24,
+        "w": 80.578125,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "x": 1311.28125,
+        "y": 24,
+        "w": 80.71875,
+        "h": 44,
+        "outline": "rgb(21, 21, 19) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-en-1440-light-no-preference.png",
+    "before": "switch-before-en-1440-light-no-preference.png",
+    "settledMs": 478,
+    "firstSettled": "switch-first-settled-en-1440-light-no-preference.png",
+    "destination": {
+      "path": "/studio/",
+      "lang": "fi",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-en-1440-light-no-preference.png"
+  },
+  {
+    "width": 1440,
+    "route": "/en/studio/",
+    "theme": "dark",
+    "reduced": "no-preference",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "x": 120,
+        "y": -80,
+        "w": 134.015625,
+        "h": 44,
+        "outline": "rgb(18, 18, 16) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "x": 120,
+        "y": 24,
+        "w": 96.875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "x": 961.203125,
+        "y": 24,
+        "w": 75.9765625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "x": 1045.1796875,
+        "y": 24,
+        "w": 58.546875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "x": 1111.7265625,
+        "y": 24,
+        "w": 78.9765625,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "x": 1198.703125,
+        "y": 24,
+        "w": 80.578125,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "x": 1311.28125,
+        "y": 24,
+        "w": 80.71875,
+        "h": 44,
+        "outline": "rgb(238, 235, 228) none 3px",
+        "focusVisible": false
+      }
+    ],
+    "focusScreenshot": "focus-en-1440-dark-no-preference.png",
+    "before": "switch-before-en-1440-dark-no-preference.png",
+    "settledMs": 496,
+    "firstSettled": "switch-first-settled-en-1440-dark-no-preference.png",
+    "destination": {
+      "path": "/studio/",
+      "lang": "fi",
+      "title": "Studio \u2013 Koivupiilo"
+    },
+    "after": "switch-after-en-1440-dark-no-preference.png"
+  }
+]

@@ -1,0 +1,355 @@
+[
+  {
+    "width": 320,
+    "route": "/",
+    "label": "English",
+    "expected": "/en/",
+    "target": "/en/",
+    "back": "/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/tuotteet/",
+    "label": "English",
+    "expected": "/en/products/",
+    "target": "/en/products/",
+    "back": "/tuotteet/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/studio/",
+    "label": "English",
+    "expected": "/en/studio/",
+    "target": "/en/studio/",
+    "back": "/studio/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/valmennus/",
+    "label": "English",
+    "expected": "/en/coaching/",
+    "target": "/en/coaching/",
+    "back": "/valmennus/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/yritys/",
+    "label": "English",
+    "expected": "/en/company/",
+    "target": "/en/company/",
+    "back": "/yritys/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/tietosuoja/",
+    "label": "English",
+    "expected": "/en/privacy/",
+    "target": "/en/privacy/",
+    "back": "/tietosuoja/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/",
+    "label": "Suomeksi",
+    "expected": "/",
+    "target": "/",
+    "back": "/en/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/products/",
+    "label": "Suomeksi",
+    "expected": "/tuotteet/",
+    "target": "/tuotteet/",
+    "back": "/en/products/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/studio/",
+    "label": "Suomeksi",
+    "expected": "/studio/",
+    "target": "/studio/",
+    "back": "/en/studio/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/coaching/",
+    "label": "Suomeksi",
+    "expected": "/valmennus/",
+    "target": "/valmennus/",
+    "back": "/en/coaching/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/company/",
+    "label": "Suomeksi",
+    "expected": "/yritys/",
+    "target": "/yritys/",
+    "back": "/en/company/",
+    "pass": true
+  },
+  {
+    "width": 320,
+    "route": "/en/privacy/",
+    "label": "Suomeksi",
+    "expected": "/tietosuoja/",
+    "target": "/tietosuoja/",
+    "back": "/en/privacy/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "label": "English",
+    "expected": "/en/",
+    "target": "/en/",
+    "back": "/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/tuotteet/",
+    "label": "English",
+    "expected": "/en/products/",
+    "target": "/en/products/",
+    "back": "/tuotteet/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/studio/",
+    "label": "English",
+    "expected": "/en/studio/",
+    "target": "/en/studio/",
+    "back": "/studio/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/valmennus/",
+    "label": "English",
+    "expected": "/en/coaching/",
+    "target": "/en/coaching/",
+    "back": "/valmennus/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/yritys/",
+    "label": "English",
+    "expected": "/en/company/",
+    "target": "/en/company/",
+    "back": "/yritys/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/tietosuoja/",
+    "label": "English",
+    "expected": "/en/privacy/",
+    "target": "/en/privacy/",
+    "back": "/tietosuoja/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/",
+    "label": "Suomeksi",
+    "expected": "/",
+    "target": "/",
+    "back": "/en/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/products/",
+    "label": "Suomeksi",
+    "expected": "/tuotteet/",
+    "target": "/tuotteet/",
+    "back": "/en/products/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/studio/",
+    "label": "Suomeksi",
+    "expected": "/studio/",
+    "target": "/studio/",
+    "back": "/en/studio/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/coaching/",
+    "label": "Suomeksi",
+    "expected": "/valmennus/",
+    "target": "/valmennus/",
+    "back": "/en/coaching/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/company/",
+    "label": "Suomeksi",
+    "expected": "/yritys/",
+    "target": "/yritys/",
+    "back": "/en/company/",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "route": "/en/privacy/",
+    "label": "Suomeksi",
+    "expected": "/tietosuoja/",
+    "target": "/tietosuoja/",
+    "back": "/en/privacy/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "label": "English",
+    "expected": "/en/",
+    "target": "/en/",
+    "back": "/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/tuotteet/",
+    "label": "English",
+    "expected": "/en/products/",
+    "target": "/en/products/",
+    "back": "/tuotteet/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/studio/",
+    "label": "English",
+    "expected": "/en/studio/",
+    "target": "/en/studio/",
+    "back": "/studio/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/valmennus/",
+    "label": "English",
+    "expected": "/en/coaching/",
+    "target": "/en/coaching/",
+    "back": "/valmennus/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/yritys/",
+    "label": "English",
+    "expected": "/en/company/",
+    "target": "/en/company/",
+    "back": "/yritys/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/tietosuoja/",
+    "label": "English",
+    "expected": "/en/privacy/",
+    "target": "/en/privacy/",
+    "back": "/tietosuoja/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/",
+    "label": "Suomeksi",
+    "expected": "/",
+    "target": "/",
+    "back": "/en/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/products/",
+    "label": "Suomeksi",
+    "expected": "/tuotteet/",
+    "target": "/tuotteet/",
+    "back": "/en/products/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/studio/",
+    "label": "Suomeksi",
+    "expected": "/studio/",
+    "target": "/studio/",
+    "back": "/en/studio/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/coaching/",
+    "label": "Suomeksi",
+    "expected": "/valmennus/",
+    "target": "/valmennus/",
+    "back": "/en/coaching/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/company/",
+    "label": "Suomeksi",
+    "expected": "/yritys/",
+    "target": "/yritys/",
+    "back": "/en/company/",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "route": "/en/privacy/",
+    "label": "Suomeksi",
+    "expected": "/tietosuoja/",
+    "target": "/tietosuoja/",
+    "back": "/en/privacy/",
+    "pass": true
+  },
+  {
+    "route": "/404.html",
+    "links": [
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/"
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/"
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/"
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/"
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/"
+      },
+      {
+        "label": "English",
+        "href": "/en/"
+      }
+    ]
+  }
+]

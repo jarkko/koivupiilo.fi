@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "fi-320-light-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-320-light-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-320-dark-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-320-dark-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-390-light-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-390-light-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-390-dark-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-390-dark-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-1440-light-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-1440-light-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-1440-dark-font16",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-1440-dark-font16",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-320-light-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-320-light-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-320-dark-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-320-dark-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-390-light-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-390-light-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-390-dark-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-390-dark-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-1440-light-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-1440-light-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(164, 72, 42) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  },
+  {
+    "id": "fi-1440-dark-font32",
+    "keys": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "English",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/studio/"
+  },
+  {
+    "id": "en-1440-dark-font32",
+    "keys": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/studio/",
+        "focusVisible": true,
+        "outline": "rgb(227, 138, 98) solid 2px",
+        "inBounds": true
+      }
+    ],
+    "destination": "/en/studio/"
+  }
+]
