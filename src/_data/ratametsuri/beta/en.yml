@@ -18,7 +18,7 @@ install:
   soon_text: "The install link will appear here before the beta starts."
 
 help:
-  heading: "Help and feedback"
+  heading: "Support and feedback"
   text: "Ratametsuri is still in development, so you'll run into bugs. If you get stuck or something doesn't work, write to us. Tell us what worked, too, and what you missed. Attach a screenshot if you can."
   email: "jarkko@koivupiilo.fi"
   mail_subject: "Ratametsuri beta"

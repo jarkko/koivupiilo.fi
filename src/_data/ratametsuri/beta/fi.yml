@@ -21,7 +21,7 @@ install:
   soon_text: "Asennuslinkki tulee tähän ennen betan alkua."
 
 help:
-  heading: "Apu ja palaute"
+  heading: "Tuki ja palaute"
   text: "Ratametsuri on vielä kehitteillä, joten virheitä tulee vastaan. Jos jäät jumiin tai jokin ei toimi, kirjoita meille. Kerro myös, mikä toimi ja mitä jäit kaipaamaan. Liitä mukaan kuvakaappaus, jos voit."
   email: "jarkko@koivupiilo.fi"
   mail_subject: "Ratametsurin beta"
