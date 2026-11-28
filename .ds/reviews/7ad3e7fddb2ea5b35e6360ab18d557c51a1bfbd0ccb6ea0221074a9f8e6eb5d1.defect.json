@@ -1,0 +1,302 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "7ad3e7fddb2ea5b35e6360ab18d557c51a1bfbd0ccb6ea0221074a9f8e6eb5d1",
+  "head_sha": "a9aaf5561b12861eda218185aa5a491cfecb826e",
+  "reviewer_run_id": "ctx_6660f48b5bc0 / term_2ec35c56-dd2a-4a72-a989-7fef1ebb9f51 / task_9b837c9eb6dc",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/bc5730e7/soon-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json"
+      ],
+      "note": "One primary action in the live slot and an informational empty slot; all measured targets remain at least 44 by 44. No user data/destructive actions. F1 is repaired in the fresh live-state walk. Wording is expressly excluded."
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/contracts.json",
+        "docs/design/reviews/evidence/bc5730e7/soon-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json"
+      ],
+      "note": "The D28 place and install readiness states are implemented; both beta pages expose noindex and are absent from the sitemap. W3 and bilingual route parity were exercised. W0 means the affected onboarding/empty-state walk here, not a fresh claim about the unrelated home-page pass line."
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/bc5730e7/soon-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json",
+        "docs/design/reviews/evidence/bc5730e7/quality-assessment.md"
+      ],
+      "note": "Readiness is visible, setup is sequential, and the help address supplies recovery. No form, hidden state, loading operation or user-created data exists on this page. The quality critique identifies a recognition improvement without treating it as a missing model requirement."
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-fi-390-light-font32-install-focus.jpg",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-en-390-dark-font32-switch-before.jpg",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-en-390-dark-font32-switch-300ms.jpg",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-en-390-dark-font32-switch-after.jpg"
+      ],
+      "note": "Fresh live-link journeys at default 16 and 32 pass keyboard order/visibility, skip-to-main, same-beta-page language round trip and Back, intercepted mailto activation with a subject, and intercepted install-link activation. No state-transition implementation changed; empty-state journeys and reduced-motion evidence carry forward. No OS mail launch/download is claimed."
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/F1-fixed-fi-light.jpg",
+        "docs/design/reviews/evidence/7ad3e7fd/F1-fixed-en-dark.jpg",
+        "docs/design/reviews/evidence/bc5730e7/zoom-report.json"
+      ],
+      "note": "F1 is resolved: the live install button stays within its content row with a clear right inset at 390/default-font 32 in both routes, regions and appearances; label and keyboard focus remain visible. The live reflow/desktop matrix passes too. The unchanged empty-state native page-zoom evidence from 100 through 200 percent carries forward; no new WCAG failure is found."
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/bc5730e7/soon-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json"
+      ],
+      "note": "The page follows system appearance, with no theme control or visible UUID. No real people or new unapproved imagery are introduced."
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/ready-report.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md",
+        "docs/design/reviews/evidence/7ad3e7fd/gate.json",
+        "docs/design/reviews/evidence/bc5730e7/contrast-check.json"
+      ],
+      "note": "Fresh live-state internal/document overflow checks pass, including all eight former F1 cases. The fresh restored-source ds gate passes with zero errors and 47 disclosed warnings; the unchanged beta glyph/footer contrast uncertainties retain their prior manual assessment. Full warning inventory and scope rationale are in the new handoff and notes."
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/contracts.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "note": "D28 place/state behaviour is unchanged; the containment repair adds no flow, channel, model concept or navigation."
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/bc5730e7/live-product-orca.jpg",
+        "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-en-GB-font16.jpg",
+        "docs/design/reviews/evidence/bc5730e7/quality-assessment.md",
+        "docs/design/reviews/evidence/7ad3e7fd/F1-fixed-fi-light.jpg"
+      ],
+      "note": "The F1 correction restores the card inset and preserves Direction D, typography, course symbols and hierarchy; the prior live/local product comparison remains applicable."
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/bc5730e7/baseline-sheet-1.jpg",
+        "docs/design/reviews/evidence/bc5730e7/baseline-sheet-2.jpg",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "note": "All sixteen previously inspected added empty-state baselines are unchanged byte for byte and describe the same intended rendering. They are approved by this passing re-review after the live-only F1 repair."
+    }
+  ],
+  "findings": [],
+  "no_further_issues_reason": "F1 was the sole prior finding. The new source delta is exactly two live-button CSS additions, so the unchanged 48-case empty-state walk, native browser zoom, noindex/sitemap, product comparison, contrast and quality assessment carry forward with explicit scope rationale. Fresh production live-link checks cover both routes and regions, light/dark, 390/768/1440/320 at default 16 and 390/1440 at actual default 32, plus keyboard/language/mail/install journeys at both defaults. The former F1 containment failure is gone, the labels remain readable, focus remains inset/visible, and no other clipping, internal/document overflow or unreachable action was found. No wording or real-device/mail-client/download assessment is claimed.",
+  "model_changes": [
+    {
+      "description": "Adds the bilingual beta tester place and its channel-free install readiness state, with noindex, sitemap exclusion and the launchpad readiness marker; decided by D28.",
+      "decision_ref": "D28"
+    }
+  ],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "07edb636c2a83946179e04d588b9e434db53c6eded50b9e3bc7f6f3fa82ccb2f",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "07edb636c2a83946179e04d588b9e434db53c6eded50b9e3bc7f6f3fa82ccb2f",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "27493f4ef27960a4bf4a852105684d84ddd14669cf0027e959f598cb8cae8976",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "27493f4ef27960a4bf4a852105684d84ddd14669cf0027e959f598cb8cae8976",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "0de13be496746432252f77a9d6e5bd88148e07a730434f2d6c0bfee755241f4a",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "0de13be496746432252f77a9d6e5bd88148e07a730434f2d6c0bfee755241f4a",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "b0c045df25a36664816bc89aecb59a66dc0d116bb3ee9a311e50787b2fcde320",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "b0c045df25a36664816bc89aecb59a66dc0d116bb3ee9a311e50787b2fcde320",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "3329f21d2fc7a48faaef4fa7f51ca47a3bef6d75fa1bc9b43d62d6395ca2882a",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "50dbfe538872abd9c740188e514e3a237cb1992368e25c6a3b403472cc248b7c",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "63b7458c57390566e5048afca3e87a899f3f3250257771fa13b2764637787645",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "63b7458c57390566e5048afca3e87a899f3f3250257771fa13b2764637787645",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "9fdf4794a1db7a897cad5acedc5a59389c4f86051c46174ee437ec43396e7d2e",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "9fdf4794a1db7a897cad5acedc5a59389c4f86051c46174ee437ec43396e7d2e",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "f5355d614714630b699fe868ac6db2b033bdfbe7f0c6b0aa9e3613371b063956",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "f5355d614714630b699fe868ac6db2b033bdfbe7f0c6b0aa9e3613371b063956",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/7ad3e7fd/baseline-manifest.json",
+        "docs/design/reviews/evidence/7ad3e7fd/review-notes.md"
+      ],
+      "taste_relevant": true
+    }
+  ],
+  "verdict": "pass"
+}

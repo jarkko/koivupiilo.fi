@@ -39,6 +39,8 @@ Re-bound unchanged on 2026-11-24 to [critique `5b9534ad287eb70ffd653ad37f70131bc
 
 ### Candidate for O-beta1
 
+Reassessed at independent F1 re-review [`7ad3e7fd`](../../.ds/reviews/7ad3e7fddb2ea5b35e6360ab18d557c51a1bfbd0ccb6ea0221074a9f8e6eb5d1.critique.json): the scoped live-button sizing repair changes none of the prior quality assessment. O-beta1/S-beta1 and the removal/reference answers carry forward without a new opportunity or solution; F1 itself is resolved.
+
 - **S-beta1 (O-beta1 → single 2x candidate):** One compact responsive annotated real-app still at the placement step, using authorised imagery and retaining the four-step structure. Proposed test target: halve a new tester's time to identify the placement tool and recognise a correctly placed control, without harming install/help findability. The strongest counter-argument is redundancy, screenshot maintenance and extra phone scrolling; reject it if useful detail cannot fit compactly or usability testing finds no benefit. No result, model change or publication permission is claimed. Source and evidence: the critique's `two_x` point above.
 
 <!-- Candidate solutions, each under the opportunity it serves. Several per opportunity; compare before building. -->

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ready-fi-390-light-fi-FI-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-fi-390-dark-fi-FI-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-fi-390-light-en-GB-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-fi-390-dark-en-GB-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-en-390-light-fi-FI-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-en-390-dark-fi-FI-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-en-390-light-en-GB-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  },
+  {
+    "id": "ready-en-390-dark-en-GB-font32",
+    "rowLeft": 116.1875,
+    "rowRight": 341.0,
+    "buttonLeft": 116.1875,
+    "buttonRight": 341.0,
+    "rightInset": 25.0
+  }
+]
