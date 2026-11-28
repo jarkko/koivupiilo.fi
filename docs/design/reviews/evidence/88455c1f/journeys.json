@@ -1,0 +1,596 @@
+{
+  "languageRoundTrips": [
+    {
+      "url": "/en/privacy/",
+      "lang": "en",
+      "viewport": 1127,
+      "rootFont": "16px",
+      "bodyFont": "17px",
+      "scrollWidth": 1127,
+      "overflow": false,
+      "headings": [
+        "Privacy",
+        "Cookies and visitor counts",
+        "Servers",
+        "Email",
+        "The Ratametsuri beta",
+        "Who handles the data",
+        "Your rights",
+        "Controller"
+      ],
+      "outOfBounds": [],
+      "scripts": [
+        {
+          "defer": true,
+          "visibleRects": 0,
+          "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+          "domains": "koivupiilo.fi"
+        }
+      ],
+      "scheme": "light",
+      "links": [
+        {
+          "label": "Skip to content",
+          "href": "#main",
+          "w": 134.015625,
+          "h": 44
+        },
+        {
+          "label": "Koivupiilo, front page",
+          "href": "/en/",
+          "w": 96.875,
+          "h": 44
+        },
+        {
+          "label": "Products",
+          "href": "/en/products/",
+          "w": 75.9765625,
+          "h": 44
+        },
+        {
+          "label": "Studio",
+          "href": "/en/studio/",
+          "w": 58.546875,
+          "h": 44
+        },
+        {
+          "label": "Coaching",
+          "href": "/en/coaching/",
+          "w": 78.9765625,
+          "h": 44
+        },
+        {
+          "label": "Company",
+          "href": "/en/company/",
+          "w": 80.578125,
+          "h": 44
+        },
+        {
+          "label": "Suomeksi",
+          "href": "/tietosuoja/",
+          "w": 80.71875,
+          "h": 44
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 147.375,
+          "h": 22
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 147.375,
+          "h": 22
+        },
+        {
+          "label": "3458206-1",
+          "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+          "w": 85.90625,
+          "h": 19.5
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 131.25,
+          "h": 19.5
+        },
+        {
+          "label": "Privacy",
+          "href": "/en/privacy/",
+          "w": 49.640625,
+          "h": 39.25
+        },
+        {
+          "label": "Suomeksi",
+          "href": "/tietosuoja/",
+          "w": 64.71875,
+          "h": 39.25
+        }
+      ],
+      "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+      "before": "docs/design/reviews/evidence/88455c1f/switch-light-before.png",
+      "firstSettled": "docs/design/reviews/evidence/88455c1f/switch-light-first-settled.png",
+      "after": "docs/design/reviews/evidence/88455c1f/switch-light-after.png",
+      "firstSettledSeconds": 1.6057782500000002,
+      "firstKeyboardFocus": {
+        "tag": "A",
+        "text": "Siirry sisältöön",
+        "outline": "solid"
+      }
+    },
+    {
+      "url": "/en/privacy/",
+      "lang": "en",
+      "viewport": 1127,
+      "rootFont": "16px",
+      "bodyFont": "17px",
+      "scrollWidth": 1127,
+      "overflow": false,
+      "headings": [
+        "Privacy",
+        "Cookies and visitor counts",
+        "Servers",
+        "Email",
+        "The Ratametsuri beta",
+        "Who handles the data",
+        "Your rights",
+        "Controller"
+      ],
+      "outOfBounds": [],
+      "scripts": [
+        {
+          "defer": true,
+          "visibleRects": 0,
+          "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+          "domains": "koivupiilo.fi"
+        }
+      ],
+      "scheme": "dark",
+      "links": [
+        {
+          "label": "Skip to content",
+          "href": "#main",
+          "w": 134.015625,
+          "h": 44
+        },
+        {
+          "label": "Koivupiilo, front page",
+          "href": "/en/",
+          "w": 96.875,
+          "h": 44
+        },
+        {
+          "label": "Products",
+          "href": "/en/products/",
+          "w": 75.9765625,
+          "h": 44
+        },
+        {
+          "label": "Studio",
+          "href": "/en/studio/",
+          "w": 58.546875,
+          "h": 44
+        },
+        {
+          "label": "Coaching",
+          "href": "/en/coaching/",
+          "w": 78.9765625,
+          "h": 44
+        },
+        {
+          "label": "Company",
+          "href": "/en/company/",
+          "w": 80.578125,
+          "h": 44
+        },
+        {
+          "label": "Suomeksi",
+          "href": "/tietosuoja/",
+          "w": 80.71875,
+          "h": 44
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 147.375,
+          "h": 22
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 147.375,
+          "h": 22
+        },
+        {
+          "label": "3458206-1",
+          "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+          "w": 85.90625,
+          "h": 19.5
+        },
+        {
+          "label": "jarkko@koivupiilo.fi",
+          "href": "mailto:jarkko@koivupiilo.fi",
+          "w": 131.25,
+          "h": 19.5
+        },
+        {
+          "label": "Privacy",
+          "href": "/en/privacy/",
+          "w": 49.640625,
+          "h": 39.25
+        },
+        {
+          "label": "Suomeksi",
+          "href": "/tietosuoja/",
+          "w": 64.71875,
+          "h": 39.25
+        }
+      ],
+      "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+      "before": "docs/design/reviews/evidence/88455c1f/switch-dark-before.png",
+      "firstSettled": "docs/design/reviews/evidence/88455c1f/switch-dark-first-settled.png",
+      "after": "docs/design/reviews/evidence/88455c1f/switch-dark-after.png",
+      "firstSettledSeconds": 0.6233689999999994,
+      "firstKeyboardFocus": {
+        "tag": "A",
+        "text": "Siirry sisältöön",
+        "outline": "solid"
+      }
+    }
+  ],
+  "largeParagraphs": [
+    {
+      "route": "/tietosuoja/",
+      "width": 390,
+      "theme": "light",
+      "coords": {
+        "top": 4059.109375,
+        "height": 790.4296875,
+        "links": [
+          {
+            "text": "Koivupiilo, etusivu",
+            "x": 60,
+            "right": 253.7578125
+          },
+          {
+            "text": "Tuotteet",
+            "x": 44,
+            "right": 188.7578125
+          },
+          {
+            "text": "Studio",
+            "x": 188.7578125,
+            "right": 305.84375
+          },
+          {
+            "text": "Valmennus",
+            "x": 44,
+            "right": 223.2421875
+          },
+          {
+            "text": "Yritys",
+            "x": 223.2421875,
+            "right": 330.828125
+          },
+          {
+            "text": "English",
+            "x": 246.65625,
+            "right": 374
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/fi-390-light-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/tietosuoja/",
+      "width": 390,
+      "theme": "dark",
+      "coords": {
+        "top": 4059.109375,
+        "height": 790.4296875,
+        "links": [
+          {
+            "text": "Koivupiilo, etusivu",
+            "x": 60,
+            "right": 253.7578125
+          },
+          {
+            "text": "Tuotteet",
+            "x": 44,
+            "right": 188.7578125
+          },
+          {
+            "text": "Studio",
+            "x": 188.7578125,
+            "right": 305.84375
+          },
+          {
+            "text": "Valmennus",
+            "x": 44,
+            "right": 223.2421875
+          },
+          {
+            "text": "Yritys",
+            "x": 223.2421875,
+            "right": 330.828125
+          },
+          {
+            "text": "English",
+            "x": 246.65625,
+            "right": 374
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/fi-390-dark-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/tietosuoja/",
+      "width": 1440,
+      "theme": "light",
+      "coords": {
+        "top": 2114.046875,
+        "height": 368.8671875,
+        "links": [
+          {
+            "text": "Koivupiilo, etusivu",
+            "x": 176,
+            "right": 369.7578125
+          },
+          {
+            "text": "Tuotteet",
+            "x": 555.984375,
+            "right": 700.7421875
+          },
+          {
+            "text": "Studio",
+            "x": 716.7421875,
+            "right": 833.828125
+          },
+          {
+            "text": "Valmennus",
+            "x": 849.828125,
+            "right": 1029.0703125
+          },
+          {
+            "text": "Yritys",
+            "x": 1045.0703125,
+            "right": 1152.65625
+          },
+          {
+            "text": "English",
+            "x": 1216.65625,
+            "right": 1344
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/fi-1440-light-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/tietosuoja/",
+      "width": 1440,
+      "theme": "dark",
+      "coords": {
+        "top": 2114.046875,
+        "height": 368.8671875,
+        "links": [
+          {
+            "text": "Koivupiilo, etusivu",
+            "x": 176,
+            "right": 369.7578125
+          },
+          {
+            "text": "Tuotteet",
+            "x": 555.984375,
+            "right": 700.7421875
+          },
+          {
+            "text": "Studio",
+            "x": 716.7421875,
+            "right": 833.828125
+          },
+          {
+            "text": "Valmennus",
+            "x": 849.828125,
+            "right": 1029.0703125
+          },
+          {
+            "text": "Yritys",
+            "x": 1045.0703125,
+            "right": 1152.65625
+          },
+          {
+            "text": "English",
+            "x": 1216.65625,
+            "right": 1344
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/fi-1440-dark-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/en/privacy/",
+      "width": 390,
+      "theme": "light",
+      "coords": {
+        "top": 3451.015625,
+        "height": 737.734375,
+        "links": [
+          {
+            "text": "Koivupiilo, front page",
+            "x": 60,
+            "right": 253.7578125
+          },
+          {
+            "text": "Products",
+            "x": 44,
+            "right": 195.9453125
+          },
+          {
+            "text": "Studio",
+            "x": 195.9453125,
+            "right": 313.03125
+          },
+          {
+            "text": "Coaching",
+            "x": 44,
+            "right": 201.953125
+          },
+          {
+            "text": "Company",
+            "x": 201.953125,
+            "right": 363.109375
+          },
+          {
+            "text": "Suomeksi",
+            "x": 212.5625,
+            "right": 374
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/en-390-light-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/en/privacy/",
+      "width": 390,
+      "theme": "dark",
+      "coords": {
+        "top": 3451.015625,
+        "height": 737.734375,
+        "links": [
+          {
+            "text": "Koivupiilo, front page",
+            "x": 60,
+            "right": 253.7578125
+          },
+          {
+            "text": "Products",
+            "x": 44,
+            "right": 195.9453125
+          },
+          {
+            "text": "Studio",
+            "x": 195.9453125,
+            "right": 313.03125
+          },
+          {
+            "text": "Coaching",
+            "x": 44,
+            "right": 201.953125
+          },
+          {
+            "text": "Company",
+            "x": 201.953125,
+            "right": 363.109375
+          },
+          {
+            "text": "Suomeksi",
+            "x": 212.5625,
+            "right": 374
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/en-390-dark-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/en/privacy/",
+      "width": 1440,
+      "theme": "light",
+      "coords": {
+        "top": 1988.984375,
+        "height": 316.171875,
+        "links": [
+          {
+            "text": "Koivupiilo, front page",
+            "x": 176,
+            "right": 369.7578125
+          },
+          {
+            "text": "Products",
+            "x": 482.421875,
+            "right": 634.3671875
+          },
+          {
+            "text": "Studio",
+            "x": 650.3671875,
+            "right": 767.453125
+          },
+          {
+            "text": "Coaching",
+            "x": 783.453125,
+            "right": 941.40625
+          },
+          {
+            "text": "Company",
+            "x": 957.40625,
+            "right": 1118.5625
+          },
+          {
+            "text": "Suomeksi",
+            "x": 1182.5625,
+            "right": 1344
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/en-1440-light-large-paragraph-start.png"
+      ]
+    },
+    {
+      "route": "/en/privacy/",
+      "width": 1440,
+      "theme": "dark",
+      "coords": {
+        "top": 1988.984375,
+        "height": 316.171875,
+        "links": [
+          {
+            "text": "Koivupiilo, front page",
+            "x": 176,
+            "right": 369.7578125
+          },
+          {
+            "text": "Products",
+            "x": 482.421875,
+            "right": 634.3671875
+          },
+          {
+            "text": "Studio",
+            "x": 650.3671875,
+            "right": 767.453125
+          },
+          {
+            "text": "Coaching",
+            "x": 783.453125,
+            "right": 941.40625
+          },
+          {
+            "text": "Company",
+            "x": 957.40625,
+            "right": 1118.5625
+          },
+          {
+            "text": "Suomeksi",
+            "x": 1182.5625,
+            "right": 1344
+          }
+        ]
+      },
+      "screenshots": [
+        "docs/design/reviews/evidence/88455c1f/en-1440-dark-large-paragraph-start.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+    "sha256": "21bf604f153f8b843a37af607d6196236508e6aee510ed16de67874d47f77db8",
+    "old_size": [
+      1440,
+      2922
+    ],
+    "new_size": [
+      1440,
+      2949
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+    "sha256": "21bf604f153f8b843a37af607d6196236508e6aee510ed16de67874d47f77db8",
+    "old_size": [
+      1440,
+      2922
+    ],
+    "new_size": [
+      1440,
+      2949
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+    "sha256": "83f1db8bfa3feceb62ec9ba2f1a1162a03e4868dfe7533259c47dee993b49501",
+    "old_size": [
+      1440,
+      2922
+    ],
+    "new_size": [
+      1440,
+      2949
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+    "sha256": "83f1db8bfa3feceb62ec9ba2f1a1162a03e4868dfe7533259c47dee993b49501",
+    "old_size": [
+      1440,
+      2922
+    ],
+    "new_size": [
+      1440,
+      2949
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+    "sha256": "0ec0c720dc905cb8e5155149c0991fee015d062657e4f22ead5ac2cf622da666",
+    "old_size": [
+      390,
+      3147
+    ],
+    "new_size": [
+      390,
+      3147
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+    "sha256": "0ec0c720dc905cb8e5155149c0991fee015d062657e4f22ead5ac2cf622da666",
+    "old_size": [
+      390,
+      3147
+    ],
+    "new_size": [
+      390,
+      3147
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+    "sha256": "9c6e5d63e33092e5c32e34add36fcc5e059b1707fbe6b6300263a8361fafb06c",
+    "old_size": [
+      390,
+      3147
+    ],
+    "new_size": [
+      390,
+      3147
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+    "sha256": "9c6e5d63e33092e5c32e34add36fcc5e059b1707fbe6b6300263a8361fafb06c",
+    "old_size": [
+      390,
+      3147
+    ],
+    "new_size": [
+      390,
+      3147
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+    "sha256": "e6b60aebaddf9fd18ca746fa274ef37a337e08b86de29a364ea6ce16c68bf7a3",
+    "old_size": [
+      1440,
+      2987
+    ],
+    "new_size": [
+      1440,
+      3013
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+    "sha256": "e6b60aebaddf9fd18ca746fa274ef37a337e08b86de29a364ea6ce16c68bf7a3",
+    "old_size": [
+      1440,
+      2987
+    ],
+    "new_size": [
+      1440,
+      3013
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+    "sha256": "51cd93c083478cab2522192a0529de51cc8c0760d167e9b395c960c8ca2c2447",
+    "old_size": [
+      1440,
+      2987
+    ],
+    "new_size": [
+      1440,
+      3013
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+    "sha256": "51cd93c083478cab2522192a0529de51cc8c0760d167e9b395c960c8ca2c2447",
+    "old_size": [
+      1440,
+      2987
+    ],
+    "new_size": [
+      1440,
+      3013
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+    "sha256": "4d6480fb10a8e92461e5c73bf0eafac567653ae2056763a74f0fe42ff60f2c5e",
+    "old_size": [
+      390,
+      3359
+    ],
+    "new_size": [
+      390,
+      3386
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+    "sha256": "4d6480fb10a8e92461e5c73bf0eafac567653ae2056763a74f0fe42ff60f2c5e",
+    "old_size": [
+      390,
+      3359
+    ],
+    "new_size": [
+      390,
+      3386
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+    "sha256": "6622aa0c567e08ed54635f3662a9c6dd400b8a2e95defcf474270496cd63e8ca",
+    "old_size": [
+      390,
+      3359
+    ],
+    "new_size": [
+      390,
+      3386
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+    "sha256": "6622aa0c567e08ed54635f3662a9c6dd400b8a2e95defcf474270496cd63e8ca",
+    "old_size": [
+      390,
+      3359
+    ],
+    "new_size": [
+      390,
+      3386
+    ],
+    "note": "Expected paragraph/date update only; both locale-tag variants of each route/width/theme are byte-identical."
+  }
+]

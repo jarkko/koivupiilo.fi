@@ -1,0 +1,169 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "88455c1f4eb51931d214f7b86403d8530babf5a2919ee5fc6ac0c200e3aec11b",
+  "head_sha": "31b66c6d148dfd957e0a9bc73915a3875fce2585",
+  "reviewer_run_id": "ctx_e25744e153e5 / term_024921db-63af-4584-91aa-8e591ea89e0b",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W3",
+    "W5"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The changed paragraphs reflow without overflow in both themes, routes, locales and actual browser defaults 16/32. Native page zoom passes 100–200%. No new action, state, token or colour is introduced. The inherited large-default header overlap is disclosed as F1; no claim is made that every pre-existing element is flawless.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/native-report.json",
+        "docs/design/reviews/evidence/88455c1f/review-notes.md"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "M2/W3 preserve the privacy page in the other language. W0 first-arrival surfaces and W5 privacy/company trust continuations remain available. No object, lifecycle, term or navigation change; no new claim about products or people. Finnish editorial judgement is expressly excluded.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/journeys.json",
+        "docs/design/reviews/evidence/88455c1f/trust-journeys.json",
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "Reading has a clear title, section headings, locale-specific update date and recovery through navigation/footer. Product footer → privacy → company works in four language/width journeys. The counter is invisible and adds no task, consent interruption or misleading visible status. Existing large-default header interference is F1.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/trust-journeys.json",
+        "docs/design/reviews/evidence/88455c1f/native-report.json",
+        "docs/design/reviews/evidence/88455c1f/review-notes.md"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Language round trips use actual links and preserve place; keyboard focus remains visible. The added tags have defer and zero rendered rectangles. No application state transition or motion code changed. Eight fresh native before/301–303-ms/after strips cover both widths, themes and reduced motion off/on. Earlier Orca first-settled captures disclose their distinct measured timing. Reduced-motion geometry matches the previous-output fixture.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/motion-report.json",
+        "docs/design/reviews/evidence/88455c1f/journeys.json",
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json",
+        "docs/design/reviews/evidence/88455c1f/switch-light-before.png",
+        "docs/design/reviews/evidence/88455c1f/switch-light-first-settled.png",
+        "docs/design/reviews/evidence/88455c1f/switch-light-after.png"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "fail",
+      "blocking": false,
+      "note": "Native Chrome zoom at 100/110/125/150/175/200% has no content loss/overflow in either privacy route/theme, and actual defaults 16/32 preserve changed text in both regions. F1 fails the extra large-default quality check: shared header links overlap on phone at default 32; it is inherited, while page zoom conforms. Safari, screen-reader speech and real-device testing are unclaimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/native-report.json",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-before.png",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-after.png"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Appearance follows system light/dark, with no toggle. The script identifiers remain hidden in the head, with zero layout rectangles. No new faces, claims, client work, external vendor or font is introduced; the counter origin was already allowed as the company’s own service. This UX review does not audit server-side privacy/retention behaviour.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/native-report.json",
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json",
+        "docs/design/reviews/evidence/88455c1f/review-notes.md"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "fail",
+      "blocking": true,
+      "note": "Production publish/configured deploy builds, all-route visual and Lighthouse pass. Corrected gate has 1 error/47 warnings: one required desktop dark fi_FI cell on /en/ratametsuri/ was not checked because the visitor-counter script request exceeded 15 seconds. F2 blocks reliable complete check coverage. All warnings, the initial build-input mismatch and the readiness failure are preserved; no budget or exception was changed.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/checks-summary.json",
+        "docs/design/reviews/evidence/88455c1f/gate.json",
+        "docs/design/reviews/evidence/88455c1f/visual.json",
+        "docs/design/reviews/evidence/88455c1f/perf.json",
+        "docs/design/reviews/evidence/88455c1f/perf-metrics.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The reviewed diff matches the dispatch: the shared head and both Ratametsuri layouts gain the deferred site-wide counter; only the two existing privacy paragraphs/dates and their sixteen baselines visibly change. Sixteen before/after geometry comparisons across eight script-only routes and both widths are identical.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing birch border, typography, understated legal sections, contrast and hierarchy remain. New paragraph line wraps and downstream document height are intended; no new design direction or flow is introduced. The unchanged header’s extra large-default issue is F1, not unexplained PR drift.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-phone-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-desktop-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/native-report.json"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All sixteen changed privacy renders were inspected by exact SHA-256; their paragraph/date changes and expected downstream reflow are intended. Eight distinct render pairs and date comparisons are recorded. Approval is withheld because F2 makes the overall verdict fail; baselines_approved is empty as the review process requires.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/visual.json",
+        "docs/design/reviews/evidence/88455c1f/review-notes.md",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F2",
+      "severity": "blocking",
+      "rubric": "web-quality",
+      "walk": "W0",
+      "message": "The corrected full gate cannot certify all required cells: /en/ratametsuri/, desktop 1440×900, dark, fi_FI was not checked because GET https://umami.monitoring.koivupiilo.fi/script.js was still in flight after 15004 ms, exceeding the 15-second load/network-idle readiness phase. Visual and Lighthouse runs passed, and three later direct HTTP probes returned 200 in about 47 ms, so this is an intermittent delivery/readiness problem rather than evidence that visible content is consistently unavailable. The existing product counter already used this URL; attribution to the new tag is not established. Resolve the delivery/readiness instability and obtain repeatable complete browser checks under the kit web-quality flakiness procedure, preserving the failed run and without suppressing the check; then request an updated independent verdict. A missing required cell blocks a pass even though the executed privacy/geometry checks found no introduced visual regression.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/gate.json",
+        "docs/design/reviews/evidence/88455c1f/checks-summary.json",
+        "docs/design/reviews/evidence/88455c1f/script-delivery-probes.json",
+        "docs/design/reviews/evidence/88455c1f/perf.json"
+      ]
+    },
+    {
+      "id": "F1",
+      "severity": "major",
+      "rubric": "platform",
+      "walk": "W3",
+      "message": "Pre-existing, not introduced by PR #13: on /tietosuoja/ and /en/privacy/ at 390 CSS px with Chrome’s actual 32 px default font, the shared header logo and language link occupy overlapping space. Finnish overlap is about 7.1 px; English overlap about 41.2 px, visibly merging the Koivupiilo wordmark and Suomeksi. Identical prior-output header geometry and screenshots establish that the new script/paragraph did not cause it. Give the logo and language link independent wrapping rows or a width-aware layout at large defaults, keeping both labels and hit areas separate; verify both themes/locales at 390/default-32. This is an extra large-default quality defect for follow-up before the next milestone, not a new PR regression or a native page-zoom WCAG failure.",
+      "evidence": [
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json",
+        "docs/design/reviews/evidence/88455c1f/native-report.json",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-before.png",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-after.png",
+        "docs/design/reviews/evidence/88455c1f/fi-header-font32-before.png",
+        "docs/design/reviews/evidence/88455c1f/fi-header-font32-after.png"
+      ]
+    }
+  ],
+  "model_changes": [],
+  "baselines_approved": [],
+  "verdict": "fail",
+  "no_further_issues_reason": "Independent review of the requested UI hash/head: production publish/deploy builds, Orca live privacy/language/trust journeys, 32 actual-default native layout cases across routes/widths/themes/locales, 24 native zoom cases, eight timed language transitions, sixteen exact before/after script-only geometry comparisons, all sixteen baseline hashes/eight distinct render pairs and dates, plus all-route visual/Lighthouse checks. No introduced visual regression was found in executed checks. F2 blocks approval because the corrected gate could not check one required desktop/dark/fi_FI cell after the visitor-counter request exceeded 15 seconds; intermittent network/readiness behaviour remains unresolved, and passing separate runs do not erase it. F1 records the identical inherited large-default header overlap. No baseline approval is granted by this failing verdict. Finnish wording is excluded; exact executed steps live in evidence/walkthrough-steps.md under the dispatch edit restriction. Hardware, Safari, speech and server-side privacy behaviour are not certified."
+}

@@ -1,0 +1,91 @@
+{
+  "reviewed_head": "4b0e921c6e1892df4d7fd4f1e911c20b76acc908",
+  "ui_diff_hash": "96688bc69cec7b318838c110a1d62ddce419e0ad8a9e5ea71bf91e016258b9c1",
+  "build_publish": {
+    "exit_code": 0,
+    "log": "build-publish.log"
+  },
+  "build_deploy": {
+    "exit_code": 0,
+    "log": "build-deploy.log"
+  },
+  "gate": {
+    "exit_code": 0,
+    "ok": true,
+    "errors": 0,
+    "warnings": 47,
+    "warning_counts": {
+      "model.decision-no-supersedes": 19,
+      "model.no-results": 1,
+      "retrofit.baselined": 1,
+      "invariants.tap-target": 17,
+      "a11y.color-contrast": 9
+    }
+  },
+  "visual": {
+    "exit_code": 0,
+    "tool": "visual",
+    "ok": true,
+    "findings": []
+  },
+  "perf": {
+    "exit_code": 0,
+    "tool": "perf",
+    "ok": true,
+    "findings": []
+  },
+  "opportunity_terms": {
+    "exit_code": 0,
+    "tool": "terms",
+    "ok": true,
+    "findings": []
+  },
+  "native_layout": {
+    "cases": 32,
+    "errors": 0
+  },
+  "native_zoom": {
+    "cases": 24,
+    "errors": 0
+  },
+  "non_production_host_routes": {
+    "cases": 68,
+    "counter_requests": 0,
+    "inserted_counters": 0
+  },
+  "intercepted_production_routes": {
+    "cases": 6,
+    "contract_errors": 0,
+    "geometry_mismatches": 0,
+    "real_analytics_events": 0
+  },
+  "former_failure_repeats": {
+    "cases": 3,
+    "milliseconds": [
+      523,
+      530,
+      525
+    ],
+    "counter_requests": 0,
+    "errors": 0
+  },
+  "fresh_live_journeys": {
+    "cases": 4,
+    "errors": 0
+  },
+  "baseline_approvals": 16,
+  "inherited_nonblocking_findings": [
+    "F1"
+  ],
+  "resolved_findings": [
+    "F2"
+  ],
+  "critique_opportunity": "O-privacy1",
+  "critique_candidate": "S-privacy1",
+  "review_verify": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "defect_and_critique": true
+  }
+}

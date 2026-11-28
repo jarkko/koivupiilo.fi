@@ -1,0 +1,1334 @@
+[
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 132.0546875,
+        "h": 44
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 96.875,
+        "h": 44
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 72.3828125,
+        "h": 44
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 58.546875,
+        "h": 44
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 89.625,
+        "h": 44
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 53.796875,
+        "h": 44
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 63.671875,
+        "h": 44
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 147.375,
+        "h": 22
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 147.375,
+        "h": 22
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 85.90625,
+        "h": 19.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 131.25,
+        "h": 19.5
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 69.71875,
+        "h": 39.25
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 47.671875,
+        "h": 39.25
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 1
+  },
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 145.2421875,
+        "h": 48.3984375
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 106.546875,
+        "h": 48.3984375
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 79.609375,
+        "h": 48.3984375
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 64.390625,
+        "h": 48.3984375
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 98.578125,
+        "h": 48.3984375
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 59.1640625,
+        "h": 48.3984375
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 70.03125,
+        "h": 48.3984375
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 162.1171875,
+        "h": 24
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 162.1171875,
+        "h": 24
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 94.4921875,
+        "h": 21.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 144.375,
+        "h": 21.5
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 76.6875,
+        "h": 43.1640625
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 52.4375,
+        "h": 43.1640625
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 1.1
+  },
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 165.0625,
+        "h": 55
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 121.09375,
+        "h": 55
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 90.4765625,
+        "h": 55
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 73.1796875,
+        "h": 55
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 112.03125,
+        "h": 55
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 67.2421875,
+        "h": 55
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 79.59375,
+        "h": 55
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 184.21875,
+        "h": 28
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 184.21875,
+        "h": 28
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 107.3828125,
+        "h": 24.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 164.0625,
+        "h": 24.5
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 87.140625,
+        "h": 49.0625
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 59.59375,
+        "h": 49.0625
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 1.25
+  },
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 198.078125,
+        "h": 66
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 145.3203125,
+        "h": 66
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 108.5703125,
+        "h": 66
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 87.8125,
+        "h": 66
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 134.4375,
+        "h": 66
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 80.6875,
+        "h": 66
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 95.5078125,
+        "h": 66
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 221.0625,
+        "h": 33
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 221.0625,
+        "h": 33
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 128.859375,
+        "h": 29.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 196.875,
+        "h": 29.5
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 104.5703125,
+        "h": 58.875
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 71.5078125,
+        "h": 58.875
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 1.5
+  },
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 231.0859375,
+        "h": 77
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 169.5390625,
+        "h": 77
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 126.6640625,
+        "h": 77
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 102.4453125,
+        "h": 77
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 156.8359375,
+        "h": 77
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 94.140625,
+        "h": 77
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 111.4296875,
+        "h": 77
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 257.90625,
+        "h": 39
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 257.90625,
+        "h": 39
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 150.3359375,
+        "h": 34.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 229.6875,
+        "h": 34.5
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 122,
+        "h": 68.6875
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 83.4296875,
+        "h": 68.6875
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 1.75
+  },
+  {
+    "url": "/tietosuoja/",
+    "lang": "fi",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Tietosuoja",
+      "Evästeet ja kävijämäärät",
+      "Palvelimet",
+      "Sähköposti",
+      "Ratametsurin beta",
+      "Kuka tietoja käsittelee",
+      "Oikeutesi",
+      "Rekisterinpitäjä"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Siirry sisältöön",
+        "href": "#main",
+        "w": 264.1015625,
+        "h": 88
+      },
+      {
+        "label": "Koivupiilo, etusivu",
+        "href": "/",
+        "w": 193.7578125,
+        "h": 88
+      },
+      {
+        "label": "Tuotteet",
+        "href": "/tuotteet/",
+        "w": 144.7578125,
+        "h": 88
+      },
+      {
+        "label": "Studio",
+        "href": "/studio/",
+        "w": 117.0859375,
+        "h": 88
+      },
+      {
+        "label": "Valmennus",
+        "href": "/valmennus/",
+        "w": 179.2421875,
+        "h": 88
+      },
+      {
+        "label": "Yritys",
+        "href": "/yritys/",
+        "w": 107.5859375,
+        "h": 88
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 127.34375,
+        "h": 88
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 294.75,
+        "h": 44.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 294.75,
+        "h": 44.5
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 171.8046875,
+        "h": 39
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 262.5,
+        "h": 39
+      },
+      {
+        "label": "Tietosuoja",
+        "href": "/tietosuoja/",
+        "w": 139.4296875,
+        "h": 78.5
+      },
+      {
+        "label": "English",
+        "href": "/en/privacy/",
+        "w": 95.34375,
+        "h": 78.5
+      }
+    ],
+    "text": "Tietosuoja\n\nKun käyt sivustolla, lähetät sähköpostia tai haet Ratametsurin betaan, Koivupiilo käsittelee tietojasi. Tällä sivulla kerrotaan, mitä tietoja ja miksi.\n\nEvästeet ja kävijämäärät\n\nSivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.\n\nKoivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.\n\nPalvelimet\n\nKun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.\n\nSähköposti\n\nKun lähetät Koivupiilolle sähköpostia, osoitettasi ja viestiäsi käytetään vain vastaamiseen. Viesti säilytetään, kunnes pyydät poistamaan sen. Käsittely perustuu oikeutettuun etuun eli yhteydenottoihin vastaamiseen.\n\nRatametsurin beta\n\nRatametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.\n\nJos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.\n\nVastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.\n\nKuka tietoja käsittelee\n\nPalvelimista ja sähköpostista huolehtivat palveluntarjoajat, jotka käsittelevät tietoja Koivupiilon lukuun. Tietoja ei myydä eikä luovuteta muille.\n\nOsa palveluntarjoajista toimii EU:n ulkopuolella. Tietojen siirto niille perustuu Euroopan komission hyväksymiin suojatoimiin.\n\nOikeutesi\n\nVoit pyytää nähtäväksesi sinusta tallennetut tiedot ja saada ne tiedostona. Voit myös pyytää niiden poistamista ja vastustaa kyselyvastaustesi käyttöä. Voit perua suostumuksesi milloin tahansa. Lähetä pyyntö osoitteeseen jarkko@koivupiilo.fi.\n\nJos katsot, että tietojasi on käsitelty väärin, voit tehdä valituksen tietosuojavaltuutetun toimistolle.\n\nRekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026.",
+    "cssZoom": 2
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 134.015625,
+        "h": 44
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 96.875,
+        "h": 44
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 75.9765625,
+        "h": 44
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 58.546875,
+        "h": 44
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 78.9765625,
+        "h": 44
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 80.578125,
+        "h": 44
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 80.71875,
+        "h": 44
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 147.375,
+        "h": 22
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 147.375,
+        "h": 22
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 85.90625,
+        "h": 19.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 131.25,
+        "h": 19.5
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 49.640625,
+        "h": 39.25
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 64.71875,
+        "h": 39.25
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 1
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 147.40625,
+        "h": 48.3984375
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 106.546875,
+        "h": 48.3984375
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 83.5625,
+        "h": 48.3984375
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 64.390625,
+        "h": 48.3984375
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 86.8671875,
+        "h": 48.3984375
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 88.6328125,
+        "h": 48.3984375
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 88.7890625,
+        "h": 48.3984375
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 162.1171875,
+        "h": 24
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 162.1171875,
+        "h": 24
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 94.4921875,
+        "h": 21.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 144.375,
+        "h": 21.5
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 54.6015625,
+        "h": 43.1640625
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 71.1953125,
+        "h": 43.1640625
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 1.1
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 167.5234375,
+        "h": 55
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 121.09375,
+        "h": 55
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 94.96875,
+        "h": 55
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 73.1796875,
+        "h": 55
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 98.71875,
+        "h": 55
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 100.71875,
+        "h": 55
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 100.8984375,
+        "h": 55
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 184.21875,
+        "h": 28
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 184.21875,
+        "h": 28
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 107.3828125,
+        "h": 24.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 164.0625,
+        "h": 24.5
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 62.046875,
+        "h": 49.0625
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 80.8984375,
+        "h": 49.0625
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 1.25
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 201.0234375,
+        "h": 66
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 145.3203125,
+        "h": 66
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 113.9609375,
+        "h": 66
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 87.8125,
+        "h": 66
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 118.4609375,
+        "h": 66
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 120.8671875,
+        "h": 66
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 121.078125,
+        "h": 66
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 221.0625,
+        "h": 33
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 221.0625,
+        "h": 33
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 128.859375,
+        "h": 29.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 196.875,
+        "h": 29.5
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 74.453125,
+        "h": 58.875
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 97.078125,
+        "h": 58.875
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 1.5
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 234.53125,
+        "h": 77
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 169.5390625,
+        "h": 77
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 132.953125,
+        "h": 77
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 102.4453125,
+        "h": 77
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 138.203125,
+        "h": 77
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 141.0078125,
+        "h": 77
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 141.2578125,
+        "h": 77
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 257.90625,
+        "h": 39
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 257.90625,
+        "h": 39
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 150.3359375,
+        "h": 34.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 229.6875,
+        "h": 34.5
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 86.8671875,
+        "h": 68.6875
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 113.2578125,
+        "h": 68.6875
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 1.75
+  },
+  {
+    "url": "/en/privacy/",
+    "lang": "en",
+    "viewport": 1440,
+    "rootFont": "16px",
+    "bodyFont": "17px",
+    "scrollWidth": 1440,
+    "overflow": false,
+    "headings": [
+      "Privacy",
+      "Cookies and visitor counts",
+      "Servers",
+      "Email",
+      "The Ratametsuri beta",
+      "Who handles the data",
+      "Your rights",
+      "Controller"
+    ],
+    "outOfBounds": [],
+    "scripts": [
+      {
+        "defer": true,
+        "visibleRects": 0,
+        "site": "ef890bbf-00ce-42a4-bb7b-0d0adbedc9a7",
+        "domains": "koivupiilo.fi"
+      }
+    ],
+    "scheme": "dark",
+    "links": [
+      {
+        "label": "Skip to content",
+        "href": "#main",
+        "w": 268.03125,
+        "h": 88
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "href": "/en/",
+        "w": 193.7578125,
+        "h": 88
+      },
+      {
+        "label": "Products",
+        "href": "/en/products/",
+        "w": 151.9453125,
+        "h": 88
+      },
+      {
+        "label": "Studio",
+        "href": "/en/studio/",
+        "w": 117.0859375,
+        "h": 88
+      },
+      {
+        "label": "Coaching",
+        "href": "/en/coaching/",
+        "w": 157.953125,
+        "h": 88
+      },
+      {
+        "label": "Company",
+        "href": "/en/company/",
+        "w": 161.15625,
+        "h": 88
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 161.4375,
+        "h": 88
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 294.75,
+        "h": 44.5
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 294.75,
+        "h": 44.5
+      },
+      {
+        "label": "3458206-1",
+        "href": "https://tietopalvelu.ytj.fi/yritys/3458206-1",
+        "w": 171.8046875,
+        "h": 39
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "href": "mailto:jarkko@koivupiilo.fi",
+        "w": 262.5,
+        "h": 39
+      },
+      {
+        "label": "Privacy",
+        "href": "/en/privacy/",
+        "w": 99.2734375,
+        "h": 78.5
+      },
+      {
+        "label": "Suomeksi",
+        "href": "/tietosuoja/",
+        "w": 129.4375,
+        "h": 78.5
+      }
+    ],
+    "text": "Privacy\n\nKoivupiilo handles your data when you visit the site, email it or apply for the Ratametsuri beta.\n\nCookies and visitor counts\n\nKoivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.\n\nKoivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.\n\nServers\n\nYour IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.\n\nEmail\n\nWhen you write to Koivupiilo, it uses your address and your message only to reply. The basis is a legitimate interest in answering. Your message is kept until you ask for it to be deleted.\n\nThe Ratametsuri beta\n\nYou apply for the private Ratametsuri beta through a survey. If you apply, Koivupiilo stores your answers, your email address and your consent. The address gets a confirmation email, the beta invite and word of the app’s release. The basis is your consent.\n\nIf you don’t confirm your address, it is deleted within a week of the last confirmation email. A confirmed address is kept until you remove it. Every email has a link for removing your address. After that, your answers can’t be traced back to you.\n\nKoivupiilo also uses the answers to develop the app and deletes them after two years at the latest. If you answer without applying, your answers are anonymous, and their use is based on a legitimate interest in hearing from the app’s future users.\n\nWho handles the data\n\nThe service providers that run the servers and email handle data on Koivupiilo's behalf. The data isn't sold or passed on to anyone else.\n\nSome of the providers operate outside the EU. Transfers to them rely on safeguards approved by the European Commission.\n\nYour rights\n\nYou can ask to see the data Koivupiilo holds about you, and to get it as a file. You can ask for it to be deleted, and object to the use of your survey answers. You can withdraw your consent at any time. Write to jarkko@koivupiilo.fi.\n\nIf you think your data has been handled wrongly, you can complain to the Finnish Data Protection Ombudsman.\n\nController\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026.",
+    "cssZoom": 2
+  }
+]

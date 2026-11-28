@@ -1,0 +1,344 @@
+{
+  "kind": "defect",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W3",
+    "W5"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "ui_diff_hash": "96688bc69cec7b318838c110a1d62ddce419e0ad8a9e5ea71bf91e016258b9c1",
+  "head_sha": "4b0e921c6e1892df4d7fd4f1e911c20b76acc908",
+  "reviewer_run_id": "ctx_996f74bf1190 / term_4df0d2688284bc8350c6ea704f6a4aa2",
+  "model_changes": [],
+  "verdict": "pass",
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Fresh actual-default matrix covers FI/EN routes and browser locales, light/dark and 390/1440 with 16/32 defaults; main text reflows and native zoom passes 100–200%. No visible control or theme override is introduced. F1 remains an inherited extra large-default header quality defect.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/native-report.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "M2/W3 retain same-page language round trips. Four fresh product-footer/privacy/company continuations preserve J5 trust facts. The new partial changes loading conditions only; no object, lifecycle, term or navigation changes. Finnish wording is not judged.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/live-walk.json",
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "Privacy reading, section hierarchy, controller identity and date remain reachable. Local/preview pages no longer wait on a counter request; production counter insertion adds no user-facing state or interruption. F1 remains inherited, with no new observed confusion or recovery failure.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/live-walk.json",
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/native-report.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Fresh links, keyboard focus and privacy/company paths work. All 68 non-production route/host cells create zero counter script elements or requests; six intercepted production routes retain hidden deferred counter attributes and the exact local geometry. Prior eight timed motion strips apply unchanged: UI, styles, course script and navigation are byte-identical; only invisible loading code changed.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/live-walk.json",
+        "docs/design/reviews/evidence/88455c1f/motion-report.json"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "fail",
+      "blocking": false,
+      "note": "Fresh 32 real-default layout cells and 24 native zoom cells pass main-content geometry. F1 still fails the extra large-default header quality check at 390/default-32, independently of the loader; it remains non-blocking and is not classified as a native page-zoom WCAG failure. No Safari/speech/device claim.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/native-report.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "System appearance, hidden identifiers and the existing first-party counter policy remain. Production requests are intercepted, never sent to real analytics. No new vendor, claim, portrait, client work or visible UUID is introduced; server-side privacy assertions are not certified by this UX review.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/native-report.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Fresh production publish/deploy, full gate (0 errors/47 documented warnings), all-route visual and 51-run/17-route Lighthouse checks pass. F2 is structurally resolved with zero non-production counter requests, including three former-failure cell repeats. No timeout, check, budget, origin or waiver was weakened.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/checks-summary.json",
+        "docs/design/reviews/evidence/96688bc6/gate.json",
+        "docs/design/reviews/evidence/96688bc6/visual.json",
+        "docs/design/reviews/evidence/96688bc6/perf.json",
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/perf-metrics.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The fix matches the dispatch: counter insertion is restricted to exact production hostname, with site-wide and product-specific IDs/domains retained. Six isolated production routes match local geometry. Privacy wording, styles, dates and all sixteen baseline bytes are unchanged from the previous inspected head.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/loader-report.json",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "No visible design change from the F2 fix. Fresh privacy renders preserve the approved hierarchy/type/birch treatment, and all-route visual comparison checks the rest. Prior before/after paragraph/date sheets and fresh native captures support the same intended sixteen baselines.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/native-report.json",
+        "docs/design/reviews/evidence/96688bc6/visual.json",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "Approve all sixteen exact unchanged SHA-256 privacy files, after fresh native reading/layout and visual checks. Prior eight distinct before/after sheets and date sheet remain applicable; they showed only intended paragraph/date replacement and expected downstream reflow.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/96688bc6/visual.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "major",
+      "rubric": "platform",
+      "walk": "W3",
+      "message": "Pre-existing, not introduced by PR #13: on /tietosuoja/ and /en/privacy/ at 390 CSS px with Chrome’s actual 32 px default font, the shared header logo and language link occupy overlapping space. Finnish overlap is about 7.1 px; English overlap about 41.2 px, visibly merging the Koivupiilo wordmark and Suomeksi. Identical prior-output header geometry and screenshots establish that the new script/paragraph did not cause it. Give the logo and language link independent wrapping rows or a width-aware layout at large defaults, keeping both labels and hit areas separate; verify both themes/locales at 390/default-32. This is an extra large-default quality defect for follow-up before the next milestone, not a new PR regression or a native page-zoom WCAG failure.",
+      "evidence": [
+        "docs/design/reviews/evidence/96688bc6/native-report.json",
+        "docs/design/reviews/evidence/96688bc6/review-notes.md",
+        "docs/design/reviews/evidence/88455c1f/script-geometry.json",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-before.png",
+        "docs/design/reviews/evidence/88455c1f/en-header-font32-after.png"
+      ]
+    }
+  ],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+      "sha256": "21bf604f153f8b843a37af607d6196236508e6aee510ed16de67874d47f77db8",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-desktop-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+      "sha256": "21bf604f153f8b843a37af607d6196236508e6aee510ed16de67874d47f77db8",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-desktop-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+      "sha256": "83f1db8bfa3feceb62ec9ba2f1a1162a03e4868dfe7533259c47dee993b49501",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-desktop-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+      "sha256": "83f1db8bfa3feceb62ec9ba2f1a1162a03e4868dfe7533259c47dee993b49501",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-desktop-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+      "sha256": "0ec0c720dc905cb8e5155149c0991fee015d062657e4f22ead5ac2cf622da666",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-phone-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+      "sha256": "0ec0c720dc905cb8e5155149c0991fee015d062657e4f22ead5ac2cf622da666",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-phone-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+      "sha256": "9c6e5d63e33092e5c32e34add36fcc5e059b1707fbe6b6300263a8361fafb06c",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-phone-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+      "sha256": "9c6e5d63e33092e5c32e34add36fcc5e059b1707fbe6b6300263a8361fafb06c",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-en-privacy-phone-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+      "sha256": "e6b60aebaddf9fd18ca746fa274ef37a337e08b86de29a364ea6ce16c68bf7a3",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-desktop-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+      "sha256": "e6b60aebaddf9fd18ca746fa274ef37a337e08b86de29a364ea6ce16c68bf7a3",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-desktop-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+      "sha256": "51cd93c083478cab2522192a0529de51cc8c0760d167e9b395c960c8ca2c2447",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-desktop-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+      "sha256": "51cd93c083478cab2522192a0529de51cc8c0760d167e9b395c960c8ca2c2447",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-desktop-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+      "sha256": "4d6480fb10a8e92461e5c73bf0eafac567653ae2056763a74f0fe42ff60f2c5e",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-phone-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+      "sha256": "4d6480fb10a8e92461e5c73bf0eafac567653ae2056763a74f0fe42ff60f2c5e",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-phone-dark-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+      "sha256": "6622aa0c567e08ed54635f3662a9c6dd400b8a2e95defcf474270496cd63e8ca",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-phone-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+      "sha256": "6622aa0c567e08ed54635f3662a9c6dd400b8a2e95defcf474270496cd63e8ca",
+      "taste_relevant": false,
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/96688bc6/baseline-manifest.json",
+        "docs/design/reviews/evidence/88455c1f/baseline-tietosuoja-phone-light-fi-FI.jpg",
+        "docs/design/reviews/evidence/88455c1f/baseline-dates.jpg",
+        "docs/design/reviews/evidence/96688bc6/visual.json"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Independent re-review of 4b0e921 and the exact requested hash, after the F2 fix. Fresh publish/deploy builds; four live product/privacy/language/company paths; 32 actual-default layout and 24 native zoom cases; 68 non-production host/route loads; six isolated production routes; three separate former-failure cell repeats; fresh all-route gate/visual/perf and sixteen unchanged baseline hashes. F2 is fixed structurally: non-production hosts never create or request the counter. Production counter identifiers/domains and geometry are preserved under intercepted responses; no analytics visit is recorded. Only inherited F1 remains. Prior unchanged UI motion/baseline comparison evidence is reused explicitly. Finnish wording is excluded. Executed steps and reference-scene assessment are in this evidence directory; hardware/Safari/speech/server-side privacy are unclaimed."
+}

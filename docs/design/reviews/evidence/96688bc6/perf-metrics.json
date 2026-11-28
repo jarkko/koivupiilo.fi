@@ -1,0 +1,923 @@
+{
+  "source": "Fresh current-head ds run perf, local/non-production counter disabled by approved guard; real production analytics execution is not benchmarked.",
+  "routes": [
+    {
+      "route": "/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.473,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141162,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1503.0645,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141162,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1504.23,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141162,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1503.0645,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 141162,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/404.html",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1503.306,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 136736,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.63
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.6335,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 136736,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.63
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.845,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 136736,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.63
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.845,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 136736,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.6125000000002,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141207,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.8764999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141207,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1502.3490000000002,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141207,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.8764999999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 141207,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/coaching/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.7624999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139737,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1504.7055,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139737,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.746,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139737,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.7624999999998,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 139737,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/company/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.698,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140060,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1506.1484999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140060,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.908,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140060,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.908,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 140060,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/privacy/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.6905,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141518,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1507.815,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141518,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1502.6399999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141518,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1502.6399999999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 141518,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/products/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1503.4229999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140418,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1502.2379999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140418,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1505.3505,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140418,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1503.4229999999998,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 140418,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/en/ratametsuri/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1653.0225,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222728,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1651.7655,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222728,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1652.0384999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222728,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1652.0384999999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 222728,
+        "script_bytes": 4805
+      }
+    },
+    {
+      "route": "/en/ratametsuri/beta/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1652.0010000000002,
+          "cls": 0.001023156119979812,
+          "tbt_ms": 0,
+          "total_bytes": 118258,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1653.108,
+          "cls": 0.001023156119979812,
+          "tbt_ms": 0,
+          "total_bytes": 118258,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1652.892,
+          "cls": 0.001023156119979812,
+          "tbt_ms": 0,
+          "total_bytes": 118258,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1652.892,
+        "cls": 0.001023156119979812,
+        "tbt_ms": 0,
+        "total_bytes": 118258,
+        "script_bytes": 4805
+      }
+    },
+    {
+      "route": "/en/studio/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1501.7489999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138881,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.587,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138881,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1505.8545,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138881,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.7489999999998,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 138881,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/ratametsuri/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1652.1165,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222709,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1652.1570000000002,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222709,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1651.6499999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 222709,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1652.1165,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 222709,
+        "script_bytes": 4805
+      }
+    },
+    {
+      "route": "/ratametsuri/beta/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1652.2259999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 118272,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1653.231,
+          "cls": 0.0004059917526993199,
+          "tbt_ms": 0,
+          "total_bytes": 118272,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1652.592,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 118272,
+          "script_bytes": 4805,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.66
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1652.592,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 118272,
+        "script_bytes": 4805
+      }
+    },
+    {
+      "route": "/studio/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1503.4769999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138892,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.731,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138892,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.7024999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 138892,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.731,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 138892,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/tietosuoja/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1651.521,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141798,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1651.6799999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141798,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1651.929,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 141798,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1651.6799999999998,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 141798,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/tuotteet/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1502.3429999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140354,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1504.5884999999998,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140354,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.8899999999999,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140354,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1502.3429999999998,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 140354,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/valmennus/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1502.2215,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139642,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.8795,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139642,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1502.1765,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 139642,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1502.1765,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 139642,
+        "script_bytes": 0
+      }
+    },
+    {
+      "route": "/yritys/",
+      "runs": [
+        {
+          "run": "run-3.html",
+          "lcp_ms": 1502.304,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140031,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-2.html",
+          "lcp_ms": 1501.9995,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140031,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        },
+        {
+          "run": "run-1.html",
+          "lcp_ms": 1501.935,
+          "cls": 0,
+          "tbt_ms": 0,
+          "total_bytes": 140031,
+          "script_bytes": 0,
+          "categories": {
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1
+          }
+        }
+      ],
+      "median": {
+        "lcp_ms": 1501.9995,
+        "cls": 0,
+        "tbt_ms": 0,
+        "total_bytes": 140031,
+        "script_bytes": 0
+      }
+    }
+  ]
+}
