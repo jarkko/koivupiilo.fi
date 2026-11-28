@@ -1,0 +1,504 @@
+[
+  {
+    "language": "fi",
+    "width": 320,
+    "theme": "light",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 320,
+    "theme": "light",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 320,
+    "theme": "dark",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 320,
+    "theme": "dark",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 390,
+    "theme": "light",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 390,
+    "theme": "light",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 390,
+    "theme": "dark",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 390,
+    "theme": "dark",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 1440,
+    "theme": "light",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 1440,
+    "theme": "light",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 1440,
+    "theme": "dark",
+    "label": "Valmennuksesta tarkemmin",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"overflow\":0,\"path\":\"/valmennus/\"}",
+      "origin": "http://127.0.0.1:4193/valmennus/"
+    }
+  },
+  {
+    "language": "fi",
+    "width": 1440,
+    "theme": "dark",
+    "label": "English",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 320,
+    "theme": "light",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 320,
+    "theme": "light",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 320,
+    "theme": "dark",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 320,
+    "theme": "dark",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 390,
+    "theme": "light",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 390,
+    "theme": "light",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 390,
+    "theme": "dark",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 390,
+    "theme": "dark",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "theme": "light",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "theme": "light",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "theme": "dark",
+    "label": "About coaching",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"overflow\":0,\"path\":\"/en/coaching/\"}",
+      "origin": "http://127.0.0.1:4193/en/coaching/"
+    }
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "theme": "dark",
+    "label": "Suomeksi",
+    "action": "keyboard Enter",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "route": "/studio/",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "L\u00e4het\u00e4 s\u00e4hk\u00f6postia",
+      "Kaikki tuotteet",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys"
+    ]
+  },
+  {
+    "route": "/en/studio/",
+    "visibleLinks": [
+      "Skip to content",
+      "Koivupiilo, front page",
+      "Suomeksi",
+      "Send us an email",
+      "All products",
+      "3458206-1 (external link)",
+      "jarkko@koivupiilo.fi",
+      "Privacy",
+      "Suomeksi",
+      "Products",
+      "Studio",
+      "Coaching",
+      "Company"
+    ]
+  },
+  {
+    "route": "/valmennus/",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "Kirjoita Jarkolle",
+      "Kaikki tuotteet",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys",
+      "Beach volley -\u2060s\u00e4\u00e4nt\u00f6jen suomennos 2025\u20132028 (ulkoinen linkki)"
+    ]
+  },
+  {
+    "route": "/en/coaching/",
+    "visibleLinks": [
+      "Skip to content",
+      "Koivupiilo, front page",
+      "Suomeksi",
+      "Write to Jarkko",
+      "All products",
+      "3458206-1 (external link)",
+      "jarkko@koivupiilo.fi",
+      "Privacy",
+      "Suomeksi",
+      "Products",
+      "Studio",
+      "Coaching",
+      "Company",
+      "Finnish translation of the beach volleyball rules for 2025\u20132028 (external link)"
+    ]
+  },
+  {
+    "route": "/404.html",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys",
+      "Etusivulle",
+      "To the front page"
+    ]
+  },
+  {
+    "route": "/studio/",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "L\u00e4het\u00e4 s\u00e4hk\u00f6postia",
+      "Kaikki tuotteet",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys"
+    ]
+  },
+  {
+    "from": "/studio/",
+    "label": "Kaikki tuotteet",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/tuotteet/\"}",
+      "origin": "http://127.0.0.1:4193/tuotteet/"
+    }
+  },
+  {
+    "route": "/en/studio/",
+    "visibleLinks": [
+      "Skip to content",
+      "Koivupiilo, front page",
+      "Suomeksi",
+      "Send us an email",
+      "All products",
+      "3458206-1 (external link)",
+      "jarkko@koivupiilo.fi",
+      "Privacy",
+      "Suomeksi",
+      "Products",
+      "Studio",
+      "Coaching",
+      "Company"
+    ]
+  },
+  {
+    "from": "/en/studio/",
+    "label": "All products",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/products/\"}",
+      "origin": "http://127.0.0.1:4193/en/products/"
+    }
+  },
+  {
+    "route": "/valmennus/",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "Kirjoita Jarkolle",
+      "Kaikki tuotteet",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys",
+      "Beach volley -\u2060s\u00e4\u00e4nt\u00f6jen suomennos 2025\u20132028 (ulkoinen linkki)"
+    ]
+  },
+  {
+    "from": "/valmennus/",
+    "label": "Kaikki tuotteet",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/tuotteet/\"}",
+      "origin": "http://127.0.0.1:4193/tuotteet/"
+    }
+  },
+  {
+    "route": "/en/coaching/",
+    "visibleLinks": [
+      "Skip to content",
+      "Koivupiilo, front page",
+      "Suomeksi",
+      "Write to Jarkko",
+      "All products",
+      "3458206-1 (external link)",
+      "jarkko@koivupiilo.fi",
+      "Privacy",
+      "Suomeksi",
+      "Products",
+      "Studio",
+      "Coaching",
+      "Company",
+      "Finnish translation of the beach volleyball rules for 2025\u20132028 (external link)"
+    ]
+  },
+  {
+    "from": "/en/coaching/",
+    "label": "All products",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/products/\"}",
+      "origin": "http://127.0.0.1:4193/en/products/"
+    }
+  },
+  {
+    "route": "/404.html",
+    "visibleLinks": [
+      "Siirry sis\u00e4lt\u00f6\u00f6n",
+      "Koivupiilo, etusivu",
+      "English",
+      "3458206-1 (ulkoinen linkki)",
+      "jarkko@koivupiilo.fi",
+      "Tietosuoja",
+      "English",
+      "Tuotteet",
+      "Studio",
+      "Valmennus",
+      "Yritys",
+      "Etusivulle",
+      "To the front page"
+    ]
+  },
+  {
+    "from": "/404.html",
+    "label": "Etusivulle",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"fi\",\"path\":\"/\"}",
+      "origin": "http://127.0.0.1:4193/"
+    }
+  },
+  {
+    "from": "/404.html",
+    "label": "To the front page",
+    "action": "click",
+    "result": {
+      "result": "{\"lang\":\"en\",\"path\":\"/en/\"}",
+      "origin": "http://127.0.0.1:4193/en/"
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "4bacab8ff224a88d6a302bf411b82ee838ed10001dc04bcf286016f4c5fb89b3",
+  "head_sha": "3a9c90974996865baff4d5fbee1e7c3dfd2aa5dd",
+  "reviewer_run_id": "ctx_212b71bb2f40 / term_a9050335-6bf9-4ee4-90f8-ff31334abc86",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W2",
+    "W3",
+    "W4"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The facts and standalone links reflow without clipping on every requested front-page cell; one anchor retains its underline, target and focus ring when the arrow drops. No user-data, state, font, primary-action or theme change. Inherited extreme-size body overflow elsewhere is recorded separately.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/native-report.json",
+        "docs/design/reviews/evidence/4bacab8f/facts-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/link-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "W0 and affected W2/W4 paths remain usable in FI/EN; twelve W3 keyboard language switches preserve the front page. Objects, lifecycle, terminology and destinations are unchanged. Review records adapted local journeys under D19/D23 and does not invent external-site or mail-client passes.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/orca-journeys.json",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The long coaching link remains visibly a single link with its existing label and a reachable arrow, rather than forcing horizontal scrolling. Facts keep clear label/value relationships and all information remains available by vertical scrolling. Native recovery links on bilingual 404 reach the correct front pages.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/link-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/facts-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/orca-journeys.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Eight native Tab/Enter checks retain visible in-bounds focus and reach the coaching route; the wrapped link has one generous hit area. Thirty successful Orca actions and sixteen actual before/about-300-ms/settled strips show no blank or wrong-language state in normal/reduced motion. No asynchronous mutation or destructive action is introduced.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/native-report.json",
+        "docs/design/reviews/evidence/4bacab8f/orca-journeys.json",
+        "docs/design/reviews/evidence/4bacab8f/transition-strips-font16.jpg",
+        "docs/design/reviews/evidence/4bacab8f/transition-strips-font32.jpg",
+        "docs/design/reviews/evidence/4bacab8f/focus-fi-dark-font32.png"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "204 native layout cases, actual default fonts 16/32 and 84 true Chrome page-zoom cases at every offered step 100\u2013200% pass changed-screen reflow and operability. Every front-page standalone link meets 44\u00d744. Colour/focus declarations are unchanged; the owned axe run has only the inherited manual-check warnings. Known FI Studio/coaching 320/font32 body overflow is unchanged and outside this fix.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/native-report.json",
+        "docs/design/reviews/evidence/4bacab8f/gate.json",
+        "docs/design/reviews/evidence/4bacab8f/gate-warnings.md",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "System appearance remains authoritative with no toggle; no UUID, third-party service, person image, client material, unsupported claim or editorial change is introduced. Local rendering is against the production build.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md",
+        "docs/design/reviews/evidence/4bacab8f/arrival-matrix.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Production deploy build exits 0. Owned gate exits 0, zero errors and 47 inherited warnings, each retained. Fresh pinned all-route visual check exits 0 with no findings; no baseline, exception or budget changes. No fresh full Lighthouse or ds ci run is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/gate.json",
+        "docs/design/reviews/evidence/4bacab8f/gate-warnings.md",
+        "docs/design/reviews/evidence/4bacab8f/visual.json",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The inherited 12 px front-page overflow at 320/default32 is now zero in both languages and themes. Both grid rules are capped and the long-label arrow wraps within one link. Every element and document height is identical in all 102 default-size comparisons, satisfying the explicit site-wide no-layout-change requirement.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/native-report.json",
+        "docs/design/reviews/evidence/4bacab8f/facts-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/link-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/visual.json"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing Hanken typography, spacing at default size, system themes, birch edge, status treatments and content hierarchy remain intact. Only the intended large-font facts/arrow reflow changes; no new direction or board approval is inferred.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/arrival-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/link-matrix.jpg",
+        "docs/design/reviews/evidence/4bacab8f/visual.json",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "Fresh pinned visual comparison passes all configured route/width/theme/region cells without findings or baseline updates. All 102 independent default-size geometry comparisons are exact. Sparse native screenshot paint noise was investigated separately and does not change geometry; the pinned comparison is authoritative.",
+      "evidence": [
+        "docs/design/reviews/evidence/4bacab8f/visual.json",
+        "docs/design/reviews/evidence/4bacab8f/native-report.json",
+        "docs/design/reviews/evidence/4bacab8f/default-pixel-report.json",
+        "docs/design/reviews/evidence/4bacab8f/review-notes.md"
+      ]
+    }
+  ],
+  "findings": [],
+  "no_further_issues_reason": "Fresh independent review covers all 24 FI/EN front-page cases at 320/390/1440, light/dark, actual default fonts 16/32; zero front-page overflow. All 102 default-size site-wide geometry comparisons are exactly equal, and pinned all-route baseline comparison passes. All 204 native layout cases introduce no new overflow; FI Studio 21 px and FI coaching 61 px at 320/font32 are inherited and identical under prior/current rules. Native 100/110/125/150/175/200% zoom passes 84 cases, eight keyboard/Enter focus cases pass, and 30 Orca actions include front coaching, language switching, Studio/coaching product links and both 404 recovery links. Sixteen normal/reduced-motion strips show no blank or wrong-language frame. Owned design gate passes with zero errors and 47 inherited warnings, all retained. No source, baseline, content, model, destination or colour change beyond the intended reflow was found; no editorial, external-product, mail-client, Safari, screen-reader or real-device certification is claimed.",
+  "model_changes": [],
+  "baselines_approved": [],
+  "verdict": "pass"
+}
