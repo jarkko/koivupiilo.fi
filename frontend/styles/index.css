@@ -329,10 +329,12 @@ main {
 }
 
 /* A link that stands alone on its line: a full 44 px target with an arrow. */
+/* The arrow may drop under a long word at large text instead of pushing past the screen edge. */
 .link {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--sp-2);
+  gap: 0 var(--sp-2);
   min-height: var(--target);
   padding-inline-end: var(--sp-1);
   font-size: var(--fs-meta);
@@ -543,14 +545,15 @@ main {
 /* Two columns until the desktop width (one where two don't fit), then all four in a row. */
 .facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(max(var(--fact-min), 40%), 1fr));
+  /* min(100%, …): with large text --fact-min grows past a narrow screen; a column never outgrows the list. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(var(--fact-min), 40%)), 1fr));
   gap: var(--sp-4) var(--sp-7);
   font-variant-numeric: tabular-nums;
 }
 
 @media (min-width: 62rem) {
   .facts {
-    grid-template-columns: repeat(auto-fit, minmax(var(--fact-min), max-content));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--fact-min)), max-content));
   }
 }
 
