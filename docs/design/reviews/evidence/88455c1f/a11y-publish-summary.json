@@ -1,0 +1,71 @@
+{
+  "source": "gate-publish.json",
+  "scope": "All 17 configured routes, all matrix cells; publishing mode only removes non-semantic design-check annotations.",
+  "error_count": 0,
+  "warning_count": 9,
+  "findings": [
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether h1 passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": "h1"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether section:nth-child(1) > p:nth-child(2) passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": "section:nth-child(1) > p:nth-child(2)"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether .link[href=\"/\"] passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": ".link[href=\"/\"]"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether h2 passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": "h2"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether section:nth-child(2) > p:nth-child(2) passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": "section:nth-child(2) > p:nth-child(2)"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/404.html",
+      "message": "axe couldn't decide whether .link[href$=\"en/\"] passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined due to a pseudo element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": ".link[href$=\"en/\"]"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/ratametsuri/beta/",
+      "message": "axe couldn't decide whether .bp-tip > kbd:nth-child(2) passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element content contains only non-text characters. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": ".bp-tip > kbd:nth-child(2)"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/ratametsuri/beta/",
+      "message": "axe couldn't decide whether footer > p passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element's background color could not be determined because it is overlapped by another element. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB.",
+      "target": "footer > p"
+    },
+    {
+      "rule": "a11y.color-contrast",
+      "severity": "warn",
+      "file": "/en/ratametsuri/beta/",
+      "message": "axe couldn't decide whether .bp-tip > kbd:nth-child(2) passes color-contrast (Elements must meet minimum color contrast ratio thresholds): Element content contains only non-text characters. Check it by hand. Rule: https://dequeuniversity.com/rules/axe/4.14/color-contrast In phone 390\u00d7844, light, fi_FI; phone 390\u00d7844, light, en_GB; phone 390\u00d7844, dark, fi_FI; phone 390\u00d7844, dark, en_GB; desktop 1440\u00d7900, light, fi_FI; desktop 1440\u00d7900, light, en_GB; desktop 1440\u00d7900, dark, fi_FI; desktop 1440\u00d7900, dark, en_GB.",
+      "target": ".bp-tip > kbd:nth-child(2)"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "language-390-light-no-preference",
+    "width": 390,
+    "theme": "light",
+    "reducedMotion": "no-preference",
+    "middleMs": 303,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-390-light-no-preference-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-light-no-preference-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-light-no-preference-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-390-light-reduce",
+    "width": 390,
+    "theme": "light",
+    "reducedMotion": "reduce",
+    "middleMs": 301,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-390-light-reduce-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-light-reduce-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-light-reduce-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-390-dark-no-preference",
+    "width": 390,
+    "theme": "dark",
+    "reducedMotion": "no-preference",
+    "middleMs": 303,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-no-preference-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-no-preference-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-no-preference-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-390-dark-reduce",
+    "width": 390,
+    "theme": "dark",
+    "reducedMotion": "reduce",
+    "middleMs": 303,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-reduce-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-reduce-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-390-dark-reduce-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-1440-light-no-preference",
+    "width": 1440,
+    "theme": "light",
+    "reducedMotion": "no-preference",
+    "middleMs": 301,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-no-preference-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-no-preference-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-no-preference-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-1440-light-reduce",
+    "width": 1440,
+    "theme": "light",
+    "reducedMotion": "reduce",
+    "middleMs": 301,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-reduce-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-reduce-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-light-reduce-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-1440-dark-no-preference",
+    "width": 1440,
+    "theme": "dark",
+    "reducedMotion": "no-preference",
+    "middleMs": 303,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-no-preference-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-no-preference-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-no-preference-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  },
+  {
+    "id": "language-1440-dark-reduce",
+    "width": 1440,
+    "theme": "dark",
+    "reducedMotion": "reduce",
+    "middleMs": 301,
+    "path": "/en/privacy/",
+    "screenshots": [
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-reduce-before.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-reduce-300ms.jpg",
+      "docs/design/reviews/evidence/88455c1f/language-1440-dark-reduce-after.jpg"
+    ],
+    "focus": [
+      {
+        "label": "Skip to content",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Koivupiilo, front page",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Products",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Studio",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Coaching",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Company",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "Suomeksi",
+        "visible": true,
+        "outline": "solid"
+      },
+      {
+        "label": "jarkko@koivupiilo.fi",
+        "visible": true,
+        "outline": "solid"
+      }
+    ]
+  }
+]
