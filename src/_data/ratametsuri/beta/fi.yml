@@ -1,7 +1,8 @@
 # Every visible string on /ratametsuri/beta/ (the Finnish beta tester page), except the install
-# slot, which lives in install.yml. Written in Finnish first (2026-11-28); en.yml is derived from it.
-# Facts: docs/design/ratametsuri/discovery.md and the app's own Finnish strings
-# (Localizable.xcstrings, RatametsuriApp.swift at ratametsuri a4e3edc).
+# slot, which lives in install.yml. Written in Finnish first; en.yml is derived from it.
+# Every step and UI string is from the app's source at ratametsuri a4e3edc (RatametsuriApp.swift,
+# EventProjects.swift, CourseWindow.swift, CourseInspector.swift, MapCanvas.swift, CourseFile.swift,
+# ProjectSaving.swift, Localizable.xcstrings). See the source table on PR #12. Invent nothing.
 
 page_title: "Ratametsurin beta – asennus ja ensimmäinen rata"
 meta_description: "Ratametsurin betatestaajalle: sovelluksen asennus, ensimmäinen rata ja yhteystiedot."
@@ -22,14 +23,15 @@ install:
 steps_heading: "Ensimmäinen rata"
 steps:
   - title: "Luo tapahtuma"
-    text: "Valitse **Uusi tapahtuma…** (⌘N), anna tapahtumalle nimi ja valitse tallennuspaikka."
+    text: "Valitse **Uusi tapahtuma…** (⌘N), kirjoita tapahtuman nimi, valitse kansio ja paina **Luo**. Tapahtuma on yksi tiedosto, johon kartta ja radat tallentuvat. Ratametsuri tallentaa muutokset automaattisesti."
+    note: "Kun avaat Ratametsurin, Tapahtumat-ikkunasta voit luoda uuden tapahtuman tai avata aiemman."
   - title: "Avaa kartta"
-    text: "Valitse **Avaa kartta…** (⇧⌘O). Kartta voi olla PDF tai PNG-, JPEG- tai TIFF-kuva. PDF:stä avautuu vain ensimmäinen sivu. Tarkista mittakaava. Jos kartta on kuva, anna myös paperin leveys millimetreinä."
+    text: "Valitse **Avaa kartta…** (⇧⌘O). Kartta voi olla PDF tai PNG-, JPEG- tai TIFF-kuva. PDF:stä avautuu vain ensimmäinen sivu. Jos kartta on kuva, kirjoita Tarkastaja-paneelin kohtaan **Paperin leveys (mm)**, kuinka leveä kartta on paperilla."
   - title: "Sijoita lähtö, rastit ja maali"
     text: "Paina S ja napsauta karttaa lähdön kohdalla. Paina sitten C ja napsauta rastit paikoilleen järjestyksessä. Paina lopuksi F ja napsauta maalin kohtaa. Esc lopettaa lisäämisen. Osoittimen vieressä näkyy, mitä seuraava napsautus tekee."
-    note: "Lähennä ja loitonna karttaa näppäinyhdistelmillä ⌘+ ja ⌘−."
-  - title: "Vie radat MeOSiin"
-    text: "Valitse **Vie IOF XML…** ja vie tiedosto MeOSiin. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
+    note: "Suurenna ja pienennä karttaa näppäinyhdistelmillä ⌘+ ja ⌘−."
+  - title: "Vie radat"
+    text: "Valitse **Vie IOF XML…** ja vie tiedosto tulospalveluohjelmaasi. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
 
 help:
   heading: "Tuki ja palaute"
