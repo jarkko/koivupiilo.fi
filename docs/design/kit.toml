@@ -207,6 +207,14 @@ milestone_branches = ["milestone/*"]
 seo = 0.6
 reason = "The error page is noindex on purpose, so a direct visit to /404.html never lands in a search index. Lighthouse scores that as its is-crawlable audit failing (0.63); every other SEO audit on the page passes."
 
+[perf.budgets."/ratametsuri/beta/"]
+seo = 0.6
+reason = "The beta tester page is noindex on purpose (D28): only the invitation links to it, and it must not land in a search index. Lighthouse scores that as its is-crawlable audit failing (0.66); every other SEO audit on the page passes."
+
+[perf.budgets."/en/ratametsuri/beta/"]
+seo = 0.6
+reason = "The English beta tester page is noindex on purpose (D28), as the Finnish one. Lighthouse scores that as its is-crawlable audit failing (0.66); every other SEO audit on the page passes."
+
 # Deterministic geometry on every route: overflow, 44 px tap targets, clipped or truncated text.
 [invariants]
 # Make: command = "make invariants"
