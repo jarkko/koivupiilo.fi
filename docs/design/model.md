@@ -43,6 +43,7 @@ language link. Footer: email, business ID, imprint, language link.
 | About | `/tietoa/` | `/en/about/` | Verify the person (J4, J5) | — | Business ID | Low |
 | Contact | `/yhteys/` | `/en/contact/` | Write a good first email (J1–J3) | Other channels | Imprint | Low |
 | Product page (D24) | `/ratametsuri/` | `/en/ratametsuri/` | See what Ratametsuri does and ask for the beta | Check the Mac it needs | Apply through the survey (D27) | Low: one screen, a few lines, one link |
+| Beta tester page (D28) | `/ratametsuri/beta/` | `/en/ratametsuri/beta/` | Install the beta and set a first course | Write for help or with feedback | — | Low: install card, four steps, one email address |
 | 404 | `/404.html` | — | Get back on track, in both languages | | | Minimal |
 
 ## Trust moments
@@ -287,3 +288,22 @@ Technologist", "three core service areas", "Fortune 500", "success stories",
   just call it a private beta and be done with it".
   Dissent: the agent first argued for keeping the email form for sign-up volume;
   withdrawn, since volume is not the goal.
+
+- **D28 (2026-11-28, Jarkko, relayed by the metamorphosis coordinator: "do what you recommended. let the site orca do it").**
+  The button in a Ratametsuri beta invitation leads to a beta tester page,
+  `/ratametsuri/beta/` and `/en/ratametsuri/beta/`. It tells an invited tester how
+  to get the app, takes them from a new event to a course exported to MeOS, and
+  gives jarkko@koivupiilo.fi for help and feedback. It is public (no login, no invite
+  check) but `noindex`, out of `sitemap.xml` and out of every navigation: only the
+  invitation links to it. How testers get the build is not decided, so the install
+  section is one channel-free slot in `src/_data/ratametsuri/beta/install.yml`; while
+  it has no link the page says "Tulossa pian" / "Available soon", and a filled link
+  adds `data-beta-links-ready` to both pages, which launchpad's send guard waits for.
+  Supersedes: nothing. The page names no channel, D26's TestFlight included: launchpad
+  (2026-11-28) says how testers get the build is open until Jarkko answers.
+  Changed: Places above; `src/_layouts/ratametsuri-beta.erb`,
+  `src/_data/ratametsuri/beta/`, `src/_data/routes.yml`, `src/sitemap.erb`,
+  `src/ratametsuri/style.css`; `docs/design/kit.toml` routes;
+  `design/shoot-ratametsuri-beta.mjs`.
+  Evidence: anecdote or opinion: Jarkko's request (issue #8).
+  Dissent: none.

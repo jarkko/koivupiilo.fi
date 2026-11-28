@@ -1,0 +1,101 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "bc5730e76d4ce32fb1fc82743c9a0726923f3623acac32cd0d50668edbaca5da",
+  "head_sha": "f6181792ef57a9821e05a5e2cfd7adb5e2a2e8bb",
+  "reviewer_run_id": "ctx_2ad4c2b2199a / term_2ec35c56-dd2a-4a72-a989-7fef1ebb9f51 / task_f73599db03c2",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": ["W0", "W3"],
+  "regions": ["fi_FI", "en_GB"],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/soon-report.json", "docs/design/reviews/evidence/bc5730e7/ready-report.json"],
+      "note": "One primary action in the live slot; the empty slot is an informational status. All visible link targets measured at least 44 by 44. Status has text. No user data or destructive operations. Wording was expressly excluded from this layout-only dispatch. F1 is recorded separately as an internal containment failure at the large default font."
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/built-ready-contracts.json", "docs/design/reviews/evidence/bc5730e7/soon-report.json", "docs/design/reviews/evidence/bc5730e7/ready-report.json"],
+      "note": "The D28 place and install readiness states are implemented; both beta pages expose noindex and are absent from the sitemap. W3 and bilingual route parity were exercised. W0 means the affected onboarding/empty-state walk here, not a fresh claim about the unrelated home-page pass line."
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/soon-report.json", "docs/design/reviews/evidence/bc5730e7/ready-report.json", "docs/design/reviews/evidence/bc5730e7/quality-assessment.md"],
+      "note": "Readiness is visible, setup is sequential, and the help address supplies recovery. No form, hidden state, loading operation or user-created data exists on this page. The quality critique identifies a recognition improvement without treating it as a missing model requirement."
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/soon-report.json", "docs/design/reviews/evidence/bc5730e7/ready-report.json", "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-before.jpg", "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-300ms.jpg", "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-after.jpg"],
+      "note": "Keyboard order, skip activation, language switch and Back, mailto activation with a subject, and live install-link activation passed. OS mail launch and external downloading were intercepted. Ordinary/reduced-motion rendering and before/300ms/settled language navigation captures were checked; no transient form states exist."
+    },
+    {
+      "id": "platform",
+      "result": "fail",
+      "blocking": false,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/ready-report.json", "docs/design/reviews/evidence/bc5730e7/F1-fi-light-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/F1-en-dark-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/zoom-report.json"],
+      "note": "F1: the primary link spills into its card padding at 390 px/default-font 32 in both languages, themes and regions. Native Chrome page zoom at every offered step from 100 through 200 percent passes, as does 320 px reflow at the normal default. No content/function loss or WCAG resize-text failure is claimed for F1."
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/soon-report.json", "docs/design/reviews/evidence/bc5730e7/ready-report.json"],
+      "note": "The page follows system appearance, with no theme control or visible UUID. No real people or new unapproved imagery are introduced."
+    },
+    {
+      "id": "web-quality",
+      "result": "fail",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/ready-report.json", "docs/design/reviews/evidence/bc5730e7/author-soon.log", "docs/design/reviews/evidence/bc5730e7/author-ready.log", "docs/design/reviews/evidence/bc5730e7/zoom-report.json", "docs/design/reviews/evidence/bc5730e7/gate.json", "docs/design/reviews/evidence/bc5730e7/contrast-check.json"],
+      "note": "The restored-source ds gate passes with zero errors and 47 disclosed warnings; its three new-page contrast uncertainties were checked manually, with keyboard glyph contrast 15.19/15.59 and footer contrast 6.68/7.83. The independent internal-overflow check still finds F1 in eight filled-slot matrix cells: the link row has scrollWidth 248 and clientWidth 225. The author's check passes because it checks document overflow, which remains zero. Per the dispatch, a real visible defect returns a failing verdict; baseline approvals are withheld until correction and a new review."
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/built-ready-contracts.json", "docs/design/reviews/evidence/bc5730e7/quality-assessment.md"],
+      "note": "The install slot, four steps, one help address, public/noindex status and same-page bilingual navigation match D28. No distribution channel or new flow is assumed."
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/live-product-orca.jpg", "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-en-GB-font16.jpg", "docs/design/reviews/evidence/bc5730e7/quality-assessment.md"],
+      "note": "The actual product page and Direction D were compared. Typography, paper/ink/purple, the gutter and course symbols carry through; this is a coherent onboarding extension. F1 is a responsive sizing defect rather than an alternate direction."
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/baseline-manifest.json", "docs/design/reviews/evidence/bc5730e7/soon-report.json"],
+      "note": "The sixteen added baselines depict the intended empty state and were inspected. There is no prior beta baseline to preserve. No baseline approval is granted by this failing review; F1 requires a corrected head and review even though the default empty-state pictures are intended."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "major",
+      "rubric": "platform",
+      "walk": "W0",
+      "message": "Both /ratametsuri/beta/ and /en/ratametsuri/beta/, filled install slot, 390x844, browser default font 32 px, light and dark, fi_FI and en_GB: the install link is 248.22 px wide in a 224.81 px content row. Its 23.41 px internal overflow consumes almost the entire right inset, leaving only about 1.8 px between the button and card edge instead of the intended 25 px. The button remains readable and usable and the document itself does not overflow, so this is not reported as a WCAG content-loss failure. Fix the primary flex item's containment: allow it to shrink, cap it to the available row width, and reduce its horizontal padding for the narrow/large-text layout so the label wraps cleanly while preserving a clear inset and focus ring; retain both approved labels. Recheck both routes, themes and regions at 390/default-font 32 and 320 reflow. The dispatch asks for a failing verdict for a real defect, including one in the tested live-link state.",
+      "evidence": ["docs/design/reviews/evidence/bc5730e7/ready-report.json", "docs/design/reviews/evidence/bc5730e7/F1-fi-light-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/F1-fi-dark-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/F1-en-light-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/F1-en-dark-install-crop.jpg", "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-fi-FI-font32.jpg", "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-en-GB-font32.jpg"]
+    }
+  ],
+  "no_further_issues_reason": "The independent production walk covered 48 empty-slot and 48 live-slot layout cases: both routes in both regions and appearances, 390/768/1440/320 at default 16, and 390/1440 at actual default 32. Sixteen keyboard/language/mail/install journeys passed; 48 native Chrome page-zoom cases covered 100/110/125/150/175/200 percent. The noindex/sitemap/readiness contract and language destination were checked in the actual builds. F1 was the only internal containment failure; no other measured clipping, document overflow, unreachable target, hidden keyboard focus or broken recovery was found. Larger-text email wrapping remains readable. Quality proposals are separated in the critique; wording, real hardware, Safari, screen-reader speech, an OS mail client and an actual download/install are unclaimed.",
+  "model_changes": [
+    {
+      "description": "Adds the bilingual beta tester place and its channel-free install readiness state, with noindex, sitemap exclusion and the launchpad readiness marker; decided by D28.",
+      "decision_ref": "D28"
+    }
+  ],
+  "baselines_approved": [],
+  "verdict": "fail"
+}

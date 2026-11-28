@@ -1,0 +1,15 @@
+reviewer-ready-fi-phone-light ok links=1 marker=true
+reviewer-ready-fi-phone-dark ok links=1 marker=true
+reviewer-ready-fi-tablet-light ok links=1 marker=true
+reviewer-ready-fi-tablet-dark ok links=1 marker=true
+reviewer-ready-fi-desktop-light ok links=1 marker=true
+reviewer-ready-fi-desktop-dark ok links=1 marker=true
+reviewer-ready-en-phone-light ok links=1 marker=true
+reviewer-ready-en-phone-dark ok links=1 marker=true
+reviewer-ready-en-tablet-light ok links=1 marker=true
+reviewer-ready-en-tablet-dark ok links=1 marker=true
+reviewer-ready-en-desktop-light ok links=1 marker=true
+reviewer-ready-en-desktop-dark ok links=1 marker=true
+reviewer-ready-fi-phone-xl ok
+reviewer-ready-en-phone-xl ok
+all checks passed

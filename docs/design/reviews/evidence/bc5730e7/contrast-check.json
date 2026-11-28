@@ -1,0 +1,90 @@
+[
+  {
+    "lang": "fi",
+    "scheme": "light",
+    "values": [
+      {
+        "selector": ".bp-tip > kbd:nth-child(2)",
+        "color": "rgb(29, 26, 36)",
+        "background": "rgb(244, 241, 234)",
+        "backgroundElement": "KBD",
+        "ratio": 15.191531391927965,
+        "font": "13.125px"
+      },
+      {
+        "selector": "footer > p",
+        "color": "rgb(88, 82, 95)",
+        "background": "rgb(244, 241, 234)",
+        "backgroundElement": "BODY",
+        "ratio": 6.6796375917055615,
+        "font": "15px"
+      }
+    ]
+  },
+  {
+    "lang": "fi",
+    "scheme": "dark",
+    "values": [
+      {
+        "selector": ".bp-tip > kbd:nth-child(2)",
+        "color": "rgb(236, 232, 241)",
+        "background": "rgb(19, 16, 24)",
+        "backgroundElement": "KBD",
+        "ratio": 15.586963985207435,
+        "font": "13.125px"
+      },
+      {
+        "selector": "footer > p",
+        "color": "rgb(171, 164, 184)",
+        "background": "rgb(19, 16, 24)",
+        "backgroundElement": "BODY",
+        "ratio": 7.833133178890795,
+        "font": "15px"
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "scheme": "light",
+    "values": [
+      {
+        "selector": ".bp-tip > kbd:nth-child(2)",
+        "color": "rgb(29, 26, 36)",
+        "background": "rgb(244, 241, 234)",
+        "backgroundElement": "KBD",
+        "ratio": 15.191531391927965,
+        "font": "13.125px"
+      },
+      {
+        "selector": "footer > p",
+        "color": "rgb(88, 82, 95)",
+        "background": "rgb(244, 241, 234)",
+        "backgroundElement": "BODY",
+        "ratio": 6.6796375917055615,
+        "font": "15px"
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "scheme": "dark",
+    "values": [
+      {
+        "selector": ".bp-tip > kbd:nth-child(2)",
+        "color": "rgb(236, 232, 241)",
+        "background": "rgb(19, 16, 24)",
+        "backgroundElement": "KBD",
+        "ratio": 15.586963985207435,
+        "font": "13.125px"
+      },
+      {
+        "selector": "footer > p",
+        "color": "rgb(171, 164, 184)",
+        "background": "rgb(19, 16, 24)",
+        "backgroundElement": "BODY",
+        "ratio": 7.833133178890795,
+        "font": "15px"
+      }
+    ]
+  }
+]

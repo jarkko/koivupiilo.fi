@@ -1,0 +1,82 @@
+[
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+    "sha256": "07edb636c2a83946179e04d588b9e434db53c6eded50b9e3bc7f6f3fa82ccb2f",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+    "sha256": "07edb636c2a83946179e04d588b9e434db53c6eded50b9e3bc7f6f3fa82ccb2f",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+    "sha256": "27493f4ef27960a4bf4a852105684d84ddd14669cf0027e959f598cb8cae8976",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+    "sha256": "27493f4ef27960a4bf4a852105684d84ddd14669cf0027e959f598cb8cae8976",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+    "sha256": "0de13be496746432252f77a9d6e5bd88148e07a730434f2d6c0bfee755241f4a",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+    "sha256": "0de13be496746432252f77a9d6e5bd88148e07a730434f2d6c0bfee755241f4a",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+    "sha256": "b0c045df25a36664816bc89aecb59a66dc0d116bb3ee9a311e50787b2fcde320",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+    "sha256": "b0c045df25a36664816bc89aecb59a66dc0d116bb3ee9a311e50787b2fcde320",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+    "sha256": "3329f21d2fc7a48faaef4fa7f51ca47a3bef6d75fa1bc9b43d62d6395ca2882a",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+    "sha256": "50dbfe538872abd9c740188e514e3a237cb1992368e25c6a3b403472cc248b7c",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+    "sha256": "63b7458c57390566e5048afca3e87a899f3f3250257771fa13b2764637787645",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+    "sha256": "63b7458c57390566e5048afca3e87a899f3f3250257771fa13b2764637787645",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+    "sha256": "9fdf4794a1db7a897cad5acedc5a59389c4f86051c46174ee437ec43396e7d2e",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+    "sha256": "9fdf4794a1db7a897cad5acedc5a59389c4f86051c46174ee437ec43396e7d2e",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+    "sha256": "f5355d614714630b699fe868ac6db2b033bdfbe7f0c6b0aa9e3613371b063956",
+    "review": "visually inspected; approval withheld by failing verdict"
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+    "sha256": "f5355d614714630b699fe868ac6db2b033bdfbe7f0c6b0aa9e3613371b063956",
+    "review": "visually inspected; approval withheld by failing verdict"
+  }
+]

@@ -1,0 +1,23 @@
+# THE BETA INSTALL SLOT: the one place to fill in when testers can get the app.
+#
+# Shown on /ratametsuri/beta/ and /en/ratametsuri/beta/. How testers install the build is not decided
+# yet, so nothing here names a channel.
+#
+# - While every `url` below is "", both pages show "Tulossa pian" / "Available soon" and no link.
+# - Fill in a `url` (a full https:// address) and that link goes live on both pages. The build
+#   refuses anything that isn't https://, so a placeholder can never reach a visitor.
+# - A filled `url` also puts data-beta-links-ready on both pages' <html> element. The invitation
+#   sender waits for it, so filling in the link is the only step.
+# - `note` is optional: the install steps for the chosen channel, in both languages, shown above
+#   the links. Leave it "" if the link needs no explaining.
+# - Add more links by copying an entry (e.g. a second download).
+
+note:
+  fi: ""
+  en: ""
+
+links:
+  - url: ""
+    label:
+      fi: "Asenna Ratametsuri"
+      en: "Install Ratametsuri"

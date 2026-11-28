@@ -1,0 +1,15 @@
+reviewer-soon-fi-phone-light ok links=0 marker=false
+reviewer-soon-fi-phone-dark ok links=0 marker=false
+reviewer-soon-fi-tablet-light ok links=0 marker=false
+reviewer-soon-fi-tablet-dark ok links=0 marker=false
+reviewer-soon-fi-desktop-light ok links=0 marker=false
+reviewer-soon-fi-desktop-dark ok links=0 marker=false
+reviewer-soon-en-phone-light ok links=0 marker=false
+reviewer-soon-en-phone-dark ok links=0 marker=false
+reviewer-soon-en-tablet-light ok links=0 marker=false
+reviewer-soon-en-tablet-dark ok links=0 marker=false
+reviewer-soon-en-desktop-light ok links=0 marker=false
+reviewer-soon-en-desktop-dark ok links=0 marker=false
+reviewer-soon-fi-phone-xl ok
+reviewer-soon-en-phone-xl ok
+all checks passed

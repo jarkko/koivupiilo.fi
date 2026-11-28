@@ -1,0 +1,1242 @@
+{
+  "head": "f6181792ef57a9821e05a5e2cfd7adb5e2a2e8bb",
+  "verdict": "fail",
+  "finding": "F1",
+  "files": [
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/F1-en-dark-install-crop.jpg",
+      "bytes": 35248,
+      "sha256": "f43e428d18831a7ee83ce0ac5529fa5b8e7eec91da1f1f093d3850d310fb03c5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/F1-en-light-install-crop.jpg",
+      "bytes": 36664,
+      "sha256": "5705020e1541dac4ebac0bff38585896ab967f4f16fbdaac7e5372388bc029ed"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/F1-fi-dark-install-crop.jpg",
+      "bytes": 32548,
+      "sha256": "828c84aa5680e54ed9d403be9d2d3894386cf01f6ef23512589cff56e1881b12"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/F1-fi-light-install-crop.jpg",
+      "bytes": 34092,
+      "sha256": "17362938fe9e9b79f4fc06fee5790c847d4005e3dd53ba2cf2da1fe1bf543762"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/author-ready.log",
+      "bytes": 720,
+      "sha256": "2cc8fb81f1496fc4295a8f7519f2e9642a975f61ac94f07a248293112fd685c6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/author-soon.log",
+      "bytes": 718,
+      "sha256": "28cb7c2cf50b195e14a3630343d018f630e59e5f4e5bf39a36752f7e6cd850a6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/baseline-manifest.json",
+      "bytes": 3875,
+      "sha256": "839b39133dbe3e8f6ee6bab6e308ddb808bdfb331a00958a9ce4ffd8d10c2df3"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/baseline-sheet-1.jpg",
+      "bytes": 202821,
+      "sha256": "68aee230d14e215d3a6e22dad17aaf1cce9578d1e19d20d8fdf8619471bcfa92"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/baseline-sheet-2.jpg",
+      "bytes": 197046,
+      "sha256": "a0cf03819c4baf7542cb820f95674165a05328e408cd1cf95c792db2849a4258"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/build-ready.log",
+      "bytes": 1840,
+      "sha256": "2c88bb012fec07fc3edaeb895025adb23981cc775406cf4ce5c06bff7a4fb8c9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/build-restored.log",
+      "bytes": 1840,
+      "sha256": "4bb42a02ac361dc5d9268015ddfffd2686e94b456fd0961d6f7229d67170148c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/build-soon.log",
+      "bytes": 1840,
+      "sha256": "270e2526ba58b4cbdb05db19316162523db3ed5621cdc9ea50456285b2857e42"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/built-ready-contracts.json",
+      "bytes": 276,
+      "sha256": "92f172bad10ade0470ef2dd3fa56f90b1b017a783806a2f53a1908513d5af669"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ci-status.json",
+      "bytes": 2150,
+      "sha256": "8559f21ab51645405247d757177aa84803451bc2fddaa1a813babfe18ba1882e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contact-1.jpg",
+      "bytes": 140784,
+      "sha256": "c65a41bde1f01fc57e8ea1e6fbb1ac003356cbc7c2be437f664a34d35366972f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contact-2.jpg",
+      "bytes": 108631,
+      "sha256": "02cf49ac0ae977b7d2eaa2b34b91ed3210268342c030212e1fdb313d745085bb"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contact-3.jpg",
+      "bytes": 136986,
+      "sha256": "c8de57894013c76e5af6dd820a9579ceb6c608e92dad2a749c2357d61408b3cb"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contact-4.jpg",
+      "bytes": 104907,
+      "sha256": "9d2d74ef5dd9f1a15e96e5b71f100cd8086a851d2e39b2c1eed0ccd8c4407c16"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contrast-check.json",
+      "bytes": 2183,
+      "sha256": "1d2982f6eab78db11de89bed7b575f34bd6b34e3924d32e171dd5853a5f536bc"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/contrast-check.mjs",
+      "bytes": 1720,
+      "sha256": "87392a0f300aa3f1a135e45f1f959fcf7db3014b9b6dd0cb4040713295c222c8"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/footer-en-dark.jpg",
+      "bytes": 53716,
+      "sha256": "90f9654645214249990ba9277d1cb043eca81cb157f3d50797993c92a0957691"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/footer-en-light.jpg",
+      "bytes": 54878,
+      "sha256": "ff8dab3afebd9c6b5995e4c056c4416ce70fb04d8d3ffa873c8a5366e3e3e6ab"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/footer-fi-dark.jpg",
+      "bytes": 49241,
+      "sha256": "dcc36310b9064a0d57b392c1d87e0ded8770290cf8954d48f4e3fc97bedfb193"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/footer-fi-light.jpg",
+      "bytes": 50242,
+      "sha256": "279144d225e1fcfce05da70fd23eada8ffb21753242d0aecf8ad4ba09323b7b2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/gate-warnings.md",
+      "bytes": 18960,
+      "sha256": "6799e8409aa73df88d0fd548670e05ae79c9829e8918c6f6f41fe300b1a01452"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/gate.json",
+      "bytes": 43248,
+      "sha256": "a61f651a0c7a48eedfe2454399830ad732358301f66413536028faa5eecc67e2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/gate.stderr",
+      "bytes": 775,
+      "sha256": "f2217ec51ec90ee3940d69954005c8cd15a87e9ee96d51664868988377bad044"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/handoff.md",
+      "bytes": 3342,
+      "sha256": "2ea2e2a0b65794d7a4615479a32d0bee35ba5ef649ef4c59708461cd54816728"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/live-product-orca.jpg",
+      "bytes": 244227,
+      "sha256": "a18e583040050f49d2e5c4866692ab33751eaf03b7e1e23dea3dd5d50060fc78"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-en-1440-dark.jpg",
+      "bytes": 56761,
+      "sha256": "dce7ae7814c4b6773665dd00af954edcbddd68ee413df145675b6b1ecd409ca3"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-en-1440-light.jpg",
+      "bytes": 55774,
+      "sha256": "22268284ef3929153f3fc20d019947698546d2bd35a961d6736abf3a3c96005d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-en-390-dark.jpg",
+      "bytes": 36595,
+      "sha256": "792b4bd88e6ccc348c8b2e6c00d74ef8f68cfcc0ca175815951495df655e8fe4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-en-390-light.jpg",
+      "bytes": 37275,
+      "sha256": "8db85508b54f5a99f552d6fdb8146c2285e56e8003798ad48a15477d09180049"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-fi-1440-dark.jpg",
+      "bytes": 56732,
+      "sha256": "45e39c009316bc9505924cc0b13db09d4903a3ad7240e12f1854f8900ec5650e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-fi-1440-light.jpg",
+      "bytes": 57823,
+      "sha256": "c0e255b7b91a72c0b0502ae906ed0b90a4089d8bb4a5e6da27ff66fa32859b86"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-fi-390-dark.jpg",
+      "bytes": 36143,
+      "sha256": "9ef533c2fa8b8bd52a0375016912724a63d7855bfd40f2b6f7787f996957422b"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/product-fi-390-light.jpg",
+      "bytes": 36652,
+      "sha256": "c3212e35b491ed616668bf8caa77c173c9226b326605f90854bc2f1d8259aba3"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/quality-assessment.md",
+      "bytes": 5745,
+      "sha256": "6e0c2145f7a899ae823970d728850e2a611a8ce6d960449ec1c55601376fdeb5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-en-GB-font16.jpg",
+      "bytes": 109275,
+      "sha256": "03a2c28d9ae4301d21ba95fbcd6f1c1866301506429feade5d7a92e967a723e5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-en-GB-font32.jpg",
+      "bytes": 258990,
+      "sha256": "9abab6a5dd57a48d2bc501a2e0fb061e5e76f2cc0f079296ad630d3959f1fc12"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-fi-FI-font16.jpg",
+      "bytes": 109275,
+      "sha256": "03a2c28d9ae4301d21ba95fbcd6f1c1866301506429feade5d7a92e967a723e5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-fi-FI-font32.jpg",
+      "bytes": 258990,
+      "sha256": "9abab6a5dd57a48d2bc501a2e0fb061e5e76f2cc0f079296ad630d3959f1fc12"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-focus0.jpg",
+      "bytes": 110624,
+      "sha256": "a09d56821414c18b5fd3e998b6eb7162640c5ab27e3b2f2676c1e2cb89942013"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-focus2.jpg",
+      "bytes": 108137,
+      "sha256": "0ad0284fb07912e7d0e3663c6df26946021f0df3d6e570efe385ab16aa4bbcd0"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-install-focus.jpg",
+      "bytes": 107349,
+      "sha256": "4cca1b1d1af8a5dfe78e3da775fc9c09f1f45b0303c153009b0e0aa7cd0d4c33"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-switch-300ms.jpg",
+      "bytes": 99229,
+      "sha256": "8414171e0d64918df111f9c92790bf5ae3caf0ef02a3049eb155f4dda8ca65c6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-switch-after.jpg",
+      "bytes": 99454,
+      "sha256": "e8d4d5dd3d5dfda4ad2eeff6d4645f45e4bd5ff2ecba6518084d1e43e2624797"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-dark-switch-before.jpg",
+      "bytes": 99717,
+      "sha256": "35f8d0b1b97569cb62d7c8f9bd9eabb80115598554692dda9bd27ece28ea3160"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-en-GB-font16.jpg",
+      "bytes": 111830,
+      "sha256": "9a967000a00ae9854290d213129b4319fcd845c0ef83bafa5e8021d4e0d35776"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-en-GB-font32.jpg",
+      "bytes": 266259,
+      "sha256": "55ae1814dffa85b220b7bcca6e0f569d8f085691596bebb64b81cfe2bc21b011"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-fi-FI-font16.jpg",
+      "bytes": 111830,
+      "sha256": "9a967000a00ae9854290d213129b4319fcd845c0ef83bafa5e8021d4e0d35776"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-fi-FI-font32.jpg",
+      "bytes": 266259,
+      "sha256": "55ae1814dffa85b220b7bcca6e0f569d8f085691596bebb64b81cfe2bc21b011"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-focus0.jpg",
+      "bytes": 112793,
+      "sha256": "c780700b8ccdaca73fa5dde12bdd624a1dc44b92a6217049bd40c0aac81adbc9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-focus2.jpg",
+      "bytes": 110221,
+      "sha256": "efd04305d423203aa2ac013bd10406a789a2d006e0c0769a48e734b5395bb235"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-install-focus.jpg",
+      "bytes": 109399,
+      "sha256": "f64beabf31e71f1f146ad226242b19fe0d881c35566dd8ae989d75c4056885bc"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-switch-300ms.jpg",
+      "bytes": 101638,
+      "sha256": "f3014c732f6947894589075ae39214bbf69c103e40250102150643fe3e2b60bc"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-switch-after.jpg",
+      "bytes": 101687,
+      "sha256": "76f1f9170503cb01a5e6f23b3b05045b44cddced0c629d6bbf2b1aba8c79979c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-1440-light-switch-before.jpg",
+      "bytes": 101642,
+      "sha256": "0bec04977ddf3a8b87df018f9226dfb9cd1fc1e953929f87735d40f8c90d7370"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-320-dark-en-GB-font16.jpg",
+      "bytes": 93363,
+      "sha256": "5f987007555bd6f97c5d13f6e9325f722d66f357b462b0ead9eb4de1c86226d2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-320-dark-fi-FI-font16.jpg",
+      "bytes": 93363,
+      "sha256": "5f987007555bd6f97c5d13f6e9325f722d66f357b462b0ead9eb4de1c86226d2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-320-light-en-GB-font16.jpg",
+      "bytes": 95584,
+      "sha256": "2feefab294454446fca9e78006de816426f1140b57ea858869fac05f3fcdfcde"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-320-light-fi-FI-font16.jpg",
+      "bytes": 95584,
+      "sha256": "2feefab294454446fca9e78006de816426f1140b57ea858869fac05f3fcdfcde"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-en-GB-font16.jpg",
+      "bytes": 94229,
+      "sha256": "3fd7899d0f8ce09ccb50df33da93f1c392e0429eb681bf0d906b713c5d756492"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-en-GB-font32.jpg",
+      "bytes": 231163,
+      "sha256": "e2be6fbab1a540d2bb9eb6af4555f7d5b4eef08cb12e975d440279265ddd32b6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-fi-FI-font16.jpg",
+      "bytes": 94229,
+      "sha256": "3fd7899d0f8ce09ccb50df33da93f1c392e0429eb681bf0d906b713c5d756492"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-fi-FI-font32.jpg",
+      "bytes": 231163,
+      "sha256": "e2be6fbab1a540d2bb9eb6af4555f7d5b4eef08cb12e975d440279265ddd32b6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-focus0.jpg",
+      "bytes": 46962,
+      "sha256": "927c5b0a6c62cda0851b91b5ab07482edad71392374f09903c3cc7788ad2835e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-focus2.jpg",
+      "bytes": 46276,
+      "sha256": "a6f446bcf7c6e4b0339fccc63deee3f16bf7e7acc2ec9b817e141ba14da3c8eb"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-install-focus.jpg",
+      "bytes": 44825,
+      "sha256": "1e9abae4d379728b3807e9c4bb83e92b8e6d11424ceec5bc1bfe038f4d8435fe"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-switch-300ms.jpg",
+      "bytes": 40756,
+      "sha256": "1bcdd3f7544ddf3ee51ecc0e4ee9006c9ebe7ba539927a1a46ba451d99921036"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-switch-after.jpg",
+      "bytes": 40998,
+      "sha256": "75d998c48e26d9a35a8509bbe1b401e6184b5bccc36ef16354d6d120925f2bc4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-dark-switch-before.jpg",
+      "bytes": 41697,
+      "sha256": "8f9395a1b6848931e35a5771786810246badb09c3de17e6349b4816973ea6e90"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-en-GB-font16.jpg",
+      "bytes": 96186,
+      "sha256": "0272070f707340faa6a15cfacf2c17a164711681e42ac69041d7e78a70d9f2ab"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-en-GB-font32.jpg",
+      "bytes": 237587,
+      "sha256": "49a131ea997f9b68f3b3d6586711ce3db3eb47041b92bd8059089f122e0bc03c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-fi-FI-font16.jpg",
+      "bytes": 96186,
+      "sha256": "0272070f707340faa6a15cfacf2c17a164711681e42ac69041d7e78a70d9f2ab"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-fi-FI-font32.jpg",
+      "bytes": 237587,
+      "sha256": "49a131ea997f9b68f3b3d6586711ce3db3eb47041b92bd8059089f122e0bc03c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-focus0.jpg",
+      "bytes": 48113,
+      "sha256": "fbfeee6c422f276f3d5e6adfb06bb1e1b50d64128de170e80dea9c6bf6988955"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-focus2.jpg",
+      "bytes": 47385,
+      "sha256": "16f466e4b9a93a2abb248d3bed415f236d2fb9181db395e7cc9b9d48823b4122"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-install-focus.jpg",
+      "bytes": 45885,
+      "sha256": "7d73e55dd636ecc0746797a3ba4976d709f84143f09a43d8cebaa6ad2fd2cbcd"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-switch-300ms.jpg",
+      "bytes": 41637,
+      "sha256": "4057841006db92b61708debd98aea6960c3f79a3137d82b8a9b34df5dcd91e40"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-switch-after.jpg",
+      "bytes": 41923,
+      "sha256": "ca05c47accafb223898b8939850682e2a208730c9d722330018d6a6a15e48716"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-390-light-switch-before.jpg",
+      "bytes": 42594,
+      "sha256": "ab0f1e9772340c74d568fd9a27851c707b5a5b877a93e975bbe5566bd2080160"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-768-dark-en-GB-font16.jpg",
+      "bytes": 104326,
+      "sha256": "fae89542398c8fbbdecfdebc06a1b6f93617780df58f329f17105f2b6cc2e29d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-768-dark-fi-FI-font16.jpg",
+      "bytes": 104326,
+      "sha256": "fae89542398c8fbbdecfdebc06a1b6f93617780df58f329f17105f2b6cc2e29d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-768-light-en-GB-font16.jpg",
+      "bytes": 106421,
+      "sha256": "98189d91c6206a915fa448ae48a09a60ec6fbf03f1ef76868d5273d16fd42e73"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-en-768-light-fi-FI-font16.jpg",
+      "bytes": 106421,
+      "sha256": "98189d91c6206a915fa448ae48a09a60ec6fbf03f1ef76868d5273d16fd42e73"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-en-GB-font16.jpg",
+      "bytes": 109989,
+      "sha256": "698f1e14f0f7a9407e26883a8b5e83dd08b686eb60fd580aa8b6d917d64da45e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-en-GB-font32.jpg",
+      "bytes": 265035,
+      "sha256": "8fb87562447f0ec26c67fc4c44d5186898e78eb409afcebb0c6d126f15c1045f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-fi-FI-font16.jpg",
+      "bytes": 109989,
+      "sha256": "698f1e14f0f7a9407e26883a8b5e83dd08b686eb60fd580aa8b6d917d64da45e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-fi-FI-font32.jpg",
+      "bytes": 265035,
+      "sha256": "8fb87562447f0ec26c67fc4c44d5186898e78eb409afcebb0c6d126f15c1045f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-focus0.jpg",
+      "bytes": 110556,
+      "sha256": "9e2f320a5addd2715dd7a589aa3ceef9d6b1fedd0d35eb679497d5cd7a5ea6c3"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-focus2.jpg",
+      "bytes": 108171,
+      "sha256": "0a2ed47d92f745b917341fe2233f08e17bcfecb6ba5ee59a85fb24e1e5e343b2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-install-focus.jpg",
+      "bytes": 107401,
+      "sha256": "698f7d04360e0ce41e21db58972a1ede40ead474c97a3952efcdb5ff4e4877cf"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-switch-300ms.jpg",
+      "bytes": 99173,
+      "sha256": "06acf78d367c83fa24c307da352f630f1243e20736926314006a828fca2b0909"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-switch-after.jpg",
+      "bytes": 99340,
+      "sha256": "02b018b41dba64fd4ce843747223a8b938d5a6c2b859d012848bec5a369ea6d4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-dark-switch-before.jpg",
+      "bytes": 99702,
+      "sha256": "ef307e434e73b395527b164e23eed33be6eb3f4a00d359f2f0341f2890679c7d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-en-GB-font16.jpg",
+      "bytes": 112446,
+      "sha256": "4b9dff4b71b268eae66bdf18b076630a11680f89d1c2a73c914fcf6d423ed5cc"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-en-GB-font32.jpg",
+      "bytes": 272247,
+      "sha256": "e522fd886cdaf8c7b852a0cdd4d605f84b5296471c1a3f1592e93e0580c2b334"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-fi-FI-font16.jpg",
+      "bytes": 112446,
+      "sha256": "4b9dff4b71b268eae66bdf18b076630a11680f89d1c2a73c914fcf6d423ed5cc"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-fi-FI-font32.jpg",
+      "bytes": 272247,
+      "sha256": "e522fd886cdaf8c7b852a0cdd4d605f84b5296471c1a3f1592e93e0580c2b334"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-focus0.jpg",
+      "bytes": 112895,
+      "sha256": "6094fb0552ba94aab1aedebc3a71db3fbe569339c5f6b2d227841ccd384a62c5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-focus2.jpg",
+      "bytes": 110349,
+      "sha256": "65eba4df476d1ae2d2e16f69d15d9c2621e0efa2e087930f3c3e9cb3c2b21fc1"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-install-focus.jpg",
+      "bytes": 109574,
+      "sha256": "761440bba6e2edbe81e59eaab5b857dc6702dea9cd5d240c6c425399b2cc5f6f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-switch-300ms.jpg",
+      "bytes": 101132,
+      "sha256": "10149a89ed9e0ed54edf5926244b453b3f9d705df4bd62e9658f49077c65aa8a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-switch-after.jpg",
+      "bytes": 101355,
+      "sha256": "f8286dc4f6950bcf80cfa852ab65e29f3e3045208a75ffdf3c7bbd80f9cf85c2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-1440-light-switch-before.jpg",
+      "bytes": 101770,
+      "sha256": "7abec7ba1f57f26c15a275b947a1f1b4b917def1f1e8dffdabf8a383560c449d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-320-dark-en-GB-font16.jpg",
+      "bytes": 93443,
+      "sha256": "ddd828dfe0ddb950ac5d2c06a5b271fc60176dc70dcbc742f4ac42bcf2383c03"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-320-dark-fi-FI-font16.jpg",
+      "bytes": 93439,
+      "sha256": "1e41457e1a2b58b28751125e8d8add4b0f2efd27379dfb387abfdb89c03f5858"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-320-light-en-GB-font16.jpg",
+      "bytes": 95711,
+      "sha256": "feb4fd4e4e9c87ac5037bc20a070c4d9a759ca14812118fc7d964e77e4ac5050"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-320-light-fi-FI-font16.jpg",
+      "bytes": 95711,
+      "sha256": "feb4fd4e4e9c87ac5037bc20a070c4d9a759ca14812118fc7d964e77e4ac5050"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-en-GB-font16.jpg",
+      "bytes": 95488,
+      "sha256": "0e37671bb5ce4680f3c68b60ad66942f71aa1e9dc5c8aa10ebd24374d6be5e91"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-en-GB-font32.jpg",
+      "bytes": 236800,
+      "sha256": "34c8c857fe42c93536925aa90257cbe495b1526af11ec6ac60fbd18c397e45b1"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-fi-FI-font16.jpg",
+      "bytes": 95488,
+      "sha256": "0e37671bb5ce4680f3c68b60ad66942f71aa1e9dc5c8aa10ebd24374d6be5e91"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-fi-FI-font32.jpg",
+      "bytes": 236800,
+      "sha256": "34c8c857fe42c93536925aa90257cbe495b1526af11ec6ac60fbd18c397e45b1"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-focus0.jpg",
+      "bytes": 46803,
+      "sha256": "66b2bab4c4fc12d63e4dd0a0a50504aabe1deff1d7295f1fb33f84a1a6f5d04a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-focus2.jpg",
+      "bytes": 46233,
+      "sha256": "77ff40fc8339b816caa37e735647481ed599a773879ef453b901e3be5cc1f873"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-install-focus.jpg",
+      "bytes": 44869,
+      "sha256": "8ab15384f0407c099f4188e772ba88945c824dcdff12b74679252e9bbf02368e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-switch-300ms.jpg",
+      "bytes": 40796,
+      "sha256": "a7d44fdd494a3ba376cf9fe962fdd8d08af7e48db332da6bdbb80620e4431a32"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-switch-after.jpg",
+      "bytes": 40978,
+      "sha256": "9e0c60a690c1241587b6307c663b739a46be3a15144d42b754d932c47036421b"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-dark-switch-before.jpg",
+      "bytes": 41633,
+      "sha256": "88c33fabf0922d4c30c8db7a289a344a4ece7dfd037f7126b7c28d1865d481ce"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-en-GB-font16.jpg",
+      "bytes": 97430,
+      "sha256": "cbe9f18af2124f7bd81d8ff36671eba86e5ce147772f3e05c1e6f2db90339b0b"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-en-GB-font32.jpg",
+      "bytes": 243480,
+      "sha256": "bf5ee37b1991d9444ea1ada6082b1dce96402b89b503065864cb28cafce1ab96"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-fi-FI-font16.jpg",
+      "bytes": 97430,
+      "sha256": "cbe9f18af2124f7bd81d8ff36671eba86e5ce147772f3e05c1e6f2db90339b0b"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-fi-FI-font32.jpg",
+      "bytes": 243480,
+      "sha256": "bf5ee37b1991d9444ea1ada6082b1dce96402b89b503065864cb28cafce1ab96"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-focus0.jpg",
+      "bytes": 48019,
+      "sha256": "0220caf3a39256ad0716657002335f37d10615166ed20634f820109136a5aeda"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-focus2.jpg",
+      "bytes": 47349,
+      "sha256": "db5f7e89bffea7e75e729a51eeae4d860e441fe46fa924d5af46e08cbcc49095"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-install-focus.jpg",
+      "bytes": 45893,
+      "sha256": "98c0fc0e6172d288c59f79e4017950d118b19a669cb20cb2e4b119d77c71e510"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-switch-300ms.jpg",
+      "bytes": 41694,
+      "sha256": "44e594ca87d394c478c643ab4b40f2027a7194f92e84a17167be842754f767e7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-switch-after.jpg",
+      "bytes": 41889,
+      "sha256": "817d8fc4d3d74c56a9f29fde129fcd8dea26c51b826abf201650d74a7940b24a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-390-light-switch-before.jpg",
+      "bytes": 42557,
+      "sha256": "f8a12475f10ff5de365cb38f31415abde02ed2266d7b7e69ae047a8570dd748a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-768-dark-en-GB-font16.jpg",
+      "bytes": 102016,
+      "sha256": "6ceaaa8433d9f007991a1dcf67b9232a7ae4eb22f934eb63ee39c51bcd528791"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-768-dark-fi-FI-font16.jpg",
+      "bytes": 102091,
+      "sha256": "44ce20dffc22f64e5969dba59f08cdffa88811763493dc590d35e3c77edffc1f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-768-light-en-GB-font16.jpg",
+      "bytes": 104251,
+      "sha256": "cf4d71b46ecddd9e8b321562df1f01badb016045c764116285c179d5a243213c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-fi-768-light-fi-FI-font16.jpg",
+      "bytes": 104251,
+      "sha256": "cf4d71b46ecddd9e8b321562df1f01badb016045c764116285c179d5a243213c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/ready-report.json",
+      "bytes": 171260,
+      "sha256": "28d7a35d8f48e6d9019d5c2a77c4b82d998bc2f0d8d45e5a176f2acb8a37477f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/restored-contracts.json",
+      "bytes": 163,
+      "sha256": "875f721a1a93c6ee0aac265cfc09b71d3ff953a9520c379431eed52611aae0c9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/review-notes.md",
+      "bytes": 6079,
+      "sha256": "7712c64397ff140e56fbf9e59f7bc2d0c301d01c1a8f528146d9e9ec80f0c7e2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/review-verify.json",
+      "bytes": 18932,
+      "sha256": "177ce1189811726d57b644a15f6c0c3bb70aaf14d2e961d2fe3e831fcbb24118"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/review-verify.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-en-GB-font16.jpg",
+      "bytes": 109929,
+      "sha256": "2ab2f0e8912e818b2834bfb93f6b4778d64c4fd9376d81f84da69aba64003d97"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-en-GB-font32.jpg",
+      "bytes": 262619,
+      "sha256": "779123244e9446fb4d3f77de8605c8bc40883220d57f70fe0532df2deebfd712"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-fi-FI-font16.jpg",
+      "bytes": 109929,
+      "sha256": "2ab2f0e8912e818b2834bfb93f6b4778d64c4fd9376d81f84da69aba64003d97"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-fi-FI-font32.jpg",
+      "bytes": 262619,
+      "sha256": "779123244e9446fb4d3f77de8605c8bc40883220d57f70fe0532df2deebfd712"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-focus0.jpg",
+      "bytes": 111371,
+      "sha256": "0296260b9f07003a2a8cd86715e7a720e05180942bff384f0bfec22f52dfe845"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-focus2.jpg",
+      "bytes": 109773,
+      "sha256": "b4ce61396332c61ec00cf67eb91fff979ec9164de0a1e62f09a29da5cd136c8b"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-switch-300ms.jpg",
+      "bytes": 99911,
+      "sha256": "0883d74ab169d295f09c91249ef93f82f31c772fa0c0070fafc55aa8db89dc2f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-switch-after.jpg",
+      "bytes": 100008,
+      "sha256": "6f9d2572302b863775aa5d1de28d057c1240836ac2bc4fd7420a6e1f664a3ad8"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-dark-switch-before.jpg",
+      "bytes": 100380,
+      "sha256": "50b9f782b081867df33ec643c59decf6685fd29e9c601511c1b20dcde3aa2675"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-en-GB-font16.jpg",
+      "bytes": 112234,
+      "sha256": "f3104312cbc62512c964a57a0512f4d0478d73acd8fb9ffb8d2d850718edede5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-en-GB-font32.jpg",
+      "bytes": 269685,
+      "sha256": "63102d5e95b6fd43453a4ed2923879cd3dc79f6987239f3d081a6d1812714610"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-fi-FI-font16.jpg",
+      "bytes": 112234,
+      "sha256": "f3104312cbc62512c964a57a0512f4d0478d73acd8fb9ffb8d2d850718edede5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-fi-FI-font32.jpg",
+      "bytes": 269685,
+      "sha256": "63102d5e95b6fd43453a4ed2923879cd3dc79f6987239f3d081a6d1812714610"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-focus0.jpg",
+      "bytes": 113522,
+      "sha256": "a3991cd1a0b71fa448bcc9689f840d141f3b338eac43b68fe20ce8f74a76c5fb"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-focus2.jpg",
+      "bytes": 111968,
+      "sha256": "45a0b8ea4553c02b6bda513276ba184c1fdfd51f39c2d637e17cc58ff6325da7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-switch-300ms.jpg",
+      "bytes": 101589,
+      "sha256": "09ba24152d243b5485b22ee1822686e5837bee587451f88b3b9bbb0abd9f5f41"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-switch-after.jpg",
+      "bytes": 101804,
+      "sha256": "0e766fb1dd9328bdce37200fe10909adaaf0e462895a4a9c32a510d2f0904655"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-1440-light-switch-before.jpg",
+      "bytes": 102143,
+      "sha256": "1b92ab619bee5500e5366bad17836ebe04b9033098bc37d0fe3854027da6ab2e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-320-dark-en-GB-font16.jpg",
+      "bytes": 96665,
+      "sha256": "bc631c483e91b36f9b8b54bbd4d159f9b9ccc25e0760bae1236ffb3cd8c025ea"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-320-dark-fi-FI-font16.jpg",
+      "bytes": 96665,
+      "sha256": "bc631c483e91b36f9b8b54bbd4d159f9b9ccc25e0760bae1236ffb3cd8c025ea"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-320-light-en-GB-font16.jpg",
+      "bytes": 98657,
+      "sha256": "b5d126cef625cd654d5ef5628829e0bdfc7ba5a01dd41327564483be061c085f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-320-light-fi-FI-font16.jpg",
+      "bytes": 98657,
+      "sha256": "b5d126cef625cd654d5ef5628829e0bdfc7ba5a01dd41327564483be061c085f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-en-GB-font16.jpg",
+      "bytes": 96631,
+      "sha256": "8c9f24f6a719bee088ab7e0566d00dd54da77a6393bf50415e6a8393e3a06e26"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-en-GB-font32.jpg",
+      "bytes": 236583,
+      "sha256": "3968b8986fda62e3e9864cc08df84918c1cd5e61b6d745b13c8b5b02fcb45e55"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-fi-FI-font16.jpg",
+      "bytes": 96631,
+      "sha256": "8c9f24f6a719bee088ab7e0566d00dd54da77a6393bf50415e6a8393e3a06e26"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-fi-FI-font32.jpg",
+      "bytes": 236609,
+      "sha256": "b1a9ce9ea254af29fdad325134be6be754c838e57d57cf3c5659d5749c24c591"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-focus0.jpg",
+      "bytes": 47176,
+      "sha256": "e9f6bb55d48279428ac8f01e39fc0cea559dd9d309a5552ee041734b1ba07087"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-focus2.jpg",
+      "bytes": 51305,
+      "sha256": "de59701460bceefba3a8d91867c418b97758e5419ecc19a8c6dcff062c309da4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-300ms.jpg",
+      "bytes": 39621,
+      "sha256": "a3ba865ac728b7513f5a665b6c7138ff7d4300b29ba4dfc2c83710e52b49d873"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-after.jpg",
+      "bytes": 39852,
+      "sha256": "a571f78c4fba114c976236edbb1f25989cb707049560e39a5f6193c6e7424803"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-dark-switch-before.jpg",
+      "bytes": 41860,
+      "sha256": "91c9eaacfa7cbda75546ff92b788641888333fb36ede0fdc5058e20e5155601a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-en-GB-font16.jpg",
+      "bytes": 98583,
+      "sha256": "0eb7837d61cc24ca835f4e37eac1319161e29589060c11c3a1ca6265c4b8f838"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-en-GB-font32.jpg",
+      "bytes": 242893,
+      "sha256": "aa35e9b8b1f5365190a57f0b48d42aa81f72ce2c8ee15720fc81d6ec90a3cc1d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-fi-FI-font16.jpg",
+      "bytes": 98583,
+      "sha256": "0eb7837d61cc24ca835f4e37eac1319161e29589060c11c3a1ca6265c4b8f838"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-fi-FI-font32.jpg",
+      "bytes": 242893,
+      "sha256": "aa35e9b8b1f5365190a57f0b48d42aa81f72ce2c8ee15720fc81d6ec90a3cc1d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-focus0.jpg",
+      "bytes": 48291,
+      "sha256": "b69dfdb7df2838361f677c1297f7b11377e34e381ab9735ed5a68d19fd28b881"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-focus2.jpg",
+      "bytes": 52322,
+      "sha256": "fa1ca41344ee77c6197c67e69e1832b80784dde2c07c9ab3382b5a3623e21a95"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-switch-300ms.jpg",
+      "bytes": 40603,
+      "sha256": "bfdc806bb0434fd382c21591fde0b92b248528810b83a6d4c29304757e155917"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-switch-after.jpg",
+      "bytes": 40760,
+      "sha256": "2b131aac1c83346528f4ed43c7507323a5ee1b84c7eeda0b45447c8c7a2d9741"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-390-light-switch-before.jpg",
+      "bytes": 42671,
+      "sha256": "36ef6e89cd6d1fd3e0a37042b0c1aabc2c9b984a8592db0aeb777afa0e13618c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-768-dark-en-GB-font16.jpg",
+      "bytes": 104373,
+      "sha256": "6b824c2eb59a9f25a4278d835a72e9599568703d428b17ac4e4dccdcffcd3d83"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-768-dark-fi-FI-font16.jpg",
+      "bytes": 104373,
+      "sha256": "6b824c2eb59a9f25a4278d835a72e9599568703d428b17ac4e4dccdcffcd3d83"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-768-light-en-GB-font16.jpg",
+      "bytes": 106520,
+      "sha256": "d5dc7c750c0ff6f3ebc0ae69b051bf321b1ab4f22106a8ed6c68900645f61127"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-en-768-light-fi-FI-font16.jpg",
+      "bytes": 106520,
+      "sha256": "d5dc7c750c0ff6f3ebc0ae69b051bf321b1ab4f22106a8ed6c68900645f61127"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-en-GB-font16.jpg",
+      "bytes": 110708,
+      "sha256": "6c475114040a3127993e647e1bf94212c07926578fbde2530fce5e34d8d38fc5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-en-GB-font32.jpg",
+      "bytes": 267239,
+      "sha256": "31a4bb9a0345e3465b8fe8549ff83f187afb0752b60f5600f8a6155bf95ce6e7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-fi-FI-font16.jpg",
+      "bytes": 110708,
+      "sha256": "6c475114040a3127993e647e1bf94212c07926578fbde2530fce5e34d8d38fc5"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-fi-FI-font32.jpg",
+      "bytes": 267239,
+      "sha256": "31a4bb9a0345e3465b8fe8549ff83f187afb0752b60f5600f8a6155bf95ce6e7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-focus0.jpg",
+      "bytes": 111232,
+      "sha256": "690442f59d586136ab76c2f458967c6f4f0d7b5ffbfeee80fc0a0df4ab4a0f0f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-focus2.jpg",
+      "bytes": 109927,
+      "sha256": "f7501f9a21568ad7bf9fcc7f769c762d1cf6fd302a7c3b26c5d539973ec3386e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-switch-300ms.jpg",
+      "bytes": 99893,
+      "sha256": "fb433e48fdcee0176156528ae7d2fe07df03376c7e67e21f27f6355cdcdd3f6f"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-switch-after.jpg",
+      "bytes": 100103,
+      "sha256": "d59660d6b6864440918821c3a3baacfa9c9d3090dac8c6ad213d7f7af5a4ebd9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-dark-switch-before.jpg",
+      "bytes": 100536,
+      "sha256": "f0964d383bf2cbbe23309005555150ded7252ed7b5eff630b4bf1e95c4c18fd7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-en-GB-font16.jpg",
+      "bytes": 112875,
+      "sha256": "eb0844f3bff9f59a4127b4405aa045c35bf9b2cd3d139e2df3975b4cb7ed2ee6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-en-GB-font32.jpg",
+      "bytes": 274423,
+      "sha256": "3d0b961a600dd86edc0f1e76341cfcdfcdc1bae2720687fbe94811315e7cec78"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-fi-FI-font16.jpg",
+      "bytes": 112875,
+      "sha256": "eb0844f3bff9f59a4127b4405aa045c35bf9b2cd3d139e2df3975b4cb7ed2ee6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-fi-FI-font32.jpg",
+      "bytes": 274423,
+      "sha256": "3d0b961a600dd86edc0f1e76341cfcdfcdc1bae2720687fbe94811315e7cec78"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-focus0.jpg",
+      "bytes": 113426,
+      "sha256": "a5fae75ba0a1f96ef64a0b502e70edacabc91f8ffa515df69c94713f0099b7d2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-focus2.jpg",
+      "bytes": 112033,
+      "sha256": "e2bae7f816bfa8f695276b1a4f6c7c2efb7da5d15baa773413e732f711649aac"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-switch-300ms.jpg",
+      "bytes": 101560,
+      "sha256": "2565b4e7b2430451ae1176f620c3a2be98f0f365daa620b6b19ec7a12916fac9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-switch-after.jpg",
+      "bytes": 101819,
+      "sha256": "ecc6462aaf22c72a283c16a8dc8ae5859225b05feb4c558c699da15b9dc8d685"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-1440-light-switch-before.jpg",
+      "bytes": 102156,
+      "sha256": "6901e0635c80215296e83ce080058fd3f016da07c74cf47c08c8d83672532bd9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-320-dark-en-GB-font16.jpg",
+      "bytes": 94063,
+      "sha256": "f5d6f87ff016f9c1b88ddbd156708e7e401e5702bf366d7c304b253028f6860d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-320-dark-fi-FI-font16.jpg",
+      "bytes": 94063,
+      "sha256": "f5d6f87ff016f9c1b88ddbd156708e7e401e5702bf366d7c304b253028f6860d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-320-light-en-GB-font16.jpg",
+      "bytes": 95975,
+      "sha256": "d8cb9778d385ef0bf4f0e470ffdc9b9f0df3eba43719ad2244c971353a4abfd0"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-320-light-fi-FI-font16.jpg",
+      "bytes": 95975,
+      "sha256": "d8cb9778d385ef0bf4f0e470ffdc9b9f0df3eba43719ad2244c971353a4abfd0"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-en-GB-font16.jpg",
+      "bytes": 95583,
+      "sha256": "c8594f0616c464d99ebf84e1f21f82ce3e7f736e73c76fc47bde5cf7dc422278"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-en-GB-font32.jpg",
+      "bytes": 238963,
+      "sha256": "376fc6a9356d70771107a154a3355368e16607c193ebcf27a0a2bffd9831d1ff"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-fi-FI-font16.jpg",
+      "bytes": 95583,
+      "sha256": "c8594f0616c464d99ebf84e1f21f82ce3e7f736e73c76fc47bde5cf7dc422278"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-fi-FI-font32.jpg",
+      "bytes": 238963,
+      "sha256": "376fc6a9356d70771107a154a3355368e16607c193ebcf27a0a2bffd9831d1ff"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-focus0.jpg",
+      "bytes": 45656,
+      "sha256": "9336f30b74dbaa6f52df4a52a1f01924a076eb9bc0feed9774d5d42a2d5c1572"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-focus2.jpg",
+      "bytes": 47163,
+      "sha256": "76cb87ec4c4cce1aef0705611b8b38c65fb5c49f4dc34b089b972b70edc9b31d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-switch-300ms.jpg",
+      "bytes": 40969,
+      "sha256": "15e7877213b9270393eaf7de636fa1d24d8920a72ba87d34b86d9ce2714c2547"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-switch-after.jpg",
+      "bytes": 41215,
+      "sha256": "1c32cce3e0449307f89170b4c55795b22f846dae0b55d21a0c1f300b6b74ff62"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-dark-switch-before.jpg",
+      "bytes": 40552,
+      "sha256": "0e3b052c4e800576174ed6ca86c6b6f451921f6e42022f8064c6df16d70ea2aa"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-en-GB-font16.jpg",
+      "bytes": 97487,
+      "sha256": "71fbf0ba3ef02d668ee88539a1d898282fa7507e230d72c1d47b3c7fa2ee1316"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-en-GB-font32.jpg",
+      "bytes": 245414,
+      "sha256": "4a5ffb35846b923f5bb8253c735ca8735072624874ce39e0b8c80500372724b9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-fi-FI-font16.jpg",
+      "bytes": 97487,
+      "sha256": "71fbf0ba3ef02d668ee88539a1d898282fa7507e230d72c1d47b3c7fa2ee1316"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-fi-FI-font32.jpg",
+      "bytes": 245414,
+      "sha256": "4a5ffb35846b923f5bb8253c735ca8735072624874ce39e0b8c80500372724b9"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-focus0.jpg",
+      "bytes": 46751,
+      "sha256": "cab2bdfd5ee3c9a332a83d4b2b8e3f1859ab11d167d1ffc28bc9b00b1ba61bde"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-focus2.jpg",
+      "bytes": 48049,
+      "sha256": "9349ef35ceb37438700d69745f16bc737c618a1c3be1a9f5713eafb6d73538a1"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-switch-300ms.jpg",
+      "bytes": 41637,
+      "sha256": "9bd9d5d66d0a0545d50462d203d118ae1825cada991728088c8cdc859344b932"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-switch-after.jpg",
+      "bytes": 41917,
+      "sha256": "cc0bf4821e1cd0026c2573658101d192921f44e65defdc9c1f294d7ea9d7ffd6"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-390-light-switch-before.jpg",
+      "bytes": 41234,
+      "sha256": "dfbdbd26031b1cc0048a2e9c02ab4cfe30bf64b745ada71bc87414cb5a8f636d"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-768-dark-en-GB-font16.jpg",
+      "bytes": 103620,
+      "sha256": "0ca152230cd2aa6b8bdcc388734dd8be23d322c0a743fcd4b87d02cd1879ce1a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-768-dark-fi-FI-font16.jpg",
+      "bytes": 103620,
+      "sha256": "0ca152230cd2aa6b8bdcc388734dd8be23d322c0a743fcd4b87d02cd1879ce1a"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-768-light-en-GB-font16.jpg",
+      "bytes": 105879,
+      "sha256": "e905c695f5eaeba1a82a84d10fd48a1c0d7d764108170e4256d56a5a3ef12b28"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-fi-768-light-fi-FI-font16.jpg",
+      "bytes": 105879,
+      "sha256": "e905c695f5eaeba1a82a84d10fd48a1c0d7d764108170e4256d56a5a3ef12b28"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/soon-report.json",
+      "bytes": 125221,
+      "sha256": "40b12732725776068322ffc6e4bda3a309df2f1ae7a52321ca09063e25832cdd"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/walk.mjs",
+      "bytes": 8183,
+      "sha256": "ed826a9859044acceae6900f76ca57c0c0b6db9e96102df54a76a1d17fdce4b1"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-en-GB-dark-help.jpg",
+      "bytes": 74530,
+      "sha256": "af3cce0b81d64177ea3fb0d4318871a8faad3a149522f73e970478c51d9936e7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-en-GB-dark.jpg",
+      "bytes": 64850,
+      "sha256": "24ef7bdc90dfa032bfd09eb260e8243ce1b93f7e724782aae48b91cc443a92ec"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-en-GB-light-help.jpg",
+      "bytes": 76400,
+      "sha256": "8793fbafc9c1041a9aa34526691865476d6602b20a9773da4b70a0b4bdf2ffa2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-en-GB-light.jpg",
+      "bytes": 66685,
+      "sha256": "1eb562a0237c0712e0bbf2422b48cdf8d4d4f5eb9f3e24e4f1eba49e3b78298e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-fi-FI-dark-help.jpg",
+      "bytes": 74530,
+      "sha256": "af3cce0b81d64177ea3fb0d4318871a8faad3a149522f73e970478c51d9936e7"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-fi-FI-dark.jpg",
+      "bytes": 64850,
+      "sha256": "24ef7bdc90dfa032bfd09eb260e8243ce1b93f7e724782aae48b91cc443a92ec"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-fi-FI-light-help.jpg",
+      "bytes": 76400,
+      "sha256": "8793fbafc9c1041a9aa34526691865476d6602b20a9773da4b70a0b4bdf2ffa2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-en-fi-FI-light.jpg",
+      "bytes": 66685,
+      "sha256": "1eb562a0237c0712e0bbf2422b48cdf8d4d4f5eb9f3e24e4f1eba49e3b78298e"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-en-GB-dark-help.jpg",
+      "bytes": 72289,
+      "sha256": "65ee70ff58f6688122c1889f375a0c29dba1dead9396c66717c89f3c9aafa7d2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-en-GB-dark.jpg",
+      "bytes": 65640,
+      "sha256": "51f0c756d35eb3015c49e01c7695b88cbb9bda7dd1376ddb53bfd327ecfc65db"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-en-GB-light-help.jpg",
+      "bytes": 74100,
+      "sha256": "58ee60c344810f79e615e90ee0b1c022c44d07ecdbeeb778493c31de1be4e3f4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-en-GB-light.jpg",
+      "bytes": 67503,
+      "sha256": "bd38e9751deda9f678df932248076cfad0f31f6f71d1deeb4632ee1c6301f71c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-fi-FI-dark-help.jpg",
+      "bytes": 72289,
+      "sha256": "65ee70ff58f6688122c1889f375a0c29dba1dead9396c66717c89f3c9aafa7d2"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-fi-FI-dark.jpg",
+      "bytes": 65640,
+      "sha256": "51f0c756d35eb3015c49e01c7695b88cbb9bda7dd1376ddb53bfd327ecfc65db"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-fi-FI-light-help.jpg",
+      "bytes": 74100,
+      "sha256": "58ee60c344810f79e615e90ee0b1c022c44d07ecdbeeb778493c31de1be4e3f4"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-2-fi-fi-FI-light.jpg",
+      "bytes": 67503,
+      "sha256": "bd38e9751deda9f678df932248076cfad0f31f6f71d1deeb4632ee1c6301f71c"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom-report.json",
+      "bytes": 10459,
+      "sha256": "85fd53626d8e689838ac457395ed12a7d19cfb87cf832d53e8a39fe33c9425ec"
+    },
+    {
+      "path": "docs/design/reviews/evidence/bc5730e7/zoom.mjs",
+      "bytes": 2816,
+      "sha256": "1defda84c6cf8045b679fa2a91b57ec9a46c866043fe3fd4f4dbe0aba68c43c1"
+    }
+  ]
+}

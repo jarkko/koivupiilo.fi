@@ -1,0 +1,34 @@
+{
+  "ready": [
+    {
+      "route": "/ratametsuri/beta/",
+      "readyMarker": true,
+      "liveURL": true,
+      "noindex": true,
+      "inSitemap": false
+    },
+    {
+      "route": "/en/ratametsuri/beta/",
+      "readyMarker": true,
+      "liveURL": true,
+      "noindex": true,
+      "inSitemap": false
+    }
+  ],
+  "restored": [
+    {
+      "route": "/ratametsuri/beta/",
+      "readyMarker": false,
+      "liveURL": false,
+      "noindex": true,
+      "inSitemap": false
+    },
+    {
+      "route": "/en/ratametsuri/beta/",
+      "readyMarker": false,
+      "liveURL": false,
+      "noindex": true,
+      "inSitemap": false
+    }
+  ]
+}

@@ -203,3 +203,60 @@ ol,ul{padding:0;list-style:none}
   .what{margin-top:1rem}
   .shot{grid-column:2;grid-row:2/span 2;margin-top:1.75rem;max-width:min(46rem,100%)}
 }
+
+/* The beta tester page (/ratametsuri/beta/, src/_layouts/ratametsuri-beta.erb): the same header,
+   tokens and course line; the setup steps are the controls. Phone order is the DOM order: welcome,
+   install, steps, help. Desktop: the steps along the course, install and help beside them. */
+.bp-main{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:1rem}
+.bp-main > *{margin-left:var(--g)}
+.bp-intro{margin-top:1.1rem}
+.bp-intro h1{font:600 clamp(1.875rem,1.1rem + 3.2vw,3.25rem)/1.06 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.bp-intro .what{margin-top:.5rem;font-size:1.1875rem}
+
+.bp-card{margin-top:1.5rem;padding:1.25rem 1.25rem 1.1rem;border:1px solid var(--hair);border-radius:.75rem;background:var(--paper2)}
+.bp-card h2{font:600 1.375rem/1.25 var(--display);letter-spacing:.005em}
+.bp-card > p{margin-top:.4rem}
+.bp-note{color:var(--muted);max-width:34rem}
+.bp-links{display:flex;flex-wrap:wrap;gap:.75rem}
+.bp-links .apply{margin-top:.6rem}
+.bp-links .apply{max-width:100%;min-width:0}
+/* No link yet: a quiet label and one line, never a disabled button. */
+.bp-soon{margin-top:.75rem}
+.bp-soon-label{display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .65rem .2rem .5rem;border:1px solid var(--hair);border-radius:999px;background:var(--paper);font-size:.875rem;font-weight:500;line-height:1.3}
+.bp-soon-label .dot{flex:none;width:.7rem;height:.7rem;fill:none;stroke:var(--purple);stroke-width:2.6}
+.bp-soon p:last-child{margin-top:.5rem;color:var(--muted)}
+.bp-card .bp-req{margin-top:1rem;padding-top:.85rem;border-top:1px solid var(--hair);font-size:.9375rem;color:var(--muted)}
+
+.bp-steps{margin-top:2.75rem}
+.bp-steps .feature p{max-width:36rem}
+.bp-steps strong{font-weight:600;color:var(--ink)}
+.feature .bp-tip{margin-top:.5rem;padding-left:.75rem;border-left:2px solid var(--hair);font-size:.9375rem}
+kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--hair);border-bottom-width:2px;border-radius:.3em;background:var(--paper);color:var(--ink);font:500 .875em/1.2 var(--text);white-space:nowrap}
+
+.bp-help{margin-top:1.5rem}
+.bp-help > p:not(.bp-mail){color:var(--muted);max-width:34rem}
+.bp-mail{overflow-wrap:anywhere}
+.bp-mail a{display:inline-block;max-width:100%;padding:.55rem 0;font-weight:600;font-size:1.1875rem;color:var(--purple);text-decoration-thickness:1px}
+.bp-mail a:hover{color:var(--purple-press)}
+
+@media (max-width:35.99rem){
+  .bp-intro .what{font-size:1.0625rem}
+  .bp-card{padding:1rem 1rem .9rem}
+}
+@media (max-width:19.5em){
+  .bp-intro h1{font-size:min(1.625rem,9vw);overflow-wrap:anywhere}
+  .bp-card{padding:.85rem .75rem}
+  .bp-links .apply{padding-inline:.75rem}
+}
+
+/* Desktop: the steps run down the course on the left; install and help sit beside them, install at
+   the top so the link is on the first screen. */
+@media (min-width:62rem){
+  .bp-main{grid-template-columns:minmax(0,1fr) minmax(19rem,25rem);grid-template-rows:auto auto 1fr;column-gap:clamp(3rem,6vw,6rem);max-width:76rem}
+  .bp-intro{grid-column:1/-1;grid-row:1;margin-top:1.25rem}
+  .bp-intro h1{font-size:clamp(2.75rem,1.2rem + 2.5vw,3.5rem)}
+  .bp-install{grid-column:2;grid-row:2;margin:2.25rem 0 0;align-self:start}
+  .bp-help{grid-column:2;grid-row:3;margin:1.25rem 0 0;align-self:start}
+  .bp-steps{grid-column:1;grid-row:2/span 2;margin-top:2.25rem}
+  .bp-steps .features{max-width:38rem}
+}
