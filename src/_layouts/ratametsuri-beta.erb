@@ -1,0 +1,123 @@
+<%
+  # The Ratametsuri beta tester page: where the button in a beta invitation leads. Same brand and
+  # stylesheet as the product page (src/_layouts/ratametsuri.erb), the same course line down the
+  # gutter, with the setup steps as its controls. Public, no login; noindex and in no navigation.
+  # Every visible string comes from src/_data/ratametsuri/beta/<lang>.yml; the install link from
+  # src/_data/ratametsuri/beta/install.yml (the one slot to fill in when testers can get the app).
+  lang = data.lang
+  other = lang == "fi" ? "en" : "fi"
+  t = site.data.ratametsuri.beta[lang]
+  maker = site.data.ratametsuri[lang].maker_line
+  install = site.data.ratametsuri.beta.install
+  routes = site.data.routes.ratametsuri_beta
+  product = site.data.routes.ratametsuri[lang]
+  privacy = site.data.routes.privacy[lang]
+  origin = site.config.url
+
+  # The install slot. A link is live once its url is filled in; anything but a full https:// address
+  # stops the build, so a placeholder or a typo never reaches a tester.
+  links = install.links.select { |l| !l.url.to_s.strip.empty? }
+  links.each do |l|
+    l.url.to_s.strip.match?(%r{\Ahttps://[^\s"<>]+\z}) or raise "install.yml: #{l.url.inspect} is not a full https:// address"
+    l.label[lang].to_s.strip.empty? and raise "install.yml: the link #{l.url} has no #{lang} label"
+  end
+  note = install.note[lang].to_s.strip
+
+  # Line breaking and the app's own words, never wording: **Command** marks a menu command (bold, as
+  # in Apple's own help), shortcuts and keys become <kbd>, and a few names keep together.
+  esc = ->(s) { ERB::Util.html_escape(s) }
+  rich = ->(s) {
+    esc.(s)
+      .gsub(/\*\*(.+?)\*\*/, '<strong>\1</strong>')
+      .gsub(/(⇧?⌘[A-Z+−])/, '<kbd>\1</kbd>')
+      .gsub(/\((<kbd>[^<]+<\/kbd>)\)/, '\1') # a key cap needs no brackets around it
+      .gsub(/(?<= )([SCF])(?= (ja|and) )/, '<kbd>\1</kbd>') # "Paina S ja", "press C and"
+      .gsub(/\bEsc\b/, "<kbd>Esc</kbd>")
+      .gsub("IOF XML", "IOF&nbsp;XML")
+      .gsub("macOS 14", "macOS&nbsp;14")
+  }
+
+  steps = t.steps
+  finish_order = steps.size + 1
+  fx = [0.62, 0.38, 0.62, 0.38]
+  mail = "mailto:#{t.help.email}?subject=#{ERB::Util.url_encode(t.help.mail_subject)}"
+-%>
+<!doctype html>
+<html lang="<%= lang %>"<% if links.any? %> data-beta-links-ready<% end %>>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title><%= t.page_title %></title>
+<meta name="description" content="<%= t.meta_description %>">
+<link rel="canonical" href="<%= origin + routes[lang] %>">
+<link rel="alternate" hreflang="fi" href="<%= origin + routes["fi"] %>">
+<link rel="alternate" hreflang="en" href="<%= origin + routes["en"] %>">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131018" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpolygon points=%2716,4 29.5,27.5 2.5,27.5%27 fill=%27none%27 stroke=%27%23a626a4%27 stroke-width=%273.4%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-sc-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ratametsuri/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<%= live_reload_dev_js %>
+</head>
+<body class="bp">
+<a class="skip" href="#main" data-ds-allow="tap-target: shown only while it has keyboard focus, so nobody taps it, and 44 px tall once shown"><%= t.skip_link %></a>
+<div class="course" id="course">
+  <header class="top">
+    <p class="mark"><svg class="sym start" data-order="0" style="--fx:.5" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,4 26.39,22 5.61,22" transform="rotate(180 16 16)"/></svg><a href="<%= product %>">Ratametsuri</a></p>
+    <p class="state"><span class="pill"><svg class="dot" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg><%= t.pill %></span></p>
+    <a class="lang" href="<%= routes[other] %>" lang="<%= other %>" hreflang="<%= other %>"><%= t.lang_link %></a>
+  </header>
+  <main id="main" class="bp-main" tabindex="-1">
+    <section class="bp-intro">
+      <h1><%= t.heading %></h1>
+      <p class="what"><%= t.line %></p>
+    </section>
+
+    <section class="bp-card bp-install" aria-labelledby="install-h">
+      <h2 id="install-h"><%= t.install.heading %></h2>
+      <% if links.any? %>
+      <% unless note.empty? %><p class="bp-note"><%== rich.(note) %></p><% end %>
+      <p class="bp-links">
+        <% links.each do |l| %><a class="apply" href="<%= l.url.to_s.strip %>"><%= l.label[lang] %></a><% end %>
+      </p>
+      <% else %>
+      <%# No link yet: a calm "available soon" state, never a dead button or a placeholder URL. %>
+      <div class="bp-soon">
+        <p class="bp-soon-label"><svg class="dot" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg><%= t.install.soon_label %></p>
+        <p><%= t.install.soon_text %></p>
+      </div>
+      <% end %>
+      <p class="bp-req"><%== rich.(t.install.requirement) %></p>
+    </section>
+
+    <section class="bp-steps" aria-labelledby="steps-h">
+      <h2 class="eyebrow" id="steps-h"><%= t.steps_heading %></h2>
+      <ol class="features">
+        <% steps.each_with_index do |s, i| %>
+        <li class="feature">
+          <h3><span class="sym control" data-order="<%= i + 1 %>" style="--fx:<%= fx[i % 4] %>" role="img" aria-label="<%= t.course_words.step %> <%= i + 1 %>"><span aria-hidden="true"><%= i + 1 %></span></span><%= s.title %></h3>
+          <p><%== rich.(s.text) %></p>
+          <% if s.note %><p class="bp-tip"><%== rich.(s.note) %></p><% end %>
+        </li>
+        <% end %>
+      </ol>
+      <div class="rail-end"><svg class="sym finish" data-order="<%= finish_order %>" style="--fx:.5" viewBox="0 0 40 40" role="img" aria-label="<%= t.course_words.finish %>"><circle cx="20" cy="20" r="17.5"/><circle class="inner" cx="20" cy="20" r="10.5"/></svg></div>
+    </section>
+
+    <section class="bp-card bp-help" aria-labelledby="help-h">
+      <h2 id="help-h"><%= t.help.heading %></h2>
+      <p><%= t.help.text %></p>
+      <p class="bp-mail"><a href="<%= mail %>"><%= t.help.email %></a></p>
+    </section>
+  </main>
+</div>
+<footer class="maker">
+  <p><%= maker.text %> <span aria-hidden="true">·</span> <span class="num"><%= maker.business_id %></span> <span aria-hidden="true">·</span> <a href="<%= privacy %>"><%= maker.privacy_link_text %></a></p>
+</footer>
+<script src="/ratametsuri/course.js"></script>
+</body>
+</html>

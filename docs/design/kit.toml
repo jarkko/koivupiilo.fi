@@ -149,6 +149,8 @@ routes = [
   "/404.html",
   # The Ratametsuri product page: a standalone layout with the product's own brand.
   "/ratametsuri/", "/en/ratametsuri/",
+  # The Ratametsuri beta tester page (D28): where a beta invitation's button leads. noindex.
+  "/ratametsuri/beta/", "/en/ratametsuri/beta/",
 ]
 # ds fixes phone/desktop widths at 390/1440 and renders light + dark in fi_FI + en_GB.
 # No theme toggle: follow prefers-color-scheme (AGENTS.md); no web setting overrides it.

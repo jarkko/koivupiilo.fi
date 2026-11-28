@@ -22,3 +22,9 @@ privacy:
 ratametsuri:
   fi: /ratametsuri/
   en: /en/ratametsuri/
+# The Ratametsuri beta tester page: the button in a beta invitation leads here. Public but
+# noindex, so it stays out of sitemap.xml and every navigation.
+ratametsuri_beta:
+  fi: /ratametsuri/beta/
+  en: /en/ratametsuri/beta/
+  noindex: true
