@@ -1,0 +1,143 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "43c4ff42c258c2bfdae9ec5916e4beae6ba6d5738a68639bdfab8a344e34280c",
+  "head_sha": "a12706c459c9ef5762f9bb8a34be458080c00235",
+  "reviewer_run_id": "ctx_e359dec66022 / term_6133e3cd-c637-4f54-b119-d941bfefd362",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "156 fresh header cases at 320/390/1440, both appearances, FI/EN and actual defaults 16/32 have zero overlap or out-of-bounds links, with every target at least 53.79 by 44 CSS px. The original phone overlap remains fixed. System themes and existing content are preserved. Inherited extreme-size body overflow is explicitly outside this fix.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/native-report.json",
+        "docs/design/reviews/evidence/43c4ff42/reuse-validation.json",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "M2/W3 destinations, header places and DOM focus order are unchanged. The prior 36 real same-page round trips remain valid; eight fresh Orca language-switch journeys and 24 native keyboard sequences confirm current-head behavior. The bilingual 404 keeps recovery links. No model change.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/orca-journeys.json",
+        "docs/design/reviews/evidence/43c4ff42/native-keyboard.json",
+        "docs/design/reviews/evidence/92ebf6a3/route-journeys.json",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The wordmark stays legible, all header actions remain reachable, target-language labels remain clear and the current place stays distinct from the language action. Desktop previous/current geometry now matches exactly, restoring the familiar layout rather than approving the prior unintended change.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/header-recheck.jpg",
+        "docs/design/reviews/evidence/43c4ff42/native-report.json",
+        "docs/design/reviews/evidence/43c4ff42/desktop-hover-state.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Eight fresh Orca Tab/Enter journeys and 24 native keyboard checks pass. Native focus is visible and in bounds at each requested width/default/theme. The 16 prior native timed normal/reduced-motion strips and state checks remain valid: the only follow-up source change is desktop margin accounting; all 104 phone geometry cases are identical and DOM/motion/state rules are unchanged. The embedded-browser focus-visible limitation is disclosed.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/orca-journeys.json",
+        "docs/design/reviews/evidence/43c4ff42/native-keyboard.json",
+        "docs/design/reviews/evidence/43c4ff42/reuse-validation.json",
+        "docs/design/reviews/evidence/92ebf6a3/state-report.json",
+        "docs/design/reviews/evidence/92ebf6a3/transition-strips.jpg",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "156 true native browser zoom cases cover every 100/110/125/150/175/200% step with no lost header content, overlap or page overflow. Fresh native layouts and keyboard rings pass. The unchanged language-link states retain text contrast >=15.753:1 and focus contrast >=5.351:1; fresh desktop hover is outlined and the current page remains filled. Inherited 320/default-32 body overflow is reproduced and disclosed; no Safari, real-device or speech certification is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/native-report.json",
+        "docs/design/reviews/evidence/43c4ff42/native-keyboard.json",
+        "docs/design/reviews/evidence/43c4ff42/desktop-hover-state.json",
+        "docs/design/reviews/evidence/92ebf6a3/contrast.json",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "No new toggle, visible UUID, claim, person image, third-party service, font or content was introduced. Existing bilingual copy is neither edited nor editorially judged. Local test hosts avoid production analytics events.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md",
+        "docs/design/reviews/evidence/43c4ff42/header-recheck.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "The configured production build passes, the owned current-head design gate exits 0 with zero errors and 47 inherited warnings (fully retained), and the fresh all-route visual check exits 0 with no findings. Both previously failing /404.html desktop-dark region cells pass. No threshold, baseline, budget or exemption was changed; no fresh full Lighthouse/CI is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/build.log",
+        "docs/design/reviews/evidence/43c4ff42/gate.json",
+        "docs/design/reviews/evidence/43c4ff42/gate-warnings.md",
+        "docs/design/reviews/evidence/43c4ff42/visual.json",
+        "docs/design/reviews/evidence/43c4ff42/orca-404-desktop-dark.png"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "Both fixes now satisfy the dispatch: the phone language link wraps without covering the wordmark, and all six desktop link boxes match the old header in 52 exact comparisons, including default fonts 16/32 and both appearances on every shared-header route. Every main-content start is unchanged on desktop. The former blocking F1 is resolved.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/native-report.json",
+        "docs/design/reviews/evidence/43c4ff42/reuse-validation.json",
+        "docs/design/reviews/evidence/43c4ff42/header-recheck.jpg",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing wordmark, self-hosted typography, system themes, colours, navigation hierarchy and lenticel states are retained. The change restores desktop spacing and fixes phone accessibility without introducing an unapproved direction or new flow.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/header-recheck.jpg",
+        "docs/design/reviews/evidence/43c4ff42/desktop-hover.png",
+        "docs/design/reviews/evidence/43c4ff42/orca-404-desktop-dark.png",
+        "docs/design/reviews/evidence/43c4ff42/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "The fresh pinned all-route visual comparison passes with zero findings, including both 404 desktop/dark cells that previously exceeded tolerance. All 104 phone comparisons are identical to the preceding review and all 52 desktop link-box comparisons are identical to origin/main. No baseline file changes need approval.",
+      "evidence": [
+        "docs/design/reviews/evidence/43c4ff42/visual.json",
+        "docs/design/reviews/evidence/43c4ff42/native-report.json",
+        "docs/design/reviews/evidence/43c4ff42/reuse-validation.json",
+        "docs/design/reviews/evidence/43c4ff42/orca-404-desktop-dark.png"
+      ]
+    }
+  ],
+  "findings": [],
+  "no_further_issues_reason": "Fresh W0/W3 coverage spans all 13 shared-header routes at 320/390/1440 in both themes with actual defaults 16/32 (156 layout cases), all six native browser zoom steps 100–200% (156 cases), 24 native keyboard checks and eight Orca Tab/Enter language journeys. All 52 desktop previous/current comparisons match exactly, and all 104 phone cases match the prior reviewed wrapping. The previously failing dark desktop 404 visual cells now pass within the fresh all-route visual check. Prior 36 language round trips, eight state/contrast checks and 16 normal/reduced-motion timed strips remain valid because the follow-up changes only desktop margin accounting; evidence reuse is explicitly proved and scoped. Inherited 320/default-32 body overflow is unchanged (front page/most routes 12 px, FI Studio 21 px, FI coaching 61 px) and outside this PR. No additional changed-header defect was found; all design-gate warnings are retained.",
+  "model_changes": [],
+  "baselines_approved": [],
+  "verdict": "pass"
+}
