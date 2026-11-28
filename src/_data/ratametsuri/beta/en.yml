@@ -1,9 +1,8 @@
 # Every visible string on /en/ratametsuri/beta/ (the English beta tester page), except the install
-# slot, which lives in install.yml. Derived from the Finnish (fi.yml, 2026-11-28): the same steps in
-# a course setter's English, nothing added. Command names are the app's own English menu items.
+# slot, which lives in install.yml. Derived from the Finnish (fi.yml), nothing added.
 
-page_title: "Ratametsuri beta – install and first course"
-meta_description: "For Ratametsuri beta testers: installing the app, setting your first course and getting help."
+page_title: "Ratametsuri beta"
+meta_description: "For Ratametsuri beta testers: installing the app and getting help."
 skip_link: "Skip to content"
 lang_link: "Suomeksi"
 pill: "Beta"
@@ -18,26 +17,8 @@ install:
   soon_label: "Available soon"
   soon_text: "The install link will appear here before the beta starts."
 
-steps_heading: "Your first course"
-steps:
-  - title: "Create an event"
-    text: "Choose **New Event…** (⌘N), name the event and pick where to save it."
-  - title: "Open the map"
-    text: "Choose **Open Map…** (⇧⌘O). The map can be a PDF or a PNG, JPEG or TIFF image. A PDF opens at its first page only. Check the scale. If the map is an image, also enter its paper width in millimetres."
-    note: "If the map is in Dropbox, download it to your Mac first. A file that's only online can't be opened yet."
-  - title: "Place the start, controls and finish"
-    text: "Press S and click the map where the start goes. Then press C and click the controls into place in order. Finally, press F and click where the finish goes. Esc stops adding. The text next to the pointer shows what your next click will do."
-    note: "Zoom the map in and out with ⌘+ and ⌘−."
-  - title: "Export the courses to MeOS"
-    text: "Choose **Export IOF XML…** and import the file into MeOS. **Export PDF…** makes a printable PDF of the selected course."
-
 help:
   heading: "Help and feedback"
   text: "Ratametsuri is still in development, so you'll run into bugs. If you get stuck or something doesn't work, write to us. Tell us what worked, too, and what you missed. Attach a screenshot if you can."
   email: "jarkko@koivupiilo.fi"
   mail_subject: "Ratametsuri beta"
-
-# Accessible names of the course symbols (screen readers only).
-course_words:
-  step: "step"
-  finish: "finish"

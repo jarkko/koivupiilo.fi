@@ -1,10 +1,11 @@
 # Every visible string on /ratametsuri/beta/ (the Finnish beta tester page), except the install
-# slot, which lives in install.yml. Written in Finnish first (2026-11-28); en.yml is derived from it.
-# Facts: docs/design/ratametsuri/discovery.md and the app's own Finnish strings
-# (Localizable.xcstrings, RatametsuriApp.swift at ratametsuri a4e3edc).
+# slot, which lives in install.yml. Written in Finnish first; en.yml is derived from it.
+# Three parts only: welcome, install, help. No app-usage steps (Jarkko, 2026-11-28).
+# The macOS 14 requirement is the app's deployment target (ratametsuri a4e3edc,
+# macos/Ratametsuri/project.yml:5 and :14).
 
-page_title: "Ratametsurin beta – asennus ja ensimmäinen rata"
-meta_description: "Ratametsurin betatestaajalle: sovelluksen asennus, ensimmäinen rata ja yhteystiedot."
+page_title: "Ratametsurin beta"
+meta_description: "Ratametsurin betatestaajalle: sovelluksen asennus ja yhteystiedot."
 skip_link: "Siirry sisältöön"
 lang_link: "In English"
 pill: "Beta"
@@ -19,26 +20,8 @@ install:
   soon_label: "Tulossa pian"
   soon_text: "Asennuslinkki tulee tähän ennen betan alkua."
 
-steps_heading: "Ensimmäinen rata"
-steps:
-  - title: "Luo tapahtuma"
-    text: "Valitse **Uusi tapahtuma…** (⌘N), anna tapahtumalle nimi ja valitse tallennuspaikka."
-  - title: "Avaa kartta"
-    text: "Valitse **Avaa kartta…** (⇧⌘O). Kartta voi olla PDF tai PNG-, JPEG- tai TIFF-kuva. PDF:stä avautuu vain ensimmäinen sivu. Tarkista mittakaava. Jos kartta on kuva, anna myös paperin leveys millimetreinä."
-    note: "Jos kartta on Dropboxissa, lataa se ensin Maciin. Vain verkossa olevaa tiedostoa ei vielä voi avata."
-  - title: "Sijoita lähtö, rastit ja maali"
-    text: "Paina S ja napsauta karttaa lähdön kohdalla. Paina sitten C ja napsauta rastit paikoilleen järjestyksessä. Paina lopuksi F ja napsauta maalin kohtaa. Esc lopettaa lisäämisen. Osoittimen vieressä näkyy, mitä seuraava napsautus tekee."
-    note: "Lähennä ja loitonna karttaa näppäimillä ⌘+ ja ⌘−."
-  - title: "Vie radat MeOSiin"
-    text: "Valitse **Vie IOF XML…** ja tuo tiedosto MeOSiin. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
-
 help:
   heading: "Apu ja palaute"
   text: "Ratametsuri on vielä kehitteillä, joten virheitä tulee vastaan. Jos jäät jumiin tai jokin ei toimi, kirjoita meille. Kerro myös, mikä toimi ja mitä jäit kaipaamaan. Liitä mukaan kuvakaappaus, jos voit."
   email: "jarkko@koivupiilo.fi"
   mail_subject: "Ratametsurin beta"
-
-# Accessible names of the course symbols (screen readers only).
-course_words:
-  step: "vaihe"
-  finish: "maali"

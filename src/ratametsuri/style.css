@@ -205,8 +205,8 @@ ol,ul{padding:0;list-style:none}
 }
 
 /* The beta tester page (/ratametsuri/beta/, src/_layouts/ratametsuri-beta.erb): the same header,
-   tokens and course line; the setup steps are the controls. Phone order is the DOM order: welcome,
-   install, steps, help. Desktop: the steps along the course, install and help beside them. */
+   tokens and course line, from start to finish. Three parts: welcome, install, help. Phone: one
+   column in that order. Desktop: the welcome across, install and help side by side under it. */
 .bp-main{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:1rem}
 .bp-main > *{margin-left:var(--g)}
 .bp-intro{margin-top:1.1rem}
@@ -227,12 +227,6 @@ ol,ul{padding:0;list-style:none}
 .bp-soon p:last-child{margin-top:.5rem;color:var(--muted)}
 .bp-card .bp-req{margin-top:1rem;padding-top:.85rem;border-top:1px solid var(--hair);font-size:.9375rem;color:var(--muted)}
 
-.bp-steps{margin-top:2.75rem}
-.bp-steps .feature p{max-width:36rem}
-.bp-steps strong{font-weight:600;color:var(--ink)}
-.feature .bp-tip{margin-top:.5rem;padding-left:.75rem;border-left:2px solid var(--hair);font-size:.9375rem}
-kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--hair);border-bottom-width:2px;border-radius:.3em;background:var(--paper);color:var(--ink);font:500 .875em/1.2 var(--text);white-space:nowrap}
-
 .bp-help{margin-top:1.5rem}
 .bp-help > p:not(.bp-mail){color:var(--muted);max-width:34rem}
 .bp-mail{overflow-wrap:anywhere}
@@ -249,14 +243,12 @@ kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--hair);border-b
   .bp-links .apply{padding-inline:.75rem}
 }
 
-/* Desktop: the steps run down the course on the left; install and help sit beside them, install at
-   the top so the link is on the first screen. */
+/* Desktop: install and help side by side, both on the first screen. */
 @media (min-width:62rem){
-  .bp-main{grid-template-columns:minmax(0,1fr) minmax(19rem,25rem);grid-template-rows:auto auto 1fr;column-gap:clamp(3rem,6vw,6rem);max-width:76rem}
-  .bp-intro{grid-column:1/-1;grid-row:1;margin-top:1.25rem}
+  .bp-main{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem;max-width:60rem}
+  .bp-intro{grid-column:1/-1;margin-top:1.25rem}
   .bp-intro h1{font-size:clamp(2.75rem,1.2rem + 2.5vw,3.5rem)}
-  .bp-install{grid-column:2;grid-row:2;margin:2.25rem 0 0;align-self:start}
-  .bp-help{grid-column:2;grid-row:3;margin:1.25rem 0 0;align-self:start}
-  .bp-steps{grid-column:1;grid-row:2/span 2;margin-top:2.25rem}
-  .bp-steps .features{max-width:38rem}
+  .bp-install,.bp-help{margin-top:2.25rem}
+  .bp-main > .bp-help{margin-left:0}
+  .bp .rail-end{grid-column:1/-1}
 }

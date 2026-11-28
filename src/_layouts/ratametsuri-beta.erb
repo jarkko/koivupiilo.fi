@@ -1,7 +1,8 @@
 <%
   # The Ratametsuri beta tester page: where the button in a beta invitation leads. Same brand and
   # stylesheet as the product page (src/_layouts/ratametsuri.erb), the same course line down the
-  # gutter, with the setup steps as its controls. Public, no login; noindex and in no navigation.
+  # gutter from start to finish. Three parts only: a welcome, the install slot and the help contact.
+  # Public, no login; noindex and in no navigation.
   # Every visible string comes from src/_data/ratametsuri/beta/<lang>.yml; the install link from
   # src/_data/ratametsuri/beta/install.yml (the one slot to fill in when testers can get the app).
   lang = data.lang
@@ -22,23 +23,9 @@
   end
   note = install.note[lang].to_s.strip
 
-  # Line breaking and the app's own words, never wording: **Command** marks a menu command (bold, as
-  # in Apple's own help), shortcuts and keys become <kbd>, and a few names keep together.
-  esc = ->(s) { ERB::Util.html_escape(s) }
-  rich = ->(s) {
-    esc.(s)
-      .gsub(/\*\*(.+?)\*\*/, '<strong>\1</strong>')
-      .gsub(/(⇧?⌘[A-Z+−])/, '<kbd>\1</kbd>')
-      .gsub(/\((<kbd>[^<]+<\/kbd>)\)/, '\1') # a key cap needs no brackets around it
-      .gsub(/(?<= )([SCF])(?= (ja|and) )/, '<kbd>\1</kbd>') # "Paina S ja", "press C and"
-      .gsub(/\bEsc\b/, "<kbd>Esc</kbd>")
-      .gsub("IOF XML", "IOF&nbsp;XML")
-      .gsub("macOS 14", "macOS&nbsp;14")
-  }
+  # Line breaking only, never wording.
+  rich = ->(s) { ERB::Util.html_escape(s).gsub("macOS 14", "macOS&nbsp;14") }
 
-  steps = t.steps
-  finish_order = steps.size + 1
-  fx = [0.62, 0.38, 0.62, 0.38]
   mail = "mailto:#{t.help.email}?subject=#{ERB::Util.url_encode(t.help.mail_subject)}"
 -%>
 <!doctype html>
@@ -93,25 +80,13 @@
       <p class="bp-req"><%== rich.(t.install.requirement) %></p>
     </section>
 
-    <section class="bp-steps" aria-labelledby="steps-h">
-      <h2 class="eyebrow" id="steps-h"><%= t.steps_heading %></h2>
-      <ol class="features">
-        <% steps.each_with_index do |s, i| %>
-        <li class="feature">
-          <h3><span class="sym control" data-order="<%= i + 1 %>" style="--fx:<%= fx[i % 4] %>" role="img" aria-label="<%= t.course_words.step %> <%= i + 1 %>"><span aria-hidden="true"><%= i + 1 %></span></span><%= s.title %></h3>
-          <p><%== rich.(s.text) %></p>
-          <% if s.note %><p class="bp-tip"><%== rich.(s.note) %></p><% end %>
-        </li>
-        <% end %>
-      </ol>
-      <div class="rail-end"><svg class="sym finish" data-order="<%= finish_order %>" style="--fx:.5" viewBox="0 0 40 40" role="img" aria-label="<%= t.course_words.finish %>"><circle cx="20" cy="20" r="17.5"/><circle class="inner" cx="20" cy="20" r="10.5"/></svg></div>
-    </section>
-
     <section class="bp-card bp-help" aria-labelledby="help-h">
       <h2 id="help-h"><%= t.help.heading %></h2>
       <p><%= t.help.text %></p>
       <p class="bp-mail"><a href="<%= mail %>"><%= t.help.email %></a></p>
     </section>
+
+    <div class="rail-end"><svg class="sym finish" data-order="1" style="--fx:.5" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17.5"/><circle class="inner" cx="20" cy="20" r="10.5"/></svg></div>
   </main>
 </div>
 <footer class="maker">
