@@ -1,0 +1,109 @@
+[
+  {
+    "id": "compare-_en_ratametsuri_beta_390-current.png",
+    "currentPriorDiff": null,
+    "priorSettledDiff": null,
+    "changedPixels": 0,
+    "extrema": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "sizes": [
+      [
+        390,
+        1800
+      ],
+      [
+        390,
+        1800
+      ],
+      [
+        390,
+        1800
+      ]
+    ]
+  },
+  {
+    "id": "compare-_studio_320-current.png",
+    "currentPriorDiff": null,
+    "priorSettledDiff": null,
+    "changedPixels": 0,
+    "extrema": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "sizes": [
+      [
+        320,
+        1804
+      ],
+      [
+        320,
+        1804
+      ],
+      [
+        320,
+        1804
+      ]
+    ]
+  },
+  {
+    "id": "compare-_en_coaching_1440-current.png",
+    "currentPriorDiff": [
+      0,
+      41,
+      461,
+      1963
+    ],
+    "priorSettledDiff": null,
+    "changedPixels": 68,
+    "extrema": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        9
+      ]
+    ],
+    "sizes": [
+      [
+        1440,
+        2167
+      ],
+      [
+        1440,
+        2167
+      ],
+      [
+        1440,
+        2167
+      ]
+    ]
+  }
+]
