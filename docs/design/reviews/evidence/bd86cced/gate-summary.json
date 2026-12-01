@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 47,
+  "warning_counts": {
+    "model.decision-no-supersedes": 19,
+    "model.no-results": 1,
+    "retrofit.baselined": 1,
+    "invariants.tap-target": 17,
+    "a11y.color-contrast": 9
+  },
+  "module_summaries": [
+    "model: 0 errors, 21 warnings",
+    "invariants: 0 errors, 17 warnings",
+    "a11y: 0 errors, 9 warnings"
+  ]
+}

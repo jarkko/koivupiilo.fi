@@ -1,0 +1,12 @@
+{
+  "cases": 48,
+  "overflow_cases": [],
+  "ratametsuri_line_bounds_failures": [],
+  "browser": "159.0.8154.6",
+  "normal_phone_lines": {
+    "fi": 1,
+    "en": 2
+  },
+  "baseline_files": 16,
+  "baseline_note": "Existing origin/main desktop baselines still show in-development / 23 Nov 2026; source at origin/main already says beta / 1 Dec 2026. Current CI renders include that existing source state. English phone gains one description line, moving following content down 23 px; Finnish phone and desktop keep page height."
+}
