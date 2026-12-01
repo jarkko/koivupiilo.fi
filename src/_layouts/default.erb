@@ -3,7 +3,7 @@
   t = site.data.copy[lang]
 %>
 <!doctype html>
-<html lang="<%= lang %>">
+<html lang="<%= lang %>"<%= " data-answers-for-choosing" if data.answers_for_choosing %>>
   <head>
     <%= render "head" %>
   </head>
