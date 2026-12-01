@@ -1,0 +1,146 @@
+[
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+    "sha256": "2c7405d5864ba8a18ebe742d8c4cb3763e7cda90fcafc6f68f2705020d5f3799",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+    "sha256": "2c7405d5864ba8a18ebe742d8c4cb3763e7cda90fcafc6f68f2705020d5f3799",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+    "sha256": "94d847d47789f177f49173ebfcb4bd33fc75b8732018d36bc879cc9ec3a9d35b",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+    "sha256": "94d847d47789f177f49173ebfcb4bd33fc75b8732018d36bc879cc9ec3a9d35b",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+    "sha256": "b3de1c548ef50c5e8050f459b7ab0fb760e5f2b7c91bf037dff7aa96fbb72cc6",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+    "sha256": "b3de1c548ef50c5e8050f459b7ab0fb760e5f2b7c91bf037dff7aa96fbb72cc6",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+    "sha256": "383b7b2c02580ddecde08351ee5eaf41e7068dbbd1b9ec57f9578e2da71036a8",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+    "sha256": "383b7b2c02580ddecde08351ee5eaf41e7068dbbd1b9ec57f9578e2da71036a8",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+    "sha256": "7a0c4ac6574e0b6f1c08048ed43556e30ee351d5856c8bdc02cc6ee7327620a1",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+    "sha256": "7a0c4ac6574e0b6f1c08048ed43556e30ee351d5856c8bdc02cc6ee7327620a1",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+    "sha256": "ae66e134925bc3b6ff0ad4667a1b31c934faedc2e4e5851b843782ff211a3ffb",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+    "sha256": "ae66e134925bc3b6ff0ad4667a1b31c934faedc2e4e5851b843782ff211a3ffb",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+    "sha256": "aa5d6e865c9aa583632ba3401038e323daf111d73c3b69ab51dc7772eecb6e14",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+    "sha256": "aa5d6e865c9aa583632ba3401038e323daf111d73c3b69ab51dc7772eecb6e14",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+    "sha256": "92ed2560a030314aa3259f6d06e8bd916af8eb35411861ddf3e68da91ab7d06f",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+    "sha256": "92ed2560a030314aa3259f6d06e8bd916af8eb35411861ddf3e68da91ab7d06f",
+    "reason": "Only approved paragraph replacement and updated-date reflow; typography, header, footer and section styling unchanged.",
+    "evidence": [
+      "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+      "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+    ]
+  }
+]

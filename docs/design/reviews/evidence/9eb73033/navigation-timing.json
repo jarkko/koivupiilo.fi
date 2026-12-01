@@ -1,0 +1,14 @@
+[
+  {
+    "from": "fi",
+    "to": "/en/privacy/",
+    "duringMs": 301,
+    "settledMs": 399
+  },
+  {
+    "from": "en",
+    "to": "/tietosuoja/",
+    "duringMs": 300,
+    "settledMs": 405
+  }
+]
