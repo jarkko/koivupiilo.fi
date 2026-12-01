@@ -1,0 +1,24 @@
+fi-390-light {"over":0,"apply":{"top":622,"bottom":674},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":473,"bottom":496},"beatOver":-24,"fold":844,"H":1524} 
+fi-390-light-xl {"over":0,"apply":{"top":1031,"bottom":1109},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":702,"bottom":772},"beatOver":-50,"fold":844,"H":2764} 
+fi-390-dark {"over":0,"apply":{"top":622,"bottom":674},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":473,"bottom":496},"beatOver":-24,"fold":844,"H":1524} 
+fi-390-dark-xl {"over":0,"apply":{"top":1031,"bottom":1109},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":702,"bottom":772},"beatOver":-50,"fold":844,"H":2764} 
+fi-768-light {"over":0,"apply":{"top":1029,"bottom":1081},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":864,"bottom":890},"beatOver":-102,"fold":1024,"H":1699} 
+fi-768-dark {"over":0,"apply":{"top":1029,"bottom":1081},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":864,"bottom":890},"beatOver":-102,"fold":1024,"H":1699} 
+fi-1440-light {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":448,"bottom":474},"beatOver":-15,"fold":900,"H":1460} 
+fi-1440-dark {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":448,"bottom":474},"beatOver":-15,"fold":900,"H":1460} 
+fi-1920-light {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":448,"bottom":474},"beatOver":-15,"fold":1080,"H":1460} 
+fi-1920-dark {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":448,"bottom":474},"beatOver":-15,"fold":1080,"H":1460} 
+en-390-light {"over":0,"apply":{"top":622,"bottom":674},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":473,"bottom":496},"beatOver":-22,"fold":844,"H":1497} 
+en-390-light-xl {"over":0,"apply":{"top":992,"bottom":1070},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":663,"bottom":733},"beatOver":-20,"fold":844,"H":2718} 
+en-390-dark {"over":0,"apply":{"top":622,"bottom":674},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":473,"bottom":496},"beatOver":-22,"fold":844,"H":1497} 
+en-390-dark-xl {"over":0,"apply":{"top":992,"bottom":1070},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":663,"bottom":733},"beatOver":-20,"fold":844,"H":2718} 
+en-768-light {"over":0,"apply":{"top":1029,"bottom":1081},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":864,"bottom":890},"beatOver":-100,"fold":1024,"H":1699} 
+en-768-dark {"over":0,"apply":{"top":1029,"bottom":1081},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":864,"bottom":890},"beatOver":-100,"fold":1024,"H":1699} 
+en-1440-light {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":448,"bottom":474},"beatOver":-100,"fold":900,"H":1460} 
+en-1440-dark {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":448,"bottom":474},"beatOver":-100,"fold":900,"H":1460} 
+en-1920-light {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":448,"bottom":474},"beatOver":-100,"fold":1080,"H":1460} 
+en-1920-dark {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters?lang=en","mac":{"top":448,"bottom":474},"beatOver":-100,"fold":1080,"H":1460} 
+motion-1440 {"over":0,"apply":{"top":351,"bottom":403},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":448,"bottom":474},"beatOver":-15,"fold":900,"H":1460} 
+motion-390 {"over":0,"apply":{"top":622,"bottom":674},"href":"https://join.koivupiilo.fi/ratametsuri/q/course-setters","mac":{"top":473,"bottom":496},"beatOver":-24,"fold":844,"H":1524} 
+22 shots in /Users/jarkko/orca/workspaces/koivupiilo.fi/ratametsuri-beta-badge/design/shots/ratametsuri-site
+all checks passed
