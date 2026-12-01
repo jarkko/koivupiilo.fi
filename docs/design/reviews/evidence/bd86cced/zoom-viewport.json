@@ -1,0 +1,34 @@
+[
+  {
+    "name": "fi-light-zoom2-viewport.jpg",
+    "zoom": 2,
+    "viewport": 720,
+    "height": 500,
+    "scrollY": 819,
+    "overflow": 0
+  },
+  {
+    "name": "fi-dark-zoom2-viewport.jpg",
+    "zoom": 2,
+    "viewport": 720,
+    "height": 500,
+    "scrollY": 819,
+    "overflow": 0
+  },
+  {
+    "name": "en-light-zoom2-viewport.jpg",
+    "zoom": 2,
+    "viewport": 720,
+    "height": 500,
+    "scrollY": 819,
+    "overflow": 0
+  },
+  {
+    "name": "en-dark-zoom2-viewport.jpg",
+    "zoom": 2,
+    "viewport": 720,
+    "height": 500,
+    "scrollY": 819,
+    "overflow": 0
+  }
+]
