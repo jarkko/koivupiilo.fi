@@ -1,0 +1,326 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "e9646bfac138b00fddad8d25216a3e5357cf5690ad1bf049aa9f7734cbcabe11",
+  "head_sha": "7abb4332d56d7a5d37df732dcb282db69a688227",
+  "reviewer_run_id": "term_4cb4dfcc40f0f79f55afdb47bc720953 / ctx_2374129897c6",
+  "implementer_family": "claude",
+  "reviewer_family": "codex",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "findings": [],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The merged install card and walkthrough retain one primary action, system appearance, spacing and targets. F1 remains closed in all eight original cells; all 72 layout cells and 36 additional walkthrough/section checks pass.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/install-and-F1.jpg",
+        "docs/design/reviews/evidence/e9646bfa/layout-report.json",
+        "docs/design/reviews/evidence/e9646bfa/combination-report.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "Existing D28 covers the filled install slot; the merge introduces no object, lifecycle, navigation or model-rule change relative to current main. M2 is represented by paired rendered pages. Editorial assessment remains outside scope.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/output-marker-check.json",
+        "docs/design/reviews/evidence/e9646bfa/layout-report.json"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The install note, single primary anchor, requirement, four walkthrough blocks and support card keep a clear hierarchy. The enlarged narrow-layout label stays inside its fill and the sections remain separate. No editable or destructive user state is involved.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg",
+        "docs/design/reviews/evidence/e9646bfa/install-and-F1.jpg",
+        "docs/design/reviews/evidence/e9646bfa/combination-report.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Sixteen fresh keyboard/language round trips pass in both regions, themes and phone/desktop. Enter requests the fixed ZIP URL and is intercepted before external contact. Focus and hover/held-press feedback work; ordinary/reduced-motion transition strips retain content.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/layout-report.json",
+        "docs/design/reviews/evidence/e9646bfa/install-and-F1.jpg",
+        "docs/design/reviews/evidence/e9646bfa/language-transitions.jpg",
+        ".ds/reviews/steps/W0.md",
+        ".ds/reviews/steps/W3.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "F1 remains closed at 320 px / 32 px default text: a 93.63 px label fits within the 154.81 by 104 px button. All 72 layout and 48 native zoom cells pass. Thirty-six walkthrough checks find no text-node escape or section overlap, and all 144 keycap-group measurements fit. Computed button, note and focus-ring contrast pass AA.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/install-and-F1.jpg",
+        "docs/design/reviews/evidence/e9646bfa/button-detail.json",
+        "docs/design/reviews/evidence/e9646bfa/contrast.json",
+        "docs/design/reviews/evidence/e9646bfa/layout-report.json",
+        "docs/design/reviews/evidence/e9646bfa/combination-report.json",
+        "docs/design/reviews/evidence/e9646bfa/walkthrough-large-text.jpg"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The pages follow system appearance and retain readable user-facing routes; no theme control or user-visible UUID is introduced.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Current-head gate and fresh full-site visual results, including every warning, are preserved. Fresh manual geometry covers the merged walkthrough and the combined narrow/large-text case beyond the automatic separate cells. No full performance run is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/gate.json",
+        "docs/design/reviews/evidence/e9646bfa/gate-warnings.md",
+        "docs/design/reviews/evidence/e9646bfa/visual.json",
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/layout-report.json",
+        "docs/design/reviews/evidence/e9646bfa/combination-report.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing slot renders the note and live ZIP anchor alongside or before the merged walkthrough without altering the fixed copy or URL. All 29 built HTML pages were scanned again: exactly the two beta html elements have data-beta-links-ready, with no other placement. Existing D28 covers the behavior.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/output-marker-check.json",
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The install-card hierarchy, type, palette and spacing remain established alongside the merged walkthrough. Phone order and desktop columns stay distinct at large text; keycaps and section boundaries fit without overlap.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg",
+        "docs/design/reviews/evidence/e9646bfa/install-and-F1.jpg",
+        "docs/design/reviews/evidence/e9646bfa/walkthrough-large-text.jpg",
+        "docs/design/reviews/evidence/e9646bfa/combination-report.json",
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All sixteen new beta baselines were inspected against current origin/main and are approved individually by their new SHA-256. Changes match the live install slot and vertical reflow around the merged walkthrough. Region pairs match except for 245 decorative gutter pixels in the EN dark desktop pair; both variants were inspected and separately approved.",
+      "evidence": [
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-region-pairs.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg",
+        "docs/design/reviews/evidence/e9646bfa/review-notes.md"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Independent layout-only review of the merged live install slot and PR #12 walkthrough: both beta pages and regions, light/dark, 320/390/1440 px, native default text 16/24/32 px pass in 72 cells; all 48 native desktop zoom cells (every offered 100-200% step) pass. Thirty-six additional walkthrough checks show no section overlap or text-node escape and all 144 keycap-group measurements fit. F1 remains closed in all eight original cells. Sixteen fresh keyboard/language round trips, normal focus/contrast, ordinary/reduced-motion transition strips, repeat scan of 29 built HTML pages and individual inspection of sixteen new baseline hashes found no further issue. Both distinct EN dark desktop decorative-gutter variants were inspected. Copy, URL, app installation and external download-server behavior were not assessed; no model or new-screen change relative to current main requires a quality critique. Current-head gate exits 0 with zero errors and 46 disclosed warnings; fresh full-site visual regression exits 0 with no findings.",
+  "model_changes": [],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "9f6193a2d7cfa8c0638547f528b3d4b66fd544e42e8d7a0c4512ff3d70f9cd52",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "1d91ac9f38f08ebcd1de50ed9b93a625d6a27232f4ed8bbd64b7a0de983c955c",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "3706d35d561788bae992f81ca7505dcc7639f4650c27f127455e76c72124d923",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "3706d35d561788bae992f81ca7505dcc7639f4650c27f127455e76c72124d923",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "d3c80723f42250715c6a7c0478299299839255773d9d1111397828438289422c",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "d3c80723f42250715c6a7c0478299299839255773d9d1111397828438289422c",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "5c39427827981b81564e53f08431beba5f1f1ff69d0c0b4d401acfa9d0048295",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "5c39427827981b81564e53f08431beba5f1f1ff69d0c0b4d401acfa9d0048295",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "224e2a3307000dadee2c0a703366f9e8a2df390fd897daea28f459634cdd2d4e",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "224e2a3307000dadee2c0a703366f9e8a2df390fd897daea28f459634cdd2d4e",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "5c7b6ccae596b23543caddd98d750693f05e7fd99f768b5d6e77bc2ce0ca84cb",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "5c7b6ccae596b23543caddd98d750693f05e7fd99f768b5d6e77bc2ce0ca84cb",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "332623e18f35ba3b113a26f157e5d9cec8021c9a864e4efe2836416f9603bb66",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "332623e18f35ba3b113a26f157e5d9cec8021c9a864e4efe2836416f9603bb66",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "be1efacc67a2c8a8338c351f52613c844b6489eec4f563f9ff5dd88d07c20d2f",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "be1efacc67a2c8a8338c351f52613c844b6489eec4f563f9ff5dd88d07c20d2f",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/e9646bfa/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/e9646bfa/baseline-manifest.json",
+        "docs/design/reviews/evidence/e9646bfa/merged-pages.jpg"
+      ],
+      "taste_relevant": false
+    }
+  ],
+  "verdict": "pass"
+}

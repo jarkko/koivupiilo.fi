@@ -1,0 +1,15 @@
+{
+  "computed": {
+    "light": {
+      "buttonText": 6.114,
+      "note": 5.943,
+      "focusRing": 4.823
+    },
+    "dark": {
+      "buttonText": 7.494,
+      "note": 7.245,
+      "focusRing": 6.932
+    }
+  },
+  "F1LabelContainedInFill": true
+}
