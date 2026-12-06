@@ -1,0 +1,186 @@
+[
+  {
+    "lang": "fi",
+    "theme": "light",
+    "button": [
+      96.59375,
+      184.796875,
+      194.0625,
+      52
+    ],
+    "text": [
+      124.59375,
+      200.09375,
+      138.0625,
+      20.5
+    ],
+    "rootFont": "16px",
+    "width": 720,
+    "foreground": "rgb(255, 255, 255)",
+    "fill": "rgb(166, 38, 164)",
+    "card": "rgb(233, 228, 217)",
+    "fontSize": "17px",
+    "defaultFont": 16
+  },
+  {
+    "lang": "fi",
+    "theme": "dark",
+    "button": [
+      96.59375,
+      184.796875,
+      194.0625,
+      52
+    ],
+    "text": [
+      124.59375,
+      200.09375,
+      138.0625,
+      20.5
+    ],
+    "rootFont": "16px",
+    "width": 720,
+    "foreground": "rgb(19, 16, 24)",
+    "fill": "rgb(220, 132, 218)",
+    "card": "rgb(28, 24, 36)",
+    "fontSize": "17px",
+    "defaultFont": 16
+  },
+  {
+    "lang": "en",
+    "theme": "light",
+    "button": [
+      96.59375,
+      184.796875,
+      225.1171875,
+      52
+    ],
+    "text": [
+      124.59375,
+      200.09375,
+      169.1171875,
+      20.5
+    ],
+    "rootFont": "16px",
+    "width": 720,
+    "foreground": "rgb(255, 255, 255)",
+    "fill": "rgb(166, 38, 164)",
+    "card": "rgb(233, 228, 217)",
+    "fontSize": "17px",
+    "defaultFont": 16
+  },
+  {
+    "lang": "en",
+    "theme": "dark",
+    "button": [
+      96.59375,
+      184.796875,
+      225.1171875,
+      52
+    ],
+    "text": [
+      124.59375,
+      200.09375,
+      169.1171875,
+      20.5
+    ],
+    "rootFont": "16px",
+    "width": 720,
+    "foreground": "rgb(19, 16, 24)",
+    "fill": "rgb(220, 132, 218)",
+    "card": "rgb(28, 24, 36)",
+    "fontSize": "17px",
+    "defaultFont": 16
+  },
+  {
+    "lang": "fi",
+    "theme": "light",
+    "button": [
+      116.1875,
+      362.171875,
+      154.8125,
+      119.96875
+    ],
+    "text": [
+      101.484375,
+      380.359375,
+      184.21875,
+      81.796875
+    ],
+    "rootFont": "32px",
+    "width": 320,
+    "foreground": "rgb(255, 255, 255)",
+    "fill": "rgb(166, 38, 164)",
+    "card": "rgb(233, 228, 217)",
+    "fontSize": "34px",
+    "defaultFont": 32
+  },
+  {
+    "lang": "fi",
+    "theme": "dark",
+    "button": [
+      116.1875,
+      362.171875,
+      154.8125,
+      119.96875
+    ],
+    "text": [
+      101.484375,
+      380.359375,
+      184.21875,
+      81.796875
+    ],
+    "rootFont": "32px",
+    "width": 320,
+    "foreground": "rgb(19, 16, 24)",
+    "fill": "rgb(220, 132, 218)",
+    "card": "rgb(28, 24, 36)",
+    "fontSize": "34px",
+    "defaultFont": 32
+  },
+  {
+    "lang": "en",
+    "theme": "light",
+    "button": [
+      116.1875,
+      362.359375,
+      154.8125,
+      119.96875
+    ],
+    "text": [
+      101.5,
+      380.546875,
+      184.21875,
+      81.796875
+    ],
+    "rootFont": "32px",
+    "width": 320,
+    "foreground": "rgb(255, 255, 255)",
+    "fill": "rgb(166, 38, 164)",
+    "card": "rgb(233, 228, 217)",
+    "fontSize": "34px",
+    "defaultFont": 32
+  },
+  {
+    "lang": "en",
+    "theme": "dark",
+    "button": [
+      116.1875,
+      362.359375,
+      154.8125,
+      119.96875
+    ],
+    "text": [
+      101.5,
+      380.546875,
+      184.21875,
+      81.796875
+    ],
+    "rootFont": "32px",
+    "width": 320,
+    "foreground": "rgb(19, 16, 24)",
+    "fill": "rgb(220, 132, 218)",
+    "card": "rgb(28, 24, 36)",
+    "fontSize": "34px",
+    "defaultFont": 32
+  }
+]

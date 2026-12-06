@@ -1,0 +1,275 @@
+{
+  "normalCardComparisons": [
+    {
+      "cell": "fi-fi-FI-1440-light-font16",
+      "beforeSize": [
+        401,
+        269
+      ],
+      "afterSize": [
+        401,
+        269
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-320-light-font16",
+      "beforeSize": [
+        242,
+        320
+      ],
+      "afterSize": [
+        242,
+        320
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-390-light-font16-focus",
+      "beforeSize": [
+        312,
+        287
+      ],
+      "afterSize": [
+        312,
+        287
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-390-light-font16-focus",
+      "beforeSize": [
+        312,
+        313
+      ],
+      "afterSize": [
+        312,
+        313
+      ],
+      "changedBounds": [
+        237,
+        164,
+        238,
+        226
+      ],
+      "changedPixels": 2
+    },
+    {
+      "cell": "fi-fi-FI-390-dark-font16",
+      "beforeSize": [
+        312,
+        287
+      ],
+      "afterSize": [
+        312,
+        287
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-320-dark-font16",
+      "beforeSize": [
+        242,
+        313
+      ],
+      "afterSize": [
+        242,
+        313
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-1440-dark-font16-focus",
+      "beforeSize": [
+        401,
+        269
+      ],
+      "afterSize": [
+        401,
+        269
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-1440-dark-font16-focus",
+      "beforeSize": [
+        401,
+        272
+      ],
+      "afterSize": [
+        401,
+        272
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-390-dark-font16-focus",
+      "beforeSize": [
+        312,
+        313
+      ],
+      "afterSize": [
+        312,
+        313
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-390-light-font16",
+      "beforeSize": [
+        312,
+        287
+      ],
+      "afterSize": [
+        312,
+        287
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-1440-dark-font16",
+      "beforeSize": [
+        401,
+        272
+      ],
+      "afterSize": [
+        401,
+        272
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-1440-light-font16",
+      "beforeSize": [
+        401,
+        272
+      ],
+      "afterSize": [
+        401,
+        272
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-1440-dark-font16",
+      "beforeSize": [
+        401,
+        269
+      ],
+      "afterSize": [
+        401,
+        269
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-1440-light-font16-focus",
+      "beforeSize": [
+        401,
+        272
+      ],
+      "afterSize": [
+        401,
+        272
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-390-dark-font16-focus",
+      "beforeSize": [
+        312,
+        287
+      ],
+      "afterSize": [
+        312,
+        287
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-390-light-font16",
+      "beforeSize": [
+        312,
+        313
+      ],
+      "afterSize": [
+        312,
+        313
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-320-dark-font16",
+      "beforeSize": [
+        242,
+        320
+      ],
+      "afterSize": [
+        242,
+        320
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "en-fi-FI-390-dark-font16",
+      "beforeSize": [
+        312,
+        313
+      ],
+      "afterSize": [
+        312,
+        313
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-1440-light-font16-focus",
+      "beforeSize": [
+        401,
+        269
+      ],
+      "afterSize": [
+        401,
+        269
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    },
+    {
+      "cell": "fi-fi-FI-320-light-font16",
+      "beforeSize": [
+        242,
+        313
+      ],
+      "afterSize": [
+        242,
+        313
+      ],
+      "changedBounds": null,
+      "changedPixels": 0
+    }
+  ],
+  "allNormalCardPixelsIdentical": false,
+  "allSixteenBaselineHashesUnchanged": true,
+  "reusedVisualReport": "docs/design/reviews/evidence/38b71319/visual.json",
+  "reason": "The only CSS change targets .bp-links .apply inside max-width:19.5em, inactive at baseline phone/desktop widths with 16 px default text; nineteen fresh normal card/focus renders have identical pixels and one differs at two border pixels by one RGB level, with unchanged geometry. All sixteen baseline hashes are unchanged.",
+  "exactPixelMatches": 19,
+  "twoPixelOneLevelDifference": 1
+}

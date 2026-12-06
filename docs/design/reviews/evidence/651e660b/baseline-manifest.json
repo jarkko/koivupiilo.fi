@@ -1,0 +1,282 @@
+[
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+    "sha256": "964d3c4b19cee9a8b7e7d46291517e997ea85e45559015ab8c5ffbb2c356761e",
+    "beforeSize": [
+      1440,
+      985
+    ],
+    "afterSize": [
+      1440,
+      985
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      837
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+    "sha256": "964d3c4b19cee9a8b7e7d46291517e997ea85e45559015ab8c5ffbb2c356761e",
+    "beforeSize": [
+      1440,
+      985
+    ],
+    "afterSize": [
+      1440,
+      985
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      837
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+    "sha256": "5938aad4d3ff327b11a6e211673689ddf261022f640dc7c94e532b2e960e29d2",
+    "beforeSize": [
+      1440,
+      985
+    ],
+    "afterSize": [
+      1440,
+      985
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      837
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+    "sha256": "5938aad4d3ff327b11a6e211673689ddf261022f640dc7c94e532b2e960e29d2",
+    "beforeSize": [
+      1440,
+      985
+    ],
+    "afterSize": [
+      1440,
+      985
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      837
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+    "sha256": "f8320475be2643f67265b21f39c952d39c2612c150a0de63ebe211f2b82e0e69",
+    "beforeSize": [
+      390,
+      1800
+    ],
+    "afterSize": [
+      390,
+      1878
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+    "sha256": "f8320475be2643f67265b21f39c952d39c2612c150a0de63ebe211f2b82e0e69",
+    "beforeSize": [
+      390,
+      1800
+    ],
+    "afterSize": [
+      390,
+      1878
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+    "sha256": "7f3fe81bb184f601d87e5c1c31612313eba0e9a694c99a5797df9af3e2c62c08",
+    "beforeSize": [
+      390,
+      1800
+    ],
+    "afterSize": [
+      390,
+      1878
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+    "sha256": "7f3fe81bb184f601d87e5c1c31612313eba0e9a694c99a5797df9af3e2c62c08",
+    "beforeSize": [
+      390,
+      1800
+    ],
+    "afterSize": [
+      390,
+      1878
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+    "sha256": "dfc8021088c4ed5cf71008a76fad511f2be0c7489c4ef085f64c6240129efbe3",
+    "beforeSize": [
+      1440,
+      1011
+    ],
+    "afterSize": [
+      1440,
+      1011
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      862
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+    "sha256": "dfc8021088c4ed5cf71008a76fad511f2be0c7489c4ef085f64c6240129efbe3",
+    "beforeSize": [
+      1440,
+      1011
+    ],
+    "afterSize": [
+      1440,
+      1011
+    ],
+    "changedBounds": [
+      126,
+      242,
+      1322,
+      859
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+    "sha256": "469789b5a5aa4047d562b3f20ecb7d8ab1d28cbf398bf9dfd15c053e57dbc58a",
+    "beforeSize": [
+      1440,
+      1011
+    ],
+    "afterSize": [
+      1440,
+      1011
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      862
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+    "sha256": "469789b5a5aa4047d562b3f20ecb7d8ab1d28cbf398bf9dfd15c053e57dbc58a",
+    "beforeSize": [
+      1440,
+      1011
+    ],
+    "afterSize": [
+      1440,
+      1011
+    ],
+    "changedBounds": [
+      126,
+      97,
+      1322,
+      862
+    ],
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+    "sha256": "522b1ab1f08fb48361d774f5e543a8904e68506b3f7355ecf936694507b9899d",
+    "beforeSize": [
+      390,
+      1848
+    ],
+    "afterSize": [
+      390,
+      1901
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+    "sha256": "522b1ab1f08fb48361d774f5e543a8904e68506b3f7355ecf936694507b9899d",
+    "beforeSize": [
+      390,
+      1848
+    ],
+    "afterSize": [
+      390,
+      1901
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+    "sha256": "2e2cfd1868239979c40a3c07daac2f54b898ae5ee2b88e7642bfeaa65e2ad6d7",
+    "beforeSize": [
+      390,
+      1848
+    ],
+    "afterSize": [
+      390,
+      1901
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  },
+  {
+    "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+    "sha256": "1fda3e35ac38c5e4a14c761e91541ff34ad518cf76d4f5fa61283cf03fcd3aa9",
+    "beforeSize": [
+      390,
+      1848
+    ],
+    "afterSize": [
+      390,
+      1901
+    ],
+    "changedBounds": "page height changed",
+    "sheet": "baseline-before-after.jpg",
+    "approved": true
+  }
+]

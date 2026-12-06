@@ -247,7 +247,8 @@ kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--hair);border-b
 @media (max-width:19.5em){
   .bp-intro h1{font-size:min(1.625rem,9vw);overflow-wrap:anywhere}
   .bp-card{padding:.85rem .75rem}
-  .bp-links .apply{padding-inline:.75rem}
+  /* At 32 px default text the label follows the screen width too, so it stays inside the button. */
+  .bp-links .apply{padding-inline:.75rem;font-size:min(1.0625rem,5.4vw);overflow-wrap:anywhere}
 }
 
 /* Desktop: the steps run down the course on the left; install and help sit beside them, install at

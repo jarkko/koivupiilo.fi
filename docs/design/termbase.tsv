@@ -20,4 +20,4 @@ results software	tulospalveluohjelmisto	results software	[Aa]janotto-?ohjelm|[Tt
 control descriptions	rastinmääritteet	control descriptions		the IOF description sheet; one line is a rastinmäärite. Official SSL Finnish, with the n (the app uses it; Ratametsuri session, 2026-11-21). Forbid "rastimäärit-" once the copy is rewritten.
 course setter	ratamestari	course setter		the person who plans the courses for an event or training
 beta invite	betakutsu	beta invite		what a requester gets by email when the beta opens (D26)
-the app (fi)	sovellus	app	[Bb]eeta|[Rr]ataohjelm|\b[Mm]ac-ohjelm|\b[Oo]hjelma(n|a|an|ssa|sta|lla|lle|na|ksi|t)?\b	The product is a sovellus or ohjelmisto (category: ratamestariohjelmisto / ratamestarisovellus), never "ohjelma"; and "beta", never "beeta". Jarkko, 2026-11-23
+the app (fi)	sovellus	app	[Bb]eeta|[Rr]ataohjelm|\b[Mm]ac-ohjelm|\b[Oo]hjelma(n|a|an|ssa|sta|lla|lle|na|ksi)?\b|\b[Oo]hjelmat([^-]|$)	The product is a sovellus or ohjelmisto (category: ratamestariohjelmisto / ratamestarisovellus), never "ohjelma"; and "beta", never "beeta". Jarkko, 2026-11-23. The macOS folder name "Ohjelmat-kansio" (Applications) is allowed.

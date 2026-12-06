@@ -1,0 +1,36 @@
+{
+  "normal": {
+    "light": {
+      "buttonText": 6.114,
+      "note": 5.943,
+      "focusRing": 4.823
+    },
+    "dark": {
+      "buttonText": 7.494,
+      "note": 7.245,
+      "focusRing": 6.932
+    }
+  },
+  "F1TextAgainstCard": [
+    {
+      "language": "fi",
+      "theme": "light",
+      "ratio": 1.268
+    },
+    {
+      "language": "fi",
+      "theme": "dark",
+      "ratio": 1.081
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "ratio": 1.268
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "ratio": 1.081
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "page": "fi",
+    "device": "phone",
+    "theme": "light",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "fi",
+    "device": "phone",
+    "theme": "dark",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "fi",
+    "device": "desktop",
+    "theme": "light",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "fi",
+    "device": "desktop",
+    "theme": "dark",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "en",
+    "device": "phone",
+    "theme": "light",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "en",
+    "device": "phone",
+    "theme": "dark",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "en",
+    "device": "desktop",
+    "theme": "light",
+    "changedBounds": null,
+    "changedPixels": 0
+  },
+  {
+    "page": "en",
+    "device": "desktop",
+    "theme": "dark",
+    "changedBounds": [
+      126,
+      242,
+      141,
+      838
+    ],
+    "changedPixels": 245
+  }
+]

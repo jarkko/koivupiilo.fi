@@ -1,0 +1,150 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "38b713193e7643e7b7f0f74bfd8078d180bc099d8d02a13ff528b607eacf2d5e",
+  "head_sha": "5e8d6bb9fedd5753ce388e746b72e13ed2b74ed7",
+  "reviewer_run_id": "term_6ec67961-c1e3-4f0b-8db7-7eb0e7f54ab1 / ctx_d0aaf44f8fa0",
+  "implementer_family": "claude",
+  "reviewer_family": "codex",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "rubric": "platform",
+      "walk": "W0",
+      "message": "On both beta pages, at 320 CSS px with a 32 px browser default font, the 184.22 px second download-label line extends outside its 154.81 px filled button by about 14.7 px on each side. In both regions and themes, the overflowing letters fall onto the card at 1.268:1 light / 1.081:1 dark contrast, below the 3:1 large-text AA threshold. Keep the approved labels and URL; adjust narrow-layout padding/available width or wrap the long word so the entire label stays within the fill, then recheck the combined setting.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/F1-button-overflow.jpg",
+        "docs/design/reviews/evidence/38b71319/button-detail.json",
+        "docs/design/reviews/evidence/38b71319/contrast.json",
+        "docs/design/reviews/evidence/38b71319/layout-report.json"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "fail",
+      "blocking": true,
+      "note": "F1: at 320 px with 32 px default text the download label escapes its filled control in both languages and themes. Other inspected controls, hierarchy, spacing and system appearance pass.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/review-notes.md",
+        "docs/design/reviews/evidence/38b71319/F1-button-overflow.jpg",
+        "docs/design/reviews/evidence/38b71319/layout-report.json"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing D28 install slot becomes live on both pages; no object, lifecycle, navigation or model rule changes. M2 is represented by paired rendered pages. Editorial assessment is outside scope.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/review-notes.md",
+        "docs/design/reviews/evidence/38b71319/output-marker-check.json",
+        "docs/design/reviews/evidence/38b71319/layout-report.json"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The install note, single primary download anchor, requirement and following steps preserve the task hierarchy. No editable or destructive user state is involved. F1 is scored under platform and house rules.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/review-notes.md",
+        "docs/design/reviews/evidence/38b71319/layout-and-focus.jpg"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Sixteen keyboard/language round trips pass in both regions, themes and phone/desktop. Enter requests the fixed ZIP URL and is intercepted before external contact. Focus and hover/held-press feedback work; ordinary/reduced-motion transition strips retain content.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/review-notes.md",
+        "docs/design/reviews/evidence/38b71319/layout-report.json",
+        "docs/design/reviews/evidence/38b71319/layout-and-focus.jpg",
+        "docs/design/reviews/evidence/38b71319/language-transitions.jpg",
+        ".ds/reviews/steps/W0.md",
+        ".ds/reviews/steps/W3.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "fail",
+      "blocking": true,
+      "note": "F1: enlarged label extends 14.7 px beyond each side of its button fill at 320 px / 32 px default text, leaving text/card contrast 1.268:1 light and 1.081:1 dark, below the large-text AA minimum. Other 64 layout cells and all 48 native zoom cells pass; keyboard focus and normal contrast pass.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/F1-button-overflow.jpg",
+        "docs/design/reviews/evidence/38b71319/button-detail.json",
+        "docs/design/reviews/evidence/38b71319/contrast.json",
+        "docs/design/reviews/evidence/38b71319/layout-report.json",
+        "docs/design/reviews/evidence/38b71319/large-text-and-zoom.jpg"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "The pages follow system appearance and retain readable user-facing routes; no theme control or user-visible UUID is introduced.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/review-notes.md",
+        "docs/design/reviews/evidence/38b71319/layout-and-focus.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Automated invariants and accessibility report no errors; gate exits 1 for one terms.forbidden error outside this layout scope, with all 46 warnings disclosed. Visual results are recorded separately. F1 combines 320 px and 32 px default text beyond the automated separate cells; the manual platform failure blocks this review.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/gate.json",
+        "docs/design/reviews/evidence/38b71319/gate-warnings.md",
+        "docs/design/reviews/evidence/38b71319/visual.json",
+        "docs/design/reviews/evidence/38b71319/review-notes.md"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The fixed install slot renders a note and live ZIP anchor on each beta page. All 29 built HTML pages were scanned: exactly the two beta html elements have data-beta-links-ready, with no other placement. Existing D28 covers the behavior.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/output-marker-check.json",
+        "docs/design/reviews/evidence/38b71319/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "At normal text sizes the card keeps its established hierarchy, type, palette and spacing, with the intended primary action and downstream reflow. F1 records the enlarged narrow-layout defect separately.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/38b71319/layout-and-focus.jpg",
+        "docs/design/reviews/evidence/38b71319/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All sixteen baseline changes were inspected by content hash against origin/main and show the intended install slot and vertical reflow at the baseline matrix sizes. Baseline approval is withheld because the UX guide permits baselines_approved only on a passing verdict; the manifest is an inspection record.",
+      "evidence": [
+        "docs/design/reviews/evidence/38b71319/baseline-manifest.json",
+        "docs/design/reviews/evidence/38b71319/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/38b71319/review-notes.md"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Layout-only independent review of the filled D28 slot: live beta-page inspection, W0 first-arrival/install portion and W3 language switches, both regions/themes, 72 layout cells (320/390/1440 px, native default text 16/24/32 px), 48 native zoom cells (every 100-200% step), sixteen keyboard/language round trips, normal focus/contrast, ordinary/reduced-motion state strips, all 29 HTML marker scan and sixteen baseline comparisons. F1 is the only issue found: it affects eight combined 320 px / 32 px cells. All 48 zoom cells and the other 64 layout cells pass. No wording, URL, app installation or external download-server assessment was performed. No model or new-screen change requires a quality critique. Fresh full-site visual regression exits 0 with no findings; the full gate exits 1 for one terms.forbidden error outside this layout scope and reports 46 disclosed warnings.",
+  "model_changes": [],
+  "baselines_approved": [],
+  "verdict": "fail"
+}
