@@ -31,7 +31,7 @@ steps:
     text: "Paina S ja napsauta karttaa lähdön kohdalla. Paina sitten C ja napsauta rastit paikoilleen järjestyksessä. Paina lopuksi F ja napsauta maalin kohtaa. Esc lopettaa lisäämisen. Osoittimen vieressä näkyy, mitä seuraava napsautus tekee."
     note: "Suurenna ja pienennä karttaa näppäinyhdistelmillä ⌘+ ja ⌘−."
   - title: "Vie radat"
-    text: "Valitse **Vie IOF XML…** ja vie tiedosto tulospalveluohjelmaasi. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
+    text: "Valitse **Vie IOF XML…** ja vie tiedosto tulospalveluohjelmaan. **Vie PDF…** tekee valitusta radasta tulostettavan PDF:n."
 
 help:
   heading: "Tuki ja palaute"
