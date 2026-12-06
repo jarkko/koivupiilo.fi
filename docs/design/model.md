@@ -292,7 +292,7 @@ Technologist", "three core service areas", "Fortune 500", "success stories",
 - **D28 (2026-11-28, Jarkko, relayed by the metamorphosis coordinator: "do what you recommended. let the site orca do it").**
   The button in a Ratametsuri beta invitation leads to a beta tester page,
   `/ratametsuri/beta/` and `/en/ratametsuri/beta/`. It tells an invited tester how
-  to get the app, takes them from a new event to a course exported as IOF XML for the results software, and
+  to get the app, takes them from a new event to a course exported to MeOS, and
   gives jarkko@koivupiilo.fi for help and feedback. It is public (no login, no invite
   check) but `noindex`, out of `sitemap.xml` and out of every navigation: only the
   invitation links to it. How testers get the build is not decided, so the install
