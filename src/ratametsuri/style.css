@@ -35,6 +35,7 @@ main:focus{outline:none}
 .skip:focus{top:1rem}
 h1,h2,h3,p,ol,ul,figure{margin:0}
 .nb{white-space:nowrap}
+.nb:has(kbd){display:inline-block}
 ol,ul{padding:0;list-style:none}
 
 /* The course: everything sits to the right of a gutter that carries the line. */
