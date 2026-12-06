@@ -1,7 +1,7 @@
 # THE BETA INSTALL SLOT: the one place to fill in when testers can get the app.
 #
-# Shown on /ratametsuri/beta/ and /en/ratametsuri/beta/. How testers install the build is not decided
-# yet, so nothing here names a channel.
+# Shown on /ratametsuri/beta/ and /en/ratametsuri/beta/. Testers download the notarized build from
+# dl.jlaine.net (2026-12-06, given by the Ratametsuri orchestrator, which owns how testers get the app).
 #
 # - While every `url` below is "", both pages show "Tulossa pian" / "Available soon" and no link.
 # - Fill in a `url` (a full https:// address) and that link goes live on both pages. The build
@@ -13,11 +13,12 @@
 # - Add more links by copying an entry (e.g. a second download).
 
 note:
-  fi: ""
-  en: ""
+  fi: "Avaa ladattu zip-tiedosto ja siirrä Ratametsuri Ohjelmat-kansioon. Avaa sovellus sieltä."
+  en: "Open the downloaded zip file and move Ratametsuri to your Applications folder. Open the app from there."
 
 links:
-  - url: ""
+  # Notarized macOS build; the Ratametsuri pipeline republishes every main merge to this same path.
+  - url: "https://dl.jlaine.net/ratametsuri/latest/Ratametsuri.zip"
     label:
-      fi: "Asenna Ratametsuri"
-      en: "Install Ratametsuri"
+      fi: "Lataa Ratametsuri"
+      en: "Download Ratametsuri"
