@@ -24,6 +24,7 @@
 
   # Line breaking and the app's own words, never wording: **Command** marks a menu command (bold, as
   # in Apple's own help), shortcuts and keys become <kbd>, and a few names keep together.
+  shy = "\u00AD"
   esc = ->(s) { ERB::Util.html_escape(s) }
   rich = ->(s) {
     esc.(s)
@@ -32,6 +33,10 @@
       .gsub(/\((<kbd>[^<]+<\/kbd>)\)/, '\1') # a key cap needs no brackets around it
       .gsub(/(?<= )([SCF])(?= (ja|and) )/, '<kbd>\1</kbd>') # "Paina S ja", "press C and"
       .gsub(/\bEsc\b/, "<kbd>Esc</kbd>")
+      .gsub(/(<kbd>[^<]+<\/kbd>[.,:;])/, '<span class="nb">\1</span>') # punctuation stays with its key cap
+      .gsub(/(Tapahtuma)(kirjasto)/, "\\1#{shy}\\2") # soft hyphens at Finnish compound joins (U+00AD)
+      .gsub(/(näppäin)(yhdistelm)/, "\\1#{shy}\\2")
+      .gsub(/(tulospalvelu)(ohjelmisto)/, "\\1#{shy}\\2")
       .gsub("IOF XML", "IOF&nbsp;XML")
       .gsub("macOS 14", "macOS&nbsp;14")
   }
