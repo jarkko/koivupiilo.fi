@@ -1,0 +1,291 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "9b9a817afe9dbc6ccf4e779dfdb5e41b2a2958f39c239b9e01556415137f6daa",
+  "head_sha": "5b1d68d0ec63b6de36306c6a239517faeddc81f9",
+  "reviewer_run_id": "term_b9389615-1551-4f62-ac8d-4bd1d0067feb",
+  "implementer_family": "claude",
+  "reviewer_family": "claude",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-dark.jpg"
+      ],
+      "note": "The copy and line-breaking change adds no action. The install slot is informational and every target is unchanged. Language switch, noindex and sitemap checks pass in the shoot script."
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "note": "No object, lifecycle, vocabulary or navigation change, and model.md is untouched (89b2e8a reverts it to main). The D28 beta place keeps its four steps and support card. Wording and facts were excluded by the dispatch."
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-dark.jpg"
+      ],
+      "note": "The steps stay in order and easy to scan. Step 1's tip gives the Event Library shortcut, so a returning tester can find an earlier event. The page has no form, error or destructive state."
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md",
+        ".ds/reviews/steps/W3.md"
+      ],
+      "note": "No interaction or state change is added. Navigation is unchanged, so the language-switch frame strips from 7ad3e7fd carry forward."
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/line-breaks.json",
+        "docs/design/reviews/evidence/9b9a817a/gate.txt",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-xl.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-phone-xl.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-fi-390-light-font32.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-fi-390-dark-font32.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-fi-390-light-font16.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-fi-320-light-font16.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-en-390-light-font16.jpg",
+        "docs/design/reviews/evidence/9b9a817a/steps-en-390-light-font24.jpg"
+      ],
+      "note": "No clipping, overlap or overflow at 16/24/32 px default text, at 320-1440 px, or at page zoom 110-200%. a11y has 0 errors. Its beta warnings are axe 'can't decide' cases (key-cap glyph, footer overlap) that were checked by hand. The earlier F2 and F3 line-breaking defects are fixed."
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-phone-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-desktop-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-desktop-dark.jpg"
+      ],
+      "note": "Appearance follows the system in every shot. No theme toggle, no UUID."
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/gate.txt",
+        "docs/design/reviews/evidence/9b9a817a/line-breaks.json"
+      ],
+      "note": "ds gate: invariants 0 errors and a11y 0 errors on both beta routes. The baselines are CI's renders of the fixed page (run 47705755137), approved below, so the visual comparison has an approved reference."
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "note": "The page renders the new copy: step 1 has its tip with the key cap, step 2 has no tip, and the install slot is empty. bda65d4 changes only where lines break."
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-phone-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-fi-desktop-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-phone-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-phone-dark.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-desktop-light.jpg",
+        "docs/design/reviews/evidence/9b9a817a/soon-en-desktop-dark.jpg"
+      ],
+      "note": "Direction D, the course line, the key caps and the card hierarchy are unchanged. Key caps keep their baseline alignment inside the inline-block .nb."
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "evidence": [
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md",
+        "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png"
+      ],
+      "note": "All 16 beta baselines differ from main. The only changes are the new copy and, on narrow phones, hyphenation at compound joins. Every change is intended. In 5b1d68d CI re-rendered them from the fixed page: 4 /ratametsuri/beta/ phone files changed, the other 12 matched pixel for pixel. Each was inspected and is approved below."
+    }
+  ],
+  "findings": [],
+  "no_further_issues_reason": "Re-review after F1-F3 at f4fcef4b. Both beta routes were walked in fi_FI and en_GB at 320/390/768/1440 px, light and dark, at 16/24/32 px default text and at page zoom 110-200%. Every line of the steps, tips, cards and footer went through a line-break probe and was checked against the renders. Each compound now breaks only at its soft hyphen, with a visible hyphen. Every key cap keeps its comma or full stop on the same line. Nothing overflows or clips, the gate has 0 errors, and the shoot-script checks all pass. F1 (baselines) is resolved: CI's renders of the fixed page are committed and approved here. No new defect turned up because bda65d4 touches only line breaking, and the matrix shows no side effect. Wording, real devices and mail clients are out of scope.",
+  "model_changes": [],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "0d36b49f5f19653e7a9f4dd0375a064ab230eae0fa18f57cb5204e4a82feea08",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "0d36b49f5f19653e7a9f4dd0375a064ab230eae0fa18f57cb5204e4a82feea08",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "597f0279fc58a1f7583a99665e227dde77b015ada9e60844c383701104e11499",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "597f0279fc58a1f7583a99665e227dde77b015ada9e60844c383701104e11499",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "9660114c62938c4535444320d053743e717624d7e09f93d49866376b962bea24",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "9660114c62938c4535444320d053743e717624d7e09f93d49866376b962bea24",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "64f2e1f026245b500336f308e747a31a5866f2e9af60d98a7edd1a6d63041384",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "efaa683c868e67490c40749b206cd8eb797b98f3bcdc0d6cd2bb0603e96b7823",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "da75e0f35ca02a6f5b083ff09b43aa6d845a58b1c53930ecb6a64c694eb26215",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "da75e0f35ca02a6f5b083ff09b43aa6d845a58b1c53930ecb6a64c694eb26215",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "a5723ec5c7519e1d6262700c6dbc34903e0a534782e621ba8a8f065e43895775",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "9067b735a20132753f8c8e0e8f42fc1248a44d1a1331f9ca192dbcf1ef676c98",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "52cff55ecf7587d2644e42c84676fad3af38b495e72f28d5175d6d2454dc80ec",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "f28ff73d7e475b1804e5c2b25ff80cdae3dcd7463c038316937db7d8420cca61",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "d650eaba6000070de729ea084caf48113c7af5e649e89ef724d82fa900a5da27",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "f97c82107f1133278fc4bc4ede847d34ab5e3b9b1e1a597e4387e5d2710f0f75",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/9b9a817a/review-notes.md"
+      ],
+      "taste_relevant": true
+    }
+  ],
+  "verdict": "pass"
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "case": "fi-320-light-font16",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      }
+    ]
+  },
+  {
+    "case": "fi-320-dark-font16",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      }
+    ]
+  },
+  {
+    "case": "fi-390-light-font16",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "i ovat Tapahtuma­k|irjastossa ⇧⌘L. Si"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": " karttaa näppäin­y|hdistelmillä ⌘+ ja"
+      }
+    ]
+  },
+  {
+    "case": "fi-390-dark-font16",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "i ovat Tapahtuma­k|irjastossa ⇧⌘L. Si"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": " karttaa näppäin­y|hdistelmillä ⌘+ ja"
+      }
+    ]
+  },
+  {
+    "case": "fi-768-light-font16",
+    "issues": []
+  },
+  {
+    "case": "fi-768-dark-font16",
+    "issues": []
+  },
+  {
+    "case": "fi-1440-light-font16",
+    "issues": []
+  },
+  {
+    "case": "fi-zoom110-light",
+    "issues": []
+  },
+  {
+    "case": "fi-zoom125-light",
+    "issues": []
+  },
+  {
+    "case": "fi-zoom150-light",
+    "issues": []
+  },
+  {
+    "case": "fi-zoom175-light",
+    "issues": []
+  },
+  {
+    "case": "fi-zoom200-light",
+    "issues": []
+  },
+  {
+    "case": "fi-1440-dark-font16",
+    "issues": []
+  },
+  {
+    "case": "en-320-light-font16",
+    "issues": [
+      {
+        "kind": "other",
+        "ctx": "iness ID 3458206-1|· Privacy"
+      }
+    ]
+  },
+  {
+    "case": "en-320-dark-font16",
+    "issues": [
+      {
+        "kind": "other",
+        "ctx": "iness ID 3458206-1|· Privacy"
+      }
+    ]
+  },
+  {
+    "case": "en-390-light-font16",
+    "issues": [
+      {
+        "kind": "other",
+        "ctx": "of Koivupiilo Oy ·|Business ID 345820"
+      }
+    ]
+  },
+  {
+    "case": "en-390-dark-font16",
+    "issues": [
+      {
+        "kind": "other",
+        "ctx": "of Koivupiilo Oy ·|Business ID 345820"
+      }
+    ]
+  },
+  {
+    "case": "en-768-light-font16",
+    "issues": []
+  },
+  {
+    "case": "en-768-dark-font16",
+    "issues": []
+  },
+  {
+    "case": "en-1440-light-font16",
+    "issues": []
+  },
+  {
+    "case": "en-zoom110-light",
+    "issues": []
+  },
+  {
+    "case": "en-zoom125-light",
+    "issues": []
+  },
+  {
+    "case": "en-zoom150-light",
+    "issues": []
+  },
+  {
+    "case": "en-zoom175-light",
+    "issues": []
+  },
+  {
+    "case": "en-zoom200-light",
+    "issues": []
+  },
+  {
+    "case": "en-1440-dark-font16",
+    "issues": []
+  },
+  {
+    "case": "fi-390-light-font24",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "se Uusi tapahtuma…|⌘N, kirjoita tapah"
+      },
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "litse Avaa kartta…|⇧⌘O. Kartta voi ol"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      },
+      {
+        "kind": "other",
+        "ctx": "tunnus 3458206-1 ·|Tietosuoja"
+      }
+    ]
+  },
+  {
+    "case": "en-390-light-font24",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "Choose Open Map…|⇧⌘O. The map can b"
+      }
+    ]
+  },
+  {
+    "case": "fi-390-dark-font24",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "se Uusi tapahtuma…|⌘N, kirjoita tapah"
+      },
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "litse Avaa kartta…|⇧⌘O. Kartta voi ol"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      },
+      {
+        "kind": "other",
+        "ctx": "tunnus 3458206-1 ·|Tietosuoja"
+      }
+    ]
+  },
+  {
+    "case": "en-390-dark-font24",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "Choose Open Map…|⇧⌘O. The map can b"
+      }
+    ]
+  },
+  {
+    "case": "fi-390-light-font32",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "se Uusi tapahtuma…|⌘N, kirjoita tapah"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "i ovat Tapahtuma­k|irjastossa ⇧⌘L. Si"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": " karttaa näppäin­y|hdistelmillä ⌘+ ja"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "jarkko@koivu|piilo.fi"
+      },
+      {
+        "kind": "other",
+        "ctx": "Y-tunnus 3458206-1|· Tietosuoja"
+      }
+    ]
+  },
+  {
+    "case": "en-390-light-font32",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "jarkko@koivu|piilo.fi"
+      }
+    ]
+  },
+  {
+    "case": "fi-390-dark-font32",
+    "issues": [
+      {
+        "kind": "break-at-kbd-edge",
+        "ctx": "se Uusi tapahtuma…|⌘N, kirjoita tapah"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "i ovat Tapahtuma­k|irjastossa ⇧⌘L. Si"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": " karttaa näppäin­y|hdistelmillä ⌘+ ja"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "sto tulospalvelu­o|hjelmistoon. Vie P"
+      },
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "jarkko@koivu|piilo.fi"
+      },
+      {
+        "kind": "other",
+        "ctx": "Y-tunnus 3458206-1|· Tietosuoja"
+      }
+    ]
+  },
+  {
+    "case": "en-390-dark-font32",
+    "issues": [
+      {
+        "kind": "unhyphenated-mid-word-break",
+        "ctx": "jarkko@koivu|piilo.fi"
+      }
+    ]
+  }
+]
