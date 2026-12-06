@@ -1,0 +1,304 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "651e660b64482695b60415aec5a0ded37a2ecf19bba7087be0dc737ebc2f87d0",
+  "head_sha": "56ae204921dad4e9130fb41617851f6bff27e5a7",
+  "reviewer_run_id": "term_a7a9769984ab1a4665157f71445a3fae / ctx_9b84dc47477f",
+  "implementer_family": "claude",
+  "reviewer_family": "codex",
+  "walked": [
+    "W0",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "findings": [],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "F1 is closed in every original failing cell. All 72 matrix cells and 48 additional boundary cells keep the label inside the filled control; one primary action, system appearance, spacing and targets remain correct.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/F1-fixed.jpg",
+        "docs/design/reviews/evidence/651e660b/layout-report.json",
+        "docs/design/reviews/evidence/651e660b/boundary-report.json"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "Existing D28 covers the filled install slot; no object, lifecycle, navigation or model rule changes. M2 is represented by paired rendered pages. Editorial assessment remains outside scope.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/output-marker-check.json",
+        "docs/design/reviews/evidence/651e660b/layout-report.json"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The note, single primary anchor, requirement and following steps preserve the task hierarchy. The enlarged narrow-layout label now stays readable within its action. No editable or destructive user state is involved.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/layout-and-focus.jpg",
+        "docs/design/reviews/evidence/651e660b/F1-fixed.jpg"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "Sixteen fresh keyboard/language round trips pass in both regions, themes and phone/desktop. Enter requests the fixed ZIP URL and is intercepted before external contact. Focus and hover/held-press feedback work; ordinary/reduced-motion transition strips retain content.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/layout-report.json",
+        "docs/design/reviews/evidence/651e660b/layout-and-focus.jpg",
+        "docs/design/reviews/evidence/651e660b/language-transitions.jpg",
+        ".ds/reviews/steps/W0.md",
+        ".ds/reviews/steps/W3.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "F1 closed: at 320 px / 32 px default text, the label is contained within the 154.81 by 104 px button. All 72 layout cells, 48 boundary cells and 48 native zoom cells pass without text loss or overflow. Normal text, note and focus-ring contrast pass AA; keyboard focus is visible.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/F1-fixed.jpg",
+        "docs/design/reviews/evidence/651e660b/button-detail.json",
+        "docs/design/reviews/evidence/651e660b/contrast.json",
+        "docs/design/reviews/evidence/651e660b/layout-report.json",
+        "docs/design/reviews/evidence/651e660b/boundary-report.json",
+        "docs/design/reviews/evidence/651e660b/large-text-and-zoom.jpg"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "System appearance remains the source of light/dark styling; no theme control or user-visible UUID is introduced.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/layout-and-focus.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "The current-head gate result and every warning are preserved. The prior successful full-site visual result is reused because all baseline hashes remain unchanged and the changed selector is inactive at normal matrix widths; twenty fresh normal card/focus comparisons show nineteen exact matches and only two one-level border-pixel differences in the remaining capture. No fresh full-site visual or performance run is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/gate.json",
+        "docs/design/reviews/evidence/651e660b/gate-warnings.md",
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/evidence-reuse.json",
+        "docs/design/reviews/evidence/38b71319/visual.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The existing slot renders the note and live ZIP anchor on each beta page; F1 is fixed without altering copy or URL. All 29 built HTML pages were scanned again: exactly the two beta html elements have data-beta-links-ready, with no other placement. Existing D28 covers the behavior.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/output-marker-check.json",
+        "docs/design/reviews/evidence/651e660b/review-notes.md"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The install-card hierarchy, typography, palette and spacing remain established. The narrow-layout font cap and word wrapping keep the approved label inside its fill; surrounding media-query boundaries pass.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/layout-and-focus.jpg",
+        "docs/design/reviews/evidence/651e660b/large-text-and-zoom.jpg",
+        "docs/design/reviews/evidence/651e660b/boundary-report.json",
+        "docs/design/reviews/evidence/651e660b/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All sixteen baseline changes match the intended install slot and vertical reflow at the normal matrix sizes. Each retains the previously inspected SHA-256 and is now approved by this passing review; both distinct Finnish phone-light region renders are included in the sheet.",
+      "evidence": [
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/review-notes.md",
+        "docs/design/reviews/evidence/651e660b/evidence-reuse.json"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Independent layout-only re-review confirms F1 closed in all eight original cells. Both beta pages and regions, light/dark, 320/390/1440 px, native default text 16/24/32 px pass in 72 cells; 48 additional media-query boundary cells and all 48 native desktop zoom cells (every offered 100-200% step) also pass. Sixteen fresh keyboard/language round trips, normal focus/contrast, ordinary/reduced-motion transition strips, repeat scan of 29 built HTML pages and exact approval of sixteen unchanged baseline hashes found no further issue. The label remains inside the fill at 320 px / 32 px default text, so all letters retain passing text contrast. Prior successful full-site visual evidence is reused with current normal-render comparisons and explicit limits. Copy, URL, app installation and external download-server behavior were not assessed; no model or new-screen change requires a quality critique. Current-head gate exits 0 with zero errors and 46 disclosed warnings; final review verification accepts the verdict and sixteen hash approvals with zero errors.",
+  "model_changes": [],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "964d3c4b19cee9a8b7e7d46291517e997ea85e45559015ab8c5ffbb2c356761e",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "964d3c4b19cee9a8b7e7d46291517e997ea85e45559015ab8c5ffbb2c356761e",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "5938aad4d3ff327b11a6e211673689ddf261022f640dc7c94e532b2e960e29d2",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "5938aad4d3ff327b11a6e211673689ddf261022f640dc7c94e532b2e960e29d2",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "f8320475be2643f67265b21f39c952d39c2612c150a0de63ebe211f2b82e0e69",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "f8320475be2643f67265b21f39c952d39c2612c150a0de63ebe211f2b82e0e69",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "7f3fe81bb184f601d87e5c1c31612313eba0e9a694c99a5797df9af3e2c62c08",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "7f3fe81bb184f601d87e5c1c31612313eba0e9a694c99a5797df9af3e2c62c08",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+      "sha256": "dfc8021088c4ed5cf71008a76fad511f2be0c7489c4ef085f64c6240129efbe3",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+      "sha256": "dfc8021088c4ed5cf71008a76fad511f2be0c7489c4ef085f64c6240129efbe3",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+      "sha256": "469789b5a5aa4047d562b3f20ecb7d8ab1d28cbf398bf9dfd15c053e57dbc58a",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+      "sha256": "469789b5a5aa4047d562b3f20ecb7d8ab1d28cbf398bf9dfd15c053e57dbc58a",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+      "sha256": "522b1ab1f08fb48361d774f5e543a8904e68506b3f7355ecf936694507b9899d",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+      "sha256": "522b1ab1f08fb48361d774f5e543a8904e68506b3f7355ecf936694507b9899d",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+      "sha256": "2e2cfd1868239979c40a3c07daac2f54b898ae5ee2b88e7642bfeaa65e2ad6d7",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+      "sha256": "1fda3e35ac38c5e4a14c761e91541ff34ad518cf76d4f5fa61283cf03fcd3aa9",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/beta/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/651e660b/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/651e660b/baseline-manifest.json"
+      ],
+      "taste_relevant": false
+    }
+  ],
+  "verdict": "pass"
+}
