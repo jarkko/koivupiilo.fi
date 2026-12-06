@@ -1,0 +1,413 @@
+{
+  "transitions": [
+    {
+      "id": "transition-_valmennus_-light-font16-no-preference",
+      "font": 16,
+      "route": "/valmennus/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.45329100000004,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-light-font16-reduce",
+      "font": 16,
+      "route": "/valmennus/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 302.9240420000001,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-dark-font16-no-preference",
+      "font": 16,
+      "route": "/valmennus/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 300.49020800000017,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-dark-font16-reduce",
+      "font": 16,
+      "route": "/valmennus/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 301.68833300000006,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_studio_-light-font16-no-preference",
+      "font": 16,
+      "route": "/studio/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.2365,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-light-font16-reduce",
+      "font": 16,
+      "route": "/studio/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.67933300000004,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-dark-font16-no-preference",
+      "font": 16,
+      "route": "/studio/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 302.9829169999998,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-dark-font16-reduce",
+      "font": 16,
+      "route": "/studio/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 301.4601670000002,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_en_coaching_-light-font16-no-preference",
+      "font": 16,
+      "route": "/en/coaching/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.6185409999998,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-light-font16-reduce",
+      "font": 16,
+      "route": "/en/coaching/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 302.16962499999954,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-dark-font16-no-preference",
+      "font": 16,
+      "route": "/en/coaching/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.3506660000003,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-dark-font16-reduce",
+      "font": 16,
+      "route": "/en/coaching/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 302.68758400000024,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_studio_-light-font16-no-preference",
+      "font": 16,
+      "route": "/en/studio/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 300.92645900000025,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-light-font16-reduce",
+      "font": 16,
+      "route": "/en/studio/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.8680839999997,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-dark-font16-no-preference",
+      "font": 16,
+      "route": "/en/studio/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.3944160000001,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-dark-font16-reduce",
+      "font": 16,
+      "route": "/en/studio/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 301.66541600000073,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_valmennus_-light-font32-no-preference",
+      "font": 32,
+      "route": "/valmennus/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.3297500000008,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-light-font32-reduce",
+      "font": 32,
+      "route": "/valmennus/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.68608400000085,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-dark-font32-no-preference",
+      "font": 32,
+      "route": "/valmennus/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 302.13175000000047,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_valmennus_-dark-font32-reduce",
+      "font": 32,
+      "route": "/valmennus/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.803582999999,
+      "arrived": "/valmennus/"
+    },
+    {
+      "id": "transition-_studio_-light-font32-no-preference",
+      "font": 32,
+      "route": "/studio/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.73295900000085,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-light-font32-reduce",
+      "font": 32,
+      "route": "/studio/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.79120799999873,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-dark-font32-no-preference",
+      "font": 32,
+      "route": "/studio/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.55591599999934,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_studio_-dark-font32-reduce",
+      "font": 32,
+      "route": "/studio/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 301.4238329999989,
+      "arrived": "/studio/"
+    },
+    {
+      "id": "transition-_en_coaching_-light-font32-no-preference",
+      "font": 32,
+      "route": "/en/coaching/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.4456250000003,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-light-font32-reduce",
+      "font": 32,
+      "route": "/en/coaching/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.0627920000006,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-dark-font32-no-preference",
+      "font": 32,
+      "route": "/en/coaching/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.51945799999885,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_coaching_-dark-font32-reduce",
+      "font": 32,
+      "route": "/en/coaching/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.84808300000077,
+      "arrived": "/en/coaching/"
+    },
+    {
+      "id": "transition-_en_studio_-light-font32-no-preference",
+      "font": 32,
+      "route": "/en/studio/",
+      "theme": "light",
+      "reducedMotion": "no-preference",
+      "midpointMs": 300.4443339999998,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-light-font32-reduce",
+      "font": 32,
+      "route": "/en/studio/",
+      "theme": "light",
+      "reducedMotion": "reduce",
+      "midpointMs": 301.0495410000003,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-dark-font32-no-preference",
+      "font": 32,
+      "route": "/en/studio/",
+      "theme": "dark",
+      "reducedMotion": "no-preference",
+      "midpointMs": 301.1872080000012,
+      "arrived": "/en/studio/"
+    },
+    {
+      "id": "transition-_en_studio_-dark-font32-reduce",
+      "font": 32,
+      "route": "/en/studio/",
+      "theme": "dark",
+      "reducedMotion": "reduce",
+      "midpointMs": 300.77225,
+      "arrived": "/en/studio/"
+    }
+  ],
+  "reproduction": [
+    {
+      "route": "/valmennus/",
+      "font": 16,
+      "before": {
+        "overflow": 0
+      },
+      "after": {
+        "overflow": 0,
+        "targets": [
+          {
+            "text": "Lentopallo ja beach volley",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Valmentaja­koulutus",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Esihenkilö­valmennus",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Kirjoita Jarkolle",
+            "style": {
+              "padding": "24px",
+              "wrap": "break-word"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "route": "/studio/",
+      "font": 16,
+      "before": {
+        "overflow": 0
+      },
+      "after": {
+        "overflow": 0,
+        "targets": [
+          {
+            "text": "Lähetä sähköpostia",
+            "style": {
+              "padding": "24px",
+              "wrap": "break-word"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "route": "/valmennus/",
+      "font": 32,
+      "before": {
+        "overflow": 61
+      },
+      "after": {
+        "overflow": 0,
+        "targets": [
+          {
+            "text": "Lentopallo ja beach volley",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Valmentaja­koulutus",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Esihenkilö­valmennus",
+            "style": {
+              "padding": "0px",
+              "wrap": "anywhere"
+            }
+          },
+          {
+            "text": "Kirjoita Jarkolle",
+            "style": {
+              "padding": "24px",
+              "wrap": "break-word"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "route": "/studio/",
+      "font": 32,
+      "before": {
+        "overflow": 21
+      },
+      "after": {
+        "overflow": 0,
+        "targets": [
+          {
+            "text": "Lähetä sähköpostia",
+            "style": {
+              "padding": "24px",
+              "wrap": "break-word"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "paint": []
+}

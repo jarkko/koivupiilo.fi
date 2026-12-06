@@ -1,0 +1,557 @@
+{
+  "browser": "159.0.8154.6",
+  "journeys": [
+    {
+      "label": "English",
+      "url": "/en/products/",
+      "locale": "en-GB",
+      "viewport": 390,
+      "overflow": 0,
+      "rootFont": "16px",
+      "dark": false,
+      "rows": [
+        {
+          "name": "Kvitti",
+          "row": {
+            "x": 44,
+            "y": 370.5625,
+            "w": 330,
+            "h": 137.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 444.75,
+            "w": 330,
+            "h": 46.5,
+            "text": "Expense claims for clubs and small companies: receipts, mileage, per diems and approval.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 445.75,
+                "w": 314.8125,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 469,
+                "w": 283.578125,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 418.5625,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Beach volleyball court map",
+          "row": {
+            "x": 44,
+            "y": 508.25,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 590.4375,
+            "w": 330,
+            "h": 46.5,
+            "text": "Beach volleyball halls and courts in the Nordic and Baltic countries on one map.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 591.4375,
+                "w": 310.25,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 614.6875,
+                "w": 219.328125,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 564.25,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Magistician",
+          "row": {
+            "x": 44,
+            "y": 653.9375,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 736.125,
+            "w": 330,
+            "h": 46.5,
+            "text": "Turns the video of a volleyball match into statistics and clips of every touch.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 737.125,
+                "w": 275.828125,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 760.375,
+                "w": 227.5625,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 709.9375,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Jump measurement",
+          "row": {
+            "x": 44,
+            "y": 799.625,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 881.8125,
+            "w": 330,
+            "h": 46.5,
+            "text": "Measures jump height on an iPhone, using the antenna of a volleyball net.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 882.8125,
+                "w": 303.296875,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 906.0625,
+                "w": 181.046875,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 855.625,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "BeachDesk",
+          "row": {
+            "x": 44,
+            "y": 945.3125,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 1027.5,
+            "w": 330,
+            "h": 46.5,
+            "text": "A booking and sales system for beach volleyball halls.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1028.5,
+                "w": 253.3125,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 1051.75,
+                "w": 103.640625,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1001.3125,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Ratametsuri",
+          "row": {
+            "x": 44,
+            "y": 1091,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 1173.1875,
+            "w": 330,
+            "h": 46.5,
+            "text": "An app for planning orienteering courses on the Mac.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1174.1875,
+                "w": 293.484375,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 1197.4375,
+                "w": 57.453125,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1147,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Beach volleyball rules",
+          "row": {
+            "x": 44,
+            "y": 1236.6875,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 1318.875,
+            "w": 330,
+            "h": 46.5,
+            "text": "A Finnish translation of the FIVB beach volleyball rules for the 2025\u20132028 seasons.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1319.875,
+                "w": 327.609375,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 1343.125,
+                "w": 221.0625,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1292.6875,
+            "w": 330,
+            "h": 18.1875
+          }
+        }
+      ]
+    },
+    {
+      "label": "Suomeksi",
+      "url": "/tuotteet/",
+      "locale": "en-GB",
+      "viewport": 390,
+      "overflow": 0,
+      "rootFont": "16px",
+      "dark": false,
+      "rows": [
+        {
+          "name": "Kvitti",
+          "row": {
+            "x": 44,
+            "y": 370.5625,
+            "w": 330,
+            "h": 137.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 444.75,
+            "w": 330,
+            "h": 46.5,
+            "text": "Kulukorvaukset yhdistyksille ja pienyrityksille: kuitit, kilometrit, p\u00e4iv\u00e4rahat ja hyv\u00e4ksynt\u00e4.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 445.75,
+                "w": 306.859375,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 469,
+                "w": 282.921875,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 418.5625,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Beach volley -\u2060kartta",
+          "row": {
+            "x": 44,
+            "y": 508.25,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 590.4375,
+            "w": 330,
+            "h": 46.5,
+            "text": "Pohjoismaiden ja Baltian beach volley -\u2060hallit ja -\u2060kent\u00e4t samalla kartalla.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 591.4375,
+                "w": 307.125,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 614.6875,
+                "w": 161.9375,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 564.25,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Magistician",
+          "row": {
+            "x": 44,
+            "y": 653.9375,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 736.125,
+            "w": 330,
+            "h": 46.5,
+            "text": "Tekee lentopallo-ottelun videosta tilastot ja klipit jokaisesta pallokosketuksesta.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 737.125,
+                "w": 325.71875,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 760.375,
+                "w": 203.796875,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 709.9375,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Hyppymittaus",
+          "row": {
+            "x": 44,
+            "y": 799.625,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 881.8125,
+            "w": 330,
+            "h": 46.5,
+            "text": "Mittaa hyppykorkeuden iPhonella lentopalloverkon antennin avulla.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 882.8125,
+                "w": 223.875,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 906.0625,
+                "w": 222.375,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 855.625,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "BeachDesk",
+          "row": {
+            "x": 44,
+            "y": 945.3125,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 1027.5,
+            "w": 330,
+            "h": 46.5,
+            "text": "Varaus- ja myyntij\u00e4rjestelm\u00e4 beach volley -\u2060halleille.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1028.5,
+                "w": 233.671875,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 1051.75,
+                "w": 104.1875,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1001.3125,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Ratametsuri",
+          "row": {
+            "x": 44,
+            "y": 1091,
+            "w": 330,
+            "h": 122.4375
+          },
+          "description": {
+            "x": 44,
+            "y": 1173.1875,
+            "w": 330,
+            "h": 23.25,
+            "text": "Sovellus suunnistusratojen suunnitteluun Macilla.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1174.1875,
+                "w": 327.359375,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1147,
+            "w": 330,
+            "h": 18.1875
+          }
+        },
+        {
+          "name": "Beach volley -\u2060s\u00e4\u00e4nn\u00f6t",
+          "row": {
+            "x": 44,
+            "y": 1213.4375,
+            "w": 330,
+            "h": 145.6875
+          },
+          "description": {
+            "x": 44,
+            "y": 1295.625,
+            "w": 330,
+            "h": 46.5,
+            "text": "FIVB:n beach volley -\u2060s\u00e4\u00e4nt\u00f6jen suomennos kausille 2025\u20132028.",
+            "font": "15px",
+            "lineHeight": "23.25px",
+            "lines": [
+              {
+                "x": 44,
+                "y": 1296.625,
+                "w": 285.6875,
+                "h": 20
+              },
+              {
+                "x": 44,
+                "y": 1319.875,
+                "w": 131.65625,
+                "h": 20
+              }
+            ]
+          },
+          "status": {
+            "x": 44,
+            "y": 1269.4375,
+            "w": 330,
+            "h": 18.1875
+          }
+        }
+      ]
+    },
+    {
+      "label": "Ratametsuri",
+      "url": "http://127.0.0.1:4188/ratametsuri/"
+    }
+  ]
+}

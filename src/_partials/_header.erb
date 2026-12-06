@@ -16,7 +16,7 @@
       <% %w[work studio coaching company].each do |place| %>
       <li><a href="<%= routes[place][lang] %>"<% if key == place %> aria-current="page"<% end %>><%= t.nav[place] %></a></li>
       <% end %>
-      <li class="lang"><a href="<%= switch %>" lang="<%= other %>" hreflang="<%= other %>"><%= t.site.other_language %></a></li>
     </ul>
   </nav>
+  <a class="lang" href="<%= switch %>" lang="<%= other %>" hreflang="<%= other %>"><%= t.site.other_language %></a>
 </header>

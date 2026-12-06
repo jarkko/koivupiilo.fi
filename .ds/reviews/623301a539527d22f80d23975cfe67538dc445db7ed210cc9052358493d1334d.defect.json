@@ -1,0 +1,376 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "623301a539527d22f80d23975cfe67538dc445db7ed210cc9052358493d1334d",
+  "head_sha": "63dcda87a9b6c705f1f3fefd6162bc3cf6075292",
+  "reviewer_run_id": "ctx_7c050cef11ed / term_cf1865ed-0553-4cce-9721-aaa19107ec6e",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W1",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "verdict": "pass",
+  "findings": [],
+  "model_changes": [],
+  "no_further_issues_reason": "Focused independent layout/visual review of all four affected routes: FI/EN product landing and products index. Inspected phone/desktop and light/dark, 48 cells with actual 16/24/32 px browser text defaults, 48 native Chrome page-zoom cells from 100% through 200%, the supplied 22-case site script, and the 24 changed CI baselines against main. The compact pill stays aligned and subordinate to the name; the shorter lead leaves an intentional heading/lead/action group; the products row preserves its status/date alignment and reflows without clipping. No blocking, major or minor visual defect attributable to this diff was found. W1 product-entry and W3 language-switch portions were driven using real links; other walkthrough portions and wording/model decisions are explicitly outside this owner-limited review. No new stateful transition exists in this data-only diff; no external survey was submitted. See review-notes.md for exact limits.",
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Within the layout-only scope, one primary action remains, status has a word and dot, and all four affected pages retain layout across language, theme, viewport and large text. No raw visual styles were added. Wording and claims are outside this review.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/review-notes.md",
+        "docs/design/reviews/evidence/623301a5/landing-phone.jpg",
+        "docs/design/reviews/evidence/623301a5/landing-desktop.jpg",
+        "docs/design/reviews/evidence/623301a5/large-default-text.jpg"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "n/a",
+      "blocking": false,
+      "note": "The owner explicitly restricted this review to layout and visuals and supplied the decided wording/status. Vocabulary and model decisions are not evaluated or approved by this verdict. No model file is modified in this diff.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "Visual hierarchy stays clear: small product status, distinct beta section heading, one primary action. The products row and date remain readable and consistently positioned. No visual affordance becomes ambiguous.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/review-notes.md",
+        "docs/design/reviews/evidence/623301a5/products.jpg",
+        "docs/design/reviews/evidence/623301a5/landing-phone.jpg"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "n/a",
+      "blocking": false,
+      "note": "This data-only diff changes no interaction, control behavior or transition. Existing arrival-motion checks passed in site-checks.txt; new state-change frame strips are not applicable to the changed static labels and lead.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/site-checks.txt",
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "Changed text and elements reflow without horizontal overflow, overlap or clipping in 48 layout cells and all 48 native zoom cells (100/110/125/150/175/200%). Phone and desktop, both languages/themes and actual default text up to 32 px were checked. Chrome has no text-only zoom setting, so that extra check is unclaimed. This is not a new whole-site accessibility audit.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/layout-report.json",
+        "docs/design/reviews/evidence/623301a5/large-default-text.jpg",
+        "docs/design/reviews/evidence/623301a5/zoom200.jpg",
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Affected screens follow system light/dark; the change introduces no toggle. The inspected status and lead add no visible identifiers or unrelated UI.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/landing-phone.jpg",
+        "docs/design/reviews/evidence/623301a5/landing-desktop.jpg",
+        "docs/design/reviews/evidence/623301a5/products.jpg"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Production build, supplied 22-case screenshot/check script and full ds gate pass. The gate completed invariants and axe on all 17 configured routes, with zero errors and 47 warnings: 19 missing Supersedes fields, one missing model test-results configuration, one accepted retrofit summary, 17 allowed skip-link tap-target warnings, and nine inconclusive contrast checks on unchanged 404/beta-tester pages. Every warning is preserved in gate.json and handoff.md. Fresh independent browser measurements found no overflow or clipping on the changed elements. All 24 updated baselines were visually inspected against main. Lighthouse/performance and the CI visual-difference module were not rerun by this local gate.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/gate.json",
+        "docs/design/reviews/evidence/623301a5/site-checks.txt",
+        "docs/design/reviews/evidence/623301a5/layout-report.json",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json",
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The running page renders the supplied short lead and beta label in both languages; the product-list entry retains its existing alignment and navigation. This checks the layout effect of the stated task only, without an editorial or vocabulary verdict.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/layout-report.json",
+        "docs/design/reviews/evidence/623301a5/review-notes.md",
+        "docs/design/reviews/evidence/623301a5/products.jpg"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The independently branded Ratametsuri direction is preserved. The narrower pill, wordmark alignment, beta-section spacing and unchanged primary action retain the existing hierarchy; the index row follows the established list rhythm. No design drift or visual defect was established.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/landing-phone.jpg",
+        "docs/design/reviews/evidence/623301a5/landing-desktop.jpg",
+        "docs/design/reviews/evidence/623301a5/products.jpg",
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All 24 modified baseline files are approved with exact SHA-256 values below. Before/after review shows the intended shorter pill and lead, resulting section-height reduction, and changed status/date; no unexplained layout movement was identified. Locale-variant raster antialiasing is not a layout change.",
+      "evidence": [
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json",
+        "docs/design/reviews/evidence/623301a5/review-notes.md"
+      ]
+    }
+  ],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/products/phone-dark-en-GB.png",
+      "sha256": "adb2ee9308fcd54418c9732f0321317d2b74b023400576425671e09224bc0d54",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-dark-fi-FI.png",
+      "sha256": "adb2ee9308fcd54418c9732f0321317d2b74b023400576425671e09224bc0d54",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-light-en-GB.png",
+      "sha256": "717eb70a3e63640da863a173c809433c43fa27939ac83950dfbf5d6167cb90b7",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-light-fi-FI.png",
+      "sha256": "717eb70a3e63640da863a173c809433c43fa27939ac83950dfbf5d6167cb90b7",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/desktop-dark-en-GB.png",
+      "sha256": "a949aa097bd224d4de4cca9ea4b1184e83433c0e165fe46777394dd94641aef8",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/desktop-dark-fi-FI.png",
+      "sha256": "20b4ddf9c54cd4b0c784a5acb4f32aa1e3d63d495208bf3c93235022b4eb9d05",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/desktop-light-en-GB.png",
+      "sha256": "8b3299f0cad66e6ef4308a4b1854bfefebd54bccac47eeb72a025e08d662b72b",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/desktop-light-fi-FI.png",
+      "sha256": "dc6c492d9bb61eac428b1b50c429335c7e3f544aa2785b85b4d372b1223e2243",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/phone-dark-en-GB.png",
+      "sha256": "2da26de0a868421f3a3ec4d24a9725f7bed4e40966c61eb4c5b3ad13ed68b839",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/phone-dark-fi-FI.png",
+      "sha256": "cc0f5be26d4b75b4be3c0ce4141dc147e878376f0f4ccc24fa2c1e683f513e8f",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/phone-light-en-GB.png",
+      "sha256": "452df57cf511f04fceee197171bd2a323844abe3c8c7d1ab89cadbe2c44ce51d",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/en/ratametsuri/phone-light-fi-FI.png",
+      "sha256": "452df57cf511f04fceee197171bd2a323844abe3c8c7d1ab89cadbe2c44ce51d",
+      "evidence": [
+        "docs/design/baselines/en/ratametsuri/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/desktop-dark-en-GB.png",
+      "sha256": "31eadb0ef721bc675126fb6e3dd6f5f2e42fb873baa4d3674b63630c35227aa7",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/desktop-dark-fi-FI.png",
+      "sha256": "31eadb0ef721bc675126fb6e3dd6f5f2e42fb873baa4d3674b63630c35227aa7",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/desktop-light-en-GB.png",
+      "sha256": "e30de9d7ea4818fe6fbd9507266fdfbb7e1060ef7283e38267e1a06340ee0423",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/desktop-light-fi-FI.png",
+      "sha256": "2678199fb0b692df0692e4344bdedbde782ed61b3f6dc483eb5ee0f7d5b6cdf0",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/phone-dark-en-GB.png",
+      "sha256": "cf9dc902dc6cca97d8f74250faea69ca6cc66165e6ec87a16bb07852358a2ea8",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/phone-dark-fi-FI.png",
+      "sha256": "d661a2d0653eef24444dc8c5dce9a5e9a2c03825bb8d49f4f959c64359b5efbf",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/phone-light-en-GB.png",
+      "sha256": "7ce9b9dde9e8f078766443399189b81bffffd0772576cc9d2112535935a2f452",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/ratametsuri/phone-light-fi-FI.png",
+      "sha256": "7ce9b9dde9e8f078766443399189b81bffffd0772576cc9d2112535935a2f452",
+      "evidence": [
+        "docs/design/baselines/ratametsuri/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-dark-en-GB.png",
+      "sha256": "93f3bc03a4becb4b9a7cfc4345aff2f46ea9adbe314166dadba6e182c4aa9859",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-dark-fi-FI.png",
+      "sha256": "93f3bc03a4becb4b9a7cfc4345aff2f46ea9adbe314166dadba6e182c4aa9859",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-light-en-GB.png",
+      "sha256": "236d9a1dfd3e05196487f154b9ba38fb32d4ae7c614a8f43381af3745694ff75",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-light-fi-FI.png",
+      "sha256": "236d9a1dfd3e05196487f154b9ba38fb32d4ae7c614a8f43381af3745694ff75",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/623301a5/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/623301a5/baseline-manifest.json"
+      ],
+      "taste_relevant": true
+    }
+  ]
+}

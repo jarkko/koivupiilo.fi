@@ -1,7 +1,7 @@
 ## Ratametsurin beta
 
-Ratametsurin yksityiseen betaan haetaan vastaamalla kyselyyn. Hakemuksen mukana tallennetaan vastauksesi, sähköpostiosoitteesi ja suostumuksesi. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Käsittely perustuu suostumukseesi.
+Ratametsurin yksityiseen betaan haetaan vastaamalla kyselyyn ja antamalla sähköpostiosoite. Osoitteesi ja suostumuksesi tallennetaan. Osoitteeseesi lähetetään vahvistusviesti, kutsu betaan ja tieto sovelluksen julkaisusta. Viestien lähettäminen perustuu suostumukseesi.
 
 Jos et vahvista osoitettasi, se poistetaan, kun viimeisestä vahvistusviestistä on kulunut viikko. Vahvistettu osoite säilytetään, kunnes poistat sen. Jokaisessa viestissä on linkki, josta voit poistaa osoitteesi. Kun osoite on poistettu, vastauksiasi ei voi enää yhdistää sinuun.
 
-Vastauksia käytetään myös sovelluksen kehittämiseen, ja ne poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä. Niiden käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen.
+Vastauksesi tallennetaan erillään osoitteesta. Niitä käytetään sovelluksen kehittämiseen, ja jos haet betaan, myös valitessamme, kenet kutsumme ensin. Silloin näemme vastauksesi osoitteesi kanssa. Vain Koivupiilo näkee ne, ja jokainen katselu kirjataan. Vastausten käyttö perustuu oikeutettuun etuun eli sovelluksen tulevien käyttäjien kuulemiseen ja testaajien valintaan. Jos et halua, että vastauksiasi käytetään valinnassa, kirjoita meille: lakkaamme käyttämästä niitä valinnassa, ja pysyt listalla. Vastaukset poistetaan viimeistään kahden vuoden kuluttua. Jos vastaat kyselyyn hakematta betaan, vastauksesi ovat nimettömiä.

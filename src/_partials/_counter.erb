@@ -1,0 +1,4 @@
+<%# The visitor counter (privacy page, "Evästeet ja kävijämäärät"): our own, cookieless, stores no IP.
+    Inserted only on koivupiilo.fi so local, preview and ds builds fetch nothing; the ds gate's network-idle wait stalls on it otherwise.
+    data-cfasync="false" stops Rocket Loader rewriting the loader or the script. %>
+<script data-cfasync="false">(function(){if(location.hostname!=="koivupiilo.fi")return;var s=document.createElement("script");s.defer=true;s.src="https://umami.monitoring.koivupiilo.fi/script.js";s.setAttribute("data-website-id","<%= id %>");s.setAttribute("data-domains","<%= domains %>");s.setAttribute("data-cfasync","false");document.head.appendChild(s)})()</script>

@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/valmennus/",
+    "font": 32,
+    "width": 320,
+    "prior": {
+      "overflow": 61,
+      "workWrap": [
+        "break-word",
+        "break-word",
+        "break-word"
+      ]
+    },
+    "current": {
+      "overflow": 0,
+      "rootFont": "32px"
+    }
+  },
+  {
+    "route": "/studio/",
+    "font": 32,
+    "width": 320,
+    "prior": {
+      "overflow": 21,
+      "workWrap": []
+    },
+    "current": {
+      "overflow": 0,
+      "rootFont": "32px"
+    }
+  }
+]

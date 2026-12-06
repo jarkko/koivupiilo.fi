@@ -1,0 +1,292 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "bd86ccedfd7e103222957daed8a444a30bcc6a6e4fcad4a534ccd3d55b5a231b",
+  "head_sha": "cca339ded399cccddcccd6791fe9961f00d8f163",
+  "reviewer_run_id": "ctx_6be3d1184740 / term_a03c69ec-1dd4-4678-8ff8-4a69f3ea8162",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "walked": [
+    "W1",
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Layout-only scope: both product lists checked in both shipped regions, light/dark, phone/desktop, 320 px reflow and doubled default text. The changed description is complete and clear of name, status and row separators; all 48 measured cases have zero horizontal overflow. Unchanged global rules and copy quality are not re-certified.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/phone-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/desktop-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/layout-summary.json"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "M1 product/status structure and the affected W1 product-list leg remain intact. W3 retains the product list after the actual English/Suomeksi link round trip. No object, lifecycle or navigation change; wording was owner-directed and is outside this review.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/browser-report.json",
+        "docs/design/reviews/evidence/bd86cced/review-notes.md"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The new description remains visually subordinate to the linked product name and readable in the same position as neighbouring descriptions. Beta status and separators remain distinct. No new state or recovery path.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/phone-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/desktop-row-matrix.jpg"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "No interaction or motion changed. The actual existing language round trip and Ratametsuri link remain operable. Before/about-300-ms/after language frames show the destination product list without a blank or wrong-place state; risk, undo, forms and optimistic updates do not arise in this static text change.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/language-switch-strip.jpg",
+        "docs/design/reviews/evidence/bd86cced/browser-report.json"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "The changed text reflows without clipping or overlap at 320/390/1440, default fonts 16/32, both regions/themes. Native Chrome page zoom at all offered steps 100/110/125/150/175/200% retains the complete row. True 200% viewport evidence is captured by CDP; no CSS/pinch zoom substitute. No real-device or Safari certification is claimed.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/page-zoom-200.jpg",
+        "docs/design/reviews/evidence/bd86cced/phone-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/layout-summary.json",
+        "docs/design/reviews/evidence/bd86cced/zoom-viewport.json"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Appearance continues to follow the system and the changed text introduces no theme control or user-visible identifier. No new visual asset, service or person image. Wording is not editorially assessed.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/phone-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/review-notes.md"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Production build and required design gate pass: zero errors and 47 inherited warnings, enumerated in gate-warnings.md. The gate runs invariants/axe over all 17 routes; the changed lists have only the existing focus-only skip-link allowance. No new full Lighthouse or automated visual-regression run is claimed for this text-only change; the supplied CI baseline renders are compared and approved under baseline.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/build.log",
+        "docs/design/reviews/evidence/bd86cced/gate.log",
+        "docs/design/reviews/evidence/bd86cced/gate-summary.json",
+        "docs/design/reviews/evidence/bd86cced/gate-warnings.md",
+        "docs/design/reviews/evidence/bd86cced/layout-summary.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "The dispatched layout-only review confirms the owner-directed line fits on both affected product-list pages. Only review/evidence files were written; page source and CI baselines were not edited by the reviewer.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/review-notes.md",
+        "docs/design/reviews/evidence/bd86cced/layout-summary.json"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "The current product-list hierarchy, type, colours, responsive stacking and row rhythm remain consistent. The English phone row grows by one text line with the normal padding and separator treatment. No new visual direction or taste decision is introduced.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/phone-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/desktop-row-matrix.jpg",
+        "docs/design/reviews/evidence/bd86cced/page-zoom-200.jpg"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All 16 changed CI baseline files are approved by exact SHA-256. Finnish phone and both desktop page heights are unchanged; English phone gains one expected 23 px description line. Desktop baseline badge updates also reconcile stale in-development/23-Nov pixels with beta/1-Dec already present in origin/main source. This existing-source baseline correction is documented, not an unexplained source change.",
+      "evidence": [
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json",
+        "docs/design/reviews/evidence/bd86cced/review-notes.md"
+      ]
+    }
+  ],
+  "findings": [],
+  "no_further_issues_reason": "Reviewed the W1 product-list leg and W3 language switch in fi_FI and en_GB on the production build: 24 layout cases at 320/390/1440 with default text 16/32 and both themes, plus 24 native browser page-zoom cases from 100% through every offered step to 200%. All Ratametsuri text lines fit inside their paragraph/row and no case has horizontal overflow. The Finnish phone description remains one line at normal size; English takes two with the same row padding as its neighbours. Inspected both lists and adjacent rows, the supplied before/after CI baselines, one live same-page language round trip and the Ratametsuri link. No layout defect was found; wording and unchanged flows are outside the dispatch scope. All 47 existing gate warnings are retained in the evidence.",
+  "model_changes": [],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/products/desktop-dark-en-GB.png",
+      "sha256": "e75a9dfada8afc3cede1b2e652ca877dff65fcfd85f6254ddd221601bd7300a6",
+      "evidence": [
+        "docs/design/baselines/en/products/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/desktop-dark-fi-FI.png",
+      "sha256": "e75a9dfada8afc3cede1b2e652ca877dff65fcfd85f6254ddd221601bd7300a6",
+      "evidence": [
+        "docs/design/baselines/en/products/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/desktop-light-en-GB.png",
+      "sha256": "f8a953408dd7644287bb9f75c29022ced69d3249487e295e7f6736c869c33a06",
+      "evidence": [
+        "docs/design/baselines/en/products/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/desktop-light-fi-FI.png",
+      "sha256": "f8a953408dd7644287bb9f75c29022ced69d3249487e295e7f6736c869c33a06",
+      "evidence": [
+        "docs/design/baselines/en/products/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-dark-en-GB.png",
+      "sha256": "944b9f9bf90bd7592e949b24306985550a0e8826e05dac75abc5906edf9bbe69",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-dark-fi-FI.png",
+      "sha256": "944b9f9bf90bd7592e949b24306985550a0e8826e05dac75abc5906edf9bbe69",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-light-en-GB.png",
+      "sha256": "a65a1c8b980a75219467612991b6577159a10e37bb4cecda998fc2bdb0574b72",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/products/phone-light-fi-FI.png",
+      "sha256": "a65a1c8b980a75219467612991b6577159a10e37bb4cecda998fc2bdb0574b72",
+      "evidence": [
+        "docs/design/baselines/en/products/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/desktop-dark-en-GB.png",
+      "sha256": "7eacbc3fc0c3b32b8b7146455f0c5fac60881bd12e240023e51228bea92932ec",
+      "evidence": [
+        "docs/design/baselines/tuotteet/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/desktop-dark-fi-FI.png",
+      "sha256": "7eacbc3fc0c3b32b8b7146455f0c5fac60881bd12e240023e51228bea92932ec",
+      "evidence": [
+        "docs/design/baselines/tuotteet/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/desktop-light-en-GB.png",
+      "sha256": "b3d5283f88800a60f5b1e1deff61c0d85568aad2ee4fac3b8b977477f60034bf",
+      "evidence": [
+        "docs/design/baselines/tuotteet/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/desktop-light-fi-FI.png",
+      "sha256": "b3d5283f88800a60f5b1e1deff61c0d85568aad2ee4fac3b8b977477f60034bf",
+      "evidence": [
+        "docs/design/baselines/tuotteet/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-dark-en-GB.png",
+      "sha256": "fd8e724853b45e55bde6cab1e7283ffad46e48ec59be7d0a3d6171e9ae92d0c8",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-dark-fi-FI.png",
+      "sha256": "fd8e724853b45e55bde6cab1e7283ffad46e48ec59be7d0a3d6171e9ae92d0c8",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-light-en-GB.png",
+      "sha256": "7725670b2e694876cffcb334389e4639c3ef41266b84028720409b73b11c0413",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tuotteet/phone-light-fi-FI.png",
+      "sha256": "7725670b2e694876cffcb334389e4639c3ef41266b84028720409b73b11c0413",
+      "evidence": [
+        "docs/design/baselines/tuotteet/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/bd86cced/baseline-before-after.jpg",
+        "docs/design/reviews/evidence/bd86cced/baseline-comparison.json"
+      ],
+      "taste_relevant": false
+    }
+  ],
+  "verdict": "pass"
+}

@@ -81,9 +81,9 @@ fi:
       offers:
         - name: Lentopallo ja beach volley
           line: Seuroille, joukkueille ja pelaajille.
-        - name: Valmentajakoulutus
+        - name: "Valmentaja\u00ADkoulutus"
           line: Seurojen valmentajille.
-        - name: Esihenkilövalmennus
+        - name: "Esihenkilö\u00ADvalmennus"
           line: Vasta aloittaneille tiiminvetäjille.
       background_heading: Taustaa
       background:
@@ -127,7 +127,7 @@ fi:
         - heading: Evästeet ja kävijämäärät
           text:
             - Sivustolla käytetään evästeitä ja selaimen tallennustilaa, jotta sivut toimivat. Niitä ei käytetä mainontaan eikä seurantaan ilman lupaasi.
-            - Koivupiilo laskee käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Laskuri on Koivupiilon oma. Se toimii ilman evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt.
+            - Koivupiilo laskee sivuston käynnit ja betahakemukset nähdäkseen, miten sivuja käytetään. Käynnit lasketaan Koivupiilon omalla laskurilla, joka ei käytä evästeitä eikä tallenna IP-osoitettasi. Luvuista ei näe, kuka sivuilla on käynyt. Lukuja ei jaeta muille.
         - heading: Palvelimet
           text:
             - Kun selaimesi hakee sivun, IP-osoitteesi välittyy palvelimelle. Palvelimista vastaava palveluntarjoaja voi käyttää osoitetta palvelunsa suojaamiseen. Koivupiilo käyttää osoitetta estääkseen lomakkeiden väärinkäytön ja säilyttää sitä enintään tunnin. Käsittely perustuu oikeutettuun etuun eli sivuston suojaamiseen.
@@ -272,7 +272,7 @@ en:
         - heading: Cookies and visitor counts
           text:
             - Koivupiilo uses cookies and browser storage for what the pages need to work. It doesn't use them for advertising or for tracking visitors without your permission.
-            - Koivupiilo counts total page visits and beta applications to see how the pages are used. It runs the counter itself, without cookies, and the counter doesn't store your IP address. The totals don't show who visited.
+            - Koivupiilo counts site visits and beta applications to see how the pages are used. It counts them with its own counter, which doesn't use cookies or store your IP address. The totals don't show who visited, and they aren't shared with anyone.
         - heading: Servers
           text:
             - Your IP address reaches the servers whenever your browser fetches a page. The service providers may use it to protect their services. Koivupiilo uses it to stop abuse of its forms and keeps it for no more than an hour. The basis is a legitimate interest in protecting the site.

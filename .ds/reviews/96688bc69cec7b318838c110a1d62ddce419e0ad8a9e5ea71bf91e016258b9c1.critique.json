@@ -1,0 +1,47 @@
+{
+  "ui_diff_hash": "96688bc69cec7b318838c110a1d62ddce419e0ad8a9e5ea71bf91e016258b9c1",
+  "head_sha": "4b0e921c6e1892df4d7fd4f1e911c20b76acc908",
+  "reviewer_run_id": "ctx_996f74bf1190 / term_4df0d2688284bc8350c6ea704f6a4aa2",
+  "implementer_family": "claude",
+  "reviewer_family": "gpt",
+  "kind": "critique",
+  "critique": {
+    "remove": [],
+    "nothing_to_remove_reason": "Scoped W5 privacy/company trust scene and W3 parity: nothing in this change earns removal. The invisible loader provides the requested first-party counts and the hostname guard prevents preview work becoming a visit; product/site counters serve distinct existing counts, not duplicate visible controls. The existing privacy paragraph explains that practice, the heading groups it, the date establishes currency, controller/contact provide accountability, and translation/language links preserve access. No consent banner, status spinner or decorative UI was added. This is an anecdotal review judgement supported by loader-report.json, live-walk.json and native-report.json; it is not a Finnish editorial assessment. Opportunity O-privacy1 records the no-removal assessment alongside the access gap.",
+    "two_x": [
+      {
+        "flow": "W5",
+        "grade": "anecdote",
+        "point": "One candidate for O-privacy1/S-privacy1: provide one direct on-page jump from the privacy introduction to its existing controller/contact section. The EN phone/default-16 controller begins around y=2540 on an 844 px viewport; a checker who came only to verify responsibility currently crosses about three viewport lengths. Test whether the single jump halves time to identify the controller and reach its email in both languages; this is a test target, not a measured 2x gain. Strongest counter-argument: the company name is already in the introduction and footer email is available at the bottom; another link can add clutter for readers whose question is the first visitor-count section, which is already easy to reach. Reject the candidate if realistic S5 testing finds no time/confidence gain. This would be a navigation change, so owner/model discussion precedes implementation; no new wording, model decision or UI is introduced by this review.",
+        "evidence": [
+          "docs/design/reviews/evidence/96688bc6/trust-position.json",
+          "docs/design/reviews/evidence/96688bc6/live-walk.json",
+          "docs/design/reviews/evidence/96688bc6/quality-assessment.md"
+        ]
+      }
+    ],
+    "short_of_references": [
+      {
+        "flow": "W5",
+        "grade": "anecdote",
+        "reference": "[Clearleft in project references](../../docs/design/references.md), [Neutral Studio](../../../../metamorphosis/status-dashboard/kit/references/awards/studio-portfolio.md#neutral-studio), [Stripe Dot Dev](../../../../metamorphosis/status-dashboard/kit/references/awards/saas-product.md#stripe-dot-dev)",
+        "point": "For the frozen reference set, Clearleft couples a contact action with a named person, Neutral Studio gives Contact a first-screen destination, and Stripe Dot Dev exposes explicit named navigation destinations before its content. Our privacy page has calm readable legal sections, but the specific accountability destination has no first-screen shortcut and sits about three phone viewports down. Borrow explicit access, not their marketing headlines, imagery, autoplay or extra animation. O-privacy1/S-privacy1 records this narrow trust-access gap; no claim is made that these references are legal-page exemplars or that current live versions still match the 2026-10-31 captures.",
+        "evidence": [
+          "docs/design/reviews/evidence/96688bc6/quality-assessment.md",
+          "docs/design/reviews/evidence/96688bc6/trust-position.json",
+          "docs/design/reviews/evidence/96688bc6/native-en-en-GB-light-390-font16.jpg"
+        ]
+      },
+      {
+        "flow": "W3",
+        "grade": "anecdote",
+        "reference": "[Panic and Futurice in project references](../../docs/design/references.md)",
+        "point": "The fresh privacy language round trips preserve place and full FI/EN content, meeting the useful Panic locale-link mechanic and avoiding the frozen Futurice partial-translation failure. No additional bilingual shortfall attributable to this change is established; F1 is already recorded as a defect and is not repackaged as a quality discovery. The required shortfall is the W5 accountability access gap above. Other first-arrival, services and case-study references concern unchanged screens and do not justify expanding this counter/privacy critique.",
+        "evidence": [
+          "docs/design/reviews/evidence/96688bc6/quality-assessment.md",
+          "docs/design/reviews/evidence/96688bc6/live-walk.json"
+        ]
+      }
+    ]
+  }
+}

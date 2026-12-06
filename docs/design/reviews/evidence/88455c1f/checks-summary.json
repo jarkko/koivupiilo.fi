@@ -1,0 +1,99 @@
+{
+  "reviewed_head": "31b66c6d148dfd957e0a9bc73915a3875fce2585",
+  "ui_diff_hash": "88455c1f4eb51931d214f7b86403d8530babf5a2919ee5fc6ac0c200e3aec11b",
+  "build_publish": {
+    "exit_code": 0,
+    "log": "build.log"
+  },
+  "build_deploy": {
+    "exit_code": 0,
+    "log": "build-deploy.log"
+  },
+  "gate": {
+    "exit_code": 1,
+    "ok": false,
+    "errors": 1,
+    "warnings": 47,
+    "counts": [
+      {
+        "severity": "warn",
+        "rule": "model.decision-no-supersedes",
+        "count": 19
+      },
+      {
+        "severity": "warn",
+        "rule": "model.no-results",
+        "count": 1
+      },
+      {
+        "severity": "warn",
+        "rule": "retrofit.baselined",
+        "count": 1
+      },
+      {
+        "severity": "warn",
+        "rule": "invariants.tap-target",
+        "count": 17
+      },
+      {
+        "severity": "warn",
+        "rule": "a11y.color-contrast",
+        "count": 9
+      },
+      {
+        "severity": "error",
+        "rule": "web.readiness-timeout",
+        "count": 1
+      }
+    ]
+  },
+  "visual": {
+    "exit_code": 0,
+    "tool": "visual",
+    "ok": true,
+    "findings": []
+  },
+  "perf": {
+    "exit_code": 0,
+    "tool": "perf",
+    "ok": true,
+    "findings": []
+  },
+  "native_layout": {
+    "cases": 32,
+    "errors": 0
+  },
+  "native_zoom": {
+    "cases": 24,
+    "errors": 0
+  },
+  "script_geometry": {
+    "comparisons": 16,
+    "mismatches": 0
+  },
+  "motion": {
+    "cases": 8,
+    "capture_ms_range": [
+      301,
+      303
+    ]
+  },
+  "first_gate_publish_input_mismatch": {
+    "exit_code": 1,
+    "errors": 17,
+    "warnings": 30,
+    "reason": "Published output intentionally strips the existing data-ds-allow annotations; corrected with the kit-configured deploy build, without source or waiver edits.",
+    "report": "gate-publish.json"
+  },
+  "baselines_inspected": 16,
+  "baseline_approvals": 0,
+  "verdict": "fail",
+  "review_verify": {
+    "exit_code": 1,
+    "expected_rejection": true,
+    "blocking_verdict": 1,
+    "unapproved_baselines": 16,
+    "warnings": 0,
+    "schema_independence_evidence_errors": 0
+  }
+}

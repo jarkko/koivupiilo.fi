@@ -190,6 +190,7 @@ main {
 }
 
 .site-nav {
+  order: 2;
   flex: 1 1 100%;
   margin-inline: calc(-1 * var(--sp-2));
 }
@@ -199,14 +200,15 @@ main {
   flex-wrap: wrap;
 }
 
-/* On a phone the language link sits on the wordmark's row, the four places below. */
-.site-nav .lang {
-  position: absolute;
-  inset-block-start: var(--sp-3);
-  inset-inline-end: calc(-1 * var(--sp-2));
+/* On a phone the language link sits on the wordmark's row and the four places go below. It is a
+   flex item, not positioned, so with large text it wraps under the wordmark instead of covering it. */
+.site-head > .lang {
+  order: 1;
+  margin-inline: auto calc(-1 * var(--sp-2));
 }
 
-.site-nav a {
+.site-nav a,
+.site-head > .lang {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -220,7 +222,8 @@ main {
 }
 
 /* Nav state is a lenticel under the word: open on hover, filled for the current page. */
-.site-nav a::after {
+.site-nav a::after,
+.site-head > .lang::after {
   content: "";
   position: absolute;
   inset-block-end: var(--sp-1);
@@ -231,7 +234,8 @@ main {
   translate: -50% 0;
 }
 
-.site-nav a:hover::after {
+.site-nav a:hover::after,
+.site-head > .lang:hover::after {
   border: var(--lenticel-line) solid currentColor;
 }
 
@@ -247,7 +251,9 @@ main {
   }
 
   .site-nav {
+    order: 0;
     flex: 0 1 auto;
+    margin-inline: auto 0;
   }
 
   .site-nav ul {
@@ -256,9 +262,9 @@ main {
     column-gap: var(--sp-2);
   }
 
-  .site-nav .lang {
-    position: static;
-    margin-inline-start: var(--sp-5);
+  /* The header's column gap plus this matches the old in-list spacing (list gap plus --sp-5). */
+  .site-head > .lang {
+    margin-inline-start: var(--sp-2);
   }
 }
 
@@ -323,10 +329,12 @@ main {
 }
 
 /* A link that stands alone on its line: a full 44 px target with an arrow. */
+/* The arrow may drop under a long word at large text instead of pushing past the screen edge. */
 .link {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--sp-2);
+  gap: 0 var(--sp-2);
   min-height: var(--target);
   padding-inline-end: var(--sp-1);
   font-size: var(--fs-meta);
@@ -435,11 +443,14 @@ main {
   padding-block-start: 0;
 }
 
+/* A flex item doesn't shrink below its longest word, so a long compound name (soft-hyphenated at
+   its seam in the copy) may still break anywhere rather than widen the page at large text. */
 .work-name {
   display: flex;
   align-items: center;
   min-height: var(--target);
   font-weight: var(--w-strong);
+  overflow-wrap: anywhere;
 }
 
 .work-name a {
@@ -537,14 +548,15 @@ main {
 /* Two columns until the desktop width (one where two don't fit), then all four in a row. */
 .facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(max(var(--fact-min), 40%), 1fr));
+  /* min(100%, …): with large text --fact-min grows past a narrow screen; a column never outgrows the list. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(var(--fact-min), 40%)), 1fr));
   gap: var(--sp-4) var(--sp-7);
   font-variant-numeric: tabular-nums;
 }
 
 @media (min-width: 62rem) {
   .facts {
-    grid-template-columns: repeat(auto-fit, minmax(var(--fact-min), max-content));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--fact-min)), max-content));
   }
 }
 
@@ -653,8 +665,10 @@ main {
 .button {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   min-height: var(--sp-7);
-  padding-inline: var(--sp-5);
+  /* Capped in px: at large text the padding stops growing, so the label's longest word still fits a phone. */
+  padding-inline: min(var(--sp-5), 24px);
   background: var(--ink);
   color: var(--paper);
   border-radius: var(--radius);

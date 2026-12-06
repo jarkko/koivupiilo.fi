@@ -1,0 +1,82 @@
+[
+  {
+    "lang": "fi",
+    "width": 390,
+    "privacy": {
+      "path": "/tietosuoja/",
+      "title": "Tietosuoja – Koivupiilo",
+      "controller": "Rekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026."
+    },
+    "company": {
+      "path": "/yritys/",
+      "title": "Yritys – Koivupiilo",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "actions": [
+      "Tietosuoja",
+      "Yritys"
+    ]
+  },
+  {
+    "lang": "fi",
+    "width": 1440,
+    "privacy": {
+      "path": "/tietosuoja/",
+      "title": "Tietosuoja – Koivupiilo",
+      "controller": "Rekisterinpitäjä\n\nKoivupiilo Oy, Y-tunnus 3458206-1, Kangasala\njarkko@koivupiilo.fi\n\nPäivitetty 28.11.2026."
+    },
+    "company": {
+      "path": "/yritys/",
+      "title": "Yritys – Koivupiilo",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "actions": [
+      "Tietosuoja",
+      "Yritys"
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "privacy": {
+      "path": "/en/privacy/",
+      "title": "Privacy – Koivupiilo",
+      "controller": "Controller\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026."
+    },
+    "company": {
+      "path": "/en/company/",
+      "title": "Company – Koivupiilo",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "actions": [
+      "Privacy",
+      "Company"
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "privacy": {
+      "path": "/en/privacy/",
+      "title": "Privacy – Koivupiilo",
+      "controller": "Controller\n\nKoivupiilo Oy, Business ID 3458206-1, Kangasala, Finland\njarkko@koivupiilo.fi\n\nUpdated 28 November 2026."
+    },
+    "company": {
+      "path": "/en/company/",
+      "title": "Company – Koivupiilo",
+      "business": true,
+      "email": true,
+      "office": true
+    },
+    "actions": [
+      "Privacy",
+      "Company"
+    ]
+  }
+]

@@ -24,6 +24,10 @@ statuses:
     fi: kesken
     en: in progress
     in_use: false
+  beta:
+    fi: beta
+    en: beta
+    in_use: false
 
 items:
   - name:
@@ -73,10 +77,10 @@ items:
       fi: Ratametsuri
       en: Ratametsuri
     line:
-      fi: Suunnistusratojen suunnitteluohjelma Macille.
-      en: An orienteering course planner for the Mac.
-    status: development
-    checked: 2026-11-23 # confirmed with the Ratametsuri session and Jarkko (docs/design/ratametsuri/discovery.md)
+      fi: Sovellus suunnistusratojen suunnitteluun Macilla.
+      en: An app for planning orienteering courses on the Mac.
+    status: beta
+    checked: 2026-12-01 # Jarkko: the status reads "beta" (Orca coordinator, 1 Dec 2026)
     page: ratametsuri # its product page on this site (D24): a route in routes.yml, in both languages
   - name:
       fi: Beach volley -säännöt

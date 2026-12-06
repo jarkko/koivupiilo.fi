@@ -1,0 +1,422 @@
+{
+  "phoneComparisons": [
+    {
+      "id": "_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_studio_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_studio_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_studio_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_studio_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_yritys_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_yritys_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_yritys_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_yritys_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_products_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_products_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_products_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_products_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_company_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_company_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_company_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_company_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_404-320-light-font16",
+      "same": true
+    },
+    {
+      "id": "_404-320-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_404-390-light-font16",
+      "same": true
+    },
+    {
+      "id": "_404-390-dark-font16",
+      "same": true
+    },
+    {
+      "id": "_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_tuotteet_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_studio_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_studio_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_studio_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_studio_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_valmennus_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_yritys_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_yritys_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_yritys_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_yritys_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_tietosuoja_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_products_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_products_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_products_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_products_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_studio_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_coaching_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_company_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_company_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_company_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_company_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_en_privacy_-390-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_404-320-light-font32",
+      "same": true
+    },
+    {
+      "id": "_404-320-dark-font32",
+      "same": true
+    },
+    {
+      "id": "_404-390-light-font32",
+      "same": true
+    },
+    {
+      "id": "_404-390-dark-font32",
+      "same": true
+    }
+  ],
+  "desktopComparisons": 52,
+  "desktopAllBoxesEqual": true
+}

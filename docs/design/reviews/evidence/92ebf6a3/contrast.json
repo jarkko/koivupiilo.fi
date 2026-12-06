@@ -1,0 +1,50 @@
+[
+  {
+    "case": "fi-light-font16",
+    "textContrast": 16.488,
+    "focusContrast": 5.351,
+    "focusVisible": true
+  },
+  {
+    "case": "en-light-font16",
+    "textContrast": 16.488,
+    "focusContrast": 5.351,
+    "focusVisible": true
+  },
+  {
+    "case": "fi-dark-font16",
+    "textContrast": 15.753,
+    "focusContrast": 7.214,
+    "focusVisible": true
+  },
+  {
+    "case": "en-dark-font16",
+    "textContrast": 15.753,
+    "focusContrast": 7.214,
+    "focusVisible": true
+  },
+  {
+    "case": "fi-light-font32",
+    "textContrast": 16.488,
+    "focusContrast": 5.351,
+    "focusVisible": true
+  },
+  {
+    "case": "en-light-font32",
+    "textContrast": 16.488,
+    "focusContrast": 5.351,
+    "focusVisible": true
+  },
+  {
+    "case": "fi-dark-font32",
+    "textContrast": 15.753,
+    "focusContrast": 7.214,
+    "focusVisible": true
+  },
+  {
+    "case": "en-dark-font32",
+    "textContrast": 15.753,
+    "focusContrast": 7.214,
+    "focusVisible": true
+  }
+]

@@ -1,0 +1,283 @@
+{
+  "kind": "defect",
+  "ui_diff_hash": "9eb73033547f77f7d9e6d97cb06aea1d2f704f1ee992def0cbd78fcc39ad6db7",
+  "head_sha": "017fe665d5b29ce6e92c3cf1925c29a1cbcb9087",
+  "reviewer_run_id": "term_baa3d5b3-85ce-4efa-a99e-8928a8e89c2c / ctx_5eacfca074e7",
+  "implementer_family": "claude",
+  "reviewer_family": "codex",
+  "walked": [
+    "W3"
+  ],
+  "regions": [
+    "fi_FI",
+    "en_GB"
+  ],
+  "findings": [],
+  "rubric": [
+    {
+      "id": "house-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "Layout scope: both privacy pages in both regions, system appearances, phone/desktop, actual large default text and 320 px reflow. No new primary action, theme control, clipped text or layout defect.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/layout-fi.jpg",
+        "docs/design/reviews/evidence/9eb73033/layout-en.jpg",
+        "docs/design/reviews/evidence/9eb73033/scaling-and-reflow.jpg"
+      ]
+    },
+    {
+      "id": "model",
+      "result": "pass",
+      "blocking": true,
+      "note": "No object, lifecycle, vocabulary or navigation structure changes. M2 is represented by both rendered pages. Legal content and its semantics are explicitly outside this layout review; no model-change approval is implied.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json"
+      ]
+    },
+    {
+      "id": "heuristics",
+      "result": "pass",
+      "blocking": true,
+      "note": "The reading hierarchy, section headings and boundary before the following section remain clear. The longer paragraph retains the established measure and rhythm; no new recovery or status flow exists.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json"
+      ]
+    },
+    {
+      "id": "interaction-craft",
+      "result": "pass",
+      "blocking": true,
+      "note": "W3 privacy language switches preserve the page in both regions at phone and desktop sizes. Keyboard skip-link focus is visible. Two before/300-ms/settled strips cover the unchanged static navigation; there are no new animated, editable or destructive states.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/navigation-timing.json",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg",
+        ".ds/reviews/steps/W3.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "result": "pass",
+      "blocking": true,
+      "note": "Scoped text-scaling/reflow/layout checks pass: 72 cells at actual 16/24/32 px browser default text, 320/390/1440 px, FI/EN pages and regions, light/dark; 48 native Chrome zoom cells at every 100\u2013200% step. No text overflow, clipping or header overlap. Automated a11y has no error; its nine pre-existing advisory contrast uncertainties are disclosed. This is not a full WCAG certification.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/scaling-and-reflow.jpg",
+        "docs/design/reviews/evidence/9eb73033/gate.json",
+        "docs/design/reviews/evidence/9eb73033/gate-warnings.md"
+      ]
+    },
+    {
+      "id": "owner-rules",
+      "result": "pass",
+      "blocking": true,
+      "note": "No theme toggle or user-visible UUID is introduced. Existing system appearance and established layout remain intact.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json"
+      ]
+    },
+    {
+      "id": "web-quality",
+      "result": "pass",
+      "blocking": true,
+      "note": "Production build and all-route gate pass with zero errors and 47 explicitly listed warnings (19 decision fields, one missing model result configuration, one accepted retrofit notice, 17 allowed skip-link target warnings, nine advisory contrast uncertainties). Native geometry and manually inspected baselines support this layout verdict. No new performance or legal audit is claimed. Fresh all-route visual comparison also passes with zero findings.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/gate.json",
+        "docs/design/reviews/evidence/9eb73033/gate-warnings.md",
+        "docs/design/reviews/evidence/9eb73033/baseline-manifest.json",
+        "docs/design/reviews/evidence/9eb73033/visual.json"
+      ]
+    },
+    {
+      "id": "plan-conformance",
+      "result": "pass",
+      "blocking": true,
+      "note": "Only the specified privacy paragraphs, date and conditional html attribute change. All 29 built HTML files were scanned: the marker appears on exactly /tietosuoja/ and /en/privacy/. No other page receives it.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/output-marker-check.json"
+      ]
+    },
+    {
+      "id": "approved-design",
+      "result": "pass",
+      "blocking": true,
+      "note": "Established privacy row hierarchy, reading measure, type, spacing, theme and bark edge are preserved. The long paragraph remains within the same body column. Approved wording is not evaluated.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/review-notes.md",
+        "docs/design/reviews/evidence/9eb73033/layout-report.json",
+        "docs/design/reviews/evidence/9eb73033/layout-fi.jpg",
+        "docs/design/reviews/evidence/9eb73033/layout-en.jpg"
+      ]
+    },
+    {
+      "id": "baseline",
+      "result": "pass",
+      "blocking": true,
+      "note": "All sixteen changed privacy baselines are approved individually by SHA-256. Eight unique region-paired renders were inspected before/after; only intended paragraph/date changes and downstream vertical reflow were found.",
+      "evidence": [
+        "docs/design/reviews/evidence/9eb73033/baseline-manifest.json",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ]
+    }
+  ],
+  "no_further_issues_reason": "Independent layout-only review of PR #19 at 017fe665: Orca live privacy-page inspection, W3 language navigation in both regions at 390/1440, 72 isolated native default-text layout cells (FI/EN pages, fi_FI/en_GB, light/dark, 320/390/1440, default 16/24/32), 48 native desktop zoom cells (every offered 100\u2013200% step), paragraph-style/geometry comparisons, both updated dates, all-output marker scan and sixteen baseline approvals. The desktop paragraph measure is 576 px with nine lines, about 70 characters per line; phone paragraphs keep the same line-height/spacing and reflow at 320 px. No overlap, clipping, horizontal overflow or unexplained design drift was found. All-route gate has zero errors and its 47 existing warnings are listed individually. The approved legal text was not reviewed or edited; no new screen, model change or flow requires a quality critique. Fresh full-site visual regression also passes with zero findings.",
+  "model_changes": [],
+  "baselines_approved": [
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+      "sha256": "2c7405d5864ba8a18ebe742d8c4cb3763e7cda90fcafc6f68f2705020d5f3799",
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+      "sha256": "2c7405d5864ba8a18ebe742d8c4cb3763e7cda90fcafc6f68f2705020d5f3799",
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+      "sha256": "94d847d47789f177f49173ebfcb4bd33fc75b8732018d36bc879cc9ec3a9d35b",
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+      "sha256": "94d847d47789f177f49173ebfcb4bd33fc75b8732018d36bc879cc9ec3a9d35b",
+      "evidence": [
+        "docs/design/baselines/en/privacy/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+      "sha256": "b3de1c548ef50c5e8050f459b7ab0fb760e5f2b7c91bf037dff7aa96fbb72cc6",
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+      "sha256": "b3de1c548ef50c5e8050f459b7ab0fb760e5f2b7c91bf037dff7aa96fbb72cc6",
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+      "sha256": "383b7b2c02580ddecde08351ee5eaf41e7068dbbd1b9ec57f9578e2da71036a8",
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+      "sha256": "383b7b2c02580ddecde08351ee5eaf41e7068dbbd1b9ec57f9578e2da71036a8",
+      "evidence": [
+        "docs/design/baselines/en/privacy/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+      "sha256": "7a0c4ac6574e0b6f1c08048ed43556e30ee351d5856c8bdc02cc6ee7327620a1",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-dark-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+      "sha256": "7a0c4ac6574e0b6f1c08048ed43556e30ee351d5856c8bdc02cc6ee7327620a1",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+      "sha256": "ae66e134925bc3b6ff0ad4667a1b31c934faedc2e4e5851b843782ff211a3ffb",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-light-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+      "sha256": "ae66e134925bc3b6ff0ad4667a1b31c934faedc2e4e5851b843782ff211a3ffb",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/desktop-light-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+      "sha256": "aa5d6e865c9aa583632ba3401038e323daf111d73c3b69ab51dc7772eecb6e14",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-dark-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+      "sha256": "aa5d6e865c9aa583632ba3401038e323daf111d73c3b69ab51dc7772eecb6e14",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-dark-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+      "sha256": "92ed2560a030314aa3259f6d06e8bd916af8eb35411861ddf3e68da91ab7d06f",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-light-en-GB.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    },
+    {
+      "path": "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+      "sha256": "92ed2560a030314aa3259f6d06e8bd916af8eb35411861ddf3e68da91ab7d06f",
+      "evidence": [
+        "docs/design/baselines/tietosuoja/phone-light-fi-FI.png",
+        "docs/design/reviews/evidence/9eb73033/baseline-and-navigation.jpg"
+      ],
+      "taste_relevant": false
+    }
+  ],
+  "verdict": "pass"
+}

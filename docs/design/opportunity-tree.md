@@ -35,7 +35,13 @@ Re-bound unchanged on 2026-11-24 to [critique `5b9534ad287eb70ffd653ad37f70131bc
 
 - **O-beta1 (W0, J1, source: critique `bc5730e76d4ce32fb1fc82743c9a0726923f3623acac32cd0d50668edbaca5da`, 2026-11-28):** An invited setter can follow four textual stops but has no visible tool/result checkpoint to compare with the app. The removal assessment keeps all current elements because each serves D28; the reference gap is recognition, especially compared with the live product page and the app-output mechanic in Flighty. Evidence and the full assessment live in the [independent critique](../../.ds/reviews/bc5730e76d4ce32fb1fc82743c9a0726923f3623acac32cd0d50668edbaca5da.critique.json), not here. Wording was outside this review's scope.
 
+### Privacy trust access, critique 96688bc6
+
+- **O-privacy1 (W5/J5; W3 parity, source: critique `96688bc69cec7b318838c110a1d62ddce419e0ad8a9e5ea71bf91e016258b9c1`, 2026-11-28):** A product user checking accountability can read the visitor-count explanation immediately, but the controller/contact block sits about three phone viewports down without a direct first-screen jump. The removal assessment keeps the changed loader, paragraph and existing legal/access elements because each serves the counting/trust task. Clearleft’s named contact and the frozen Neutral Studio/Stripe Dot Dev destination mechanics motivate an access hypothesis; no Finnish editorial judgement or measured user benefit is claimed. Full reference scope, graded evidence and counter-argument: [independent critique](../../.ds/reviews/96688bc69cec7b318838c110a1d62ddce419e0ad8a9e5ea71bf91e016258b9c1.critique.json).
+
 ## Solutions
+
+- **S-privacy1 (O-privacy1 → single 2x candidate):** Test one direct on-page jump from the privacy introduction to its existing controller/contact section, targeting half the time for an S5 visitor to identify responsibility and reach email in either language. Counter-argument: identity is already in the introduction and email in the footer, so another link may add clutter without helping readers of the first section. Reject it if realistic testing finds no gain; owner/model discussion precedes any navigation change. This review implements no control or wording. Source/evidence: critique `96688bc6`, `two_x`.
 
 ### Candidate for O-beta1
 

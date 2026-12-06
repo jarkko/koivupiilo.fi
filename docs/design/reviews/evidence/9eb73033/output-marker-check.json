@@ -1,0 +1,13 @@
+{
+  "head": "017fe665d5b29ce6e92c3cf1925c29a1cbcb9087",
+  "html_files_checked": 29,
+  "html_marker_pages": [
+    "output/tietosuoja/index.html",
+    "output/en/privacy/index.html"
+  ],
+  "expected": [
+    "output/tietosuoja/index.html",
+    "output/en/privacy/index.html"
+  ],
+  "passed": true
+}

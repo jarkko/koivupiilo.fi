@@ -1,0 +1,290 @@
+[
+  {
+    "path": "docs/design/baselines/en/products/desktop-dark-en-GB.png",
+    "sha256": "e75a9dfada8afc3cede1b2e652ca877dff65fcfd85f6254ddd221601bd7300a6",
+    "previous_size": [
+      1440,
+      1592
+    ],
+    "current_size": [
+      1440,
+      1592
+    ],
+    "changed_bbox": [
+      645,
+      857,
+      1383,
+      887
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/desktop-dark-fi-FI.png",
+    "sha256": "e75a9dfada8afc3cede1b2e652ca877dff65fcfd85f6254ddd221601bd7300a6",
+    "previous_size": [
+      1440,
+      1592
+    ],
+    "current_size": [
+      1440,
+      1592
+    ],
+    "changed_bbox": [
+      645,
+      857,
+      1383,
+      887
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/desktop-light-en-GB.png",
+    "sha256": "f8a953408dd7644287bb9f75c29022ced69d3249487e295e7f6736c869c33a06",
+    "previous_size": [
+      1440,
+      1592
+    ],
+    "current_size": [
+      1440,
+      1592
+    ],
+    "changed_bbox": [
+      645,
+      857,
+      1383,
+      887
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/desktop-light-fi-FI.png",
+    "sha256": "f8a953408dd7644287bb9f75c29022ced69d3249487e295e7f6736c869c33a06",
+    "previous_size": [
+      1440,
+      1592
+    ],
+    "current_size": [
+      1440,
+      1592
+    ],
+    "changed_bbox": [
+      645,
+      857,
+      1383,
+      887
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/phone-dark-en-GB.png",
+    "sha256": "944b9f9bf90bd7592e949b24306985550a0e8826e05dac75abc5906edf9bbe69",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1817
+    ],
+    "changed_bbox": [
+      0,
+      1178,
+      390,
+      1817
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/phone-dark-fi-FI.png",
+    "sha256": "944b9f9bf90bd7592e949b24306985550a0e8826e05dac75abc5906edf9bbe69",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1817
+    ],
+    "changed_bbox": [
+      0,
+      1178,
+      390,
+      1817
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/phone-light-en-GB.png",
+    "sha256": "a65a1c8b980a75219467612991b6577159a10e37bb4cecda998fc2bdb0574b72",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1817
+    ],
+    "changed_bbox": [
+      0,
+      1178,
+      390,
+      1817
+    ]
+  },
+  {
+    "path": "docs/design/baselines/en/products/phone-light-fi-FI.png",
+    "sha256": "a65a1c8b980a75219467612991b6577159a10e37bb4cecda998fc2bdb0574b72",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1817
+    ],
+    "changed_bbox": [
+      0,
+      1178,
+      390,
+      1817
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/desktop-dark-en-GB.png",
+    "sha256": "7eacbc3fc0c3b32b8b7146455f0c5fac60881bd12e240023e51228bea92932ec",
+    "previous_size": [
+      1440,
+      1554
+    ],
+    "current_size": [
+      1440,
+      1554
+    ],
+    "changed_bbox": [
+      632,
+      819,
+      1368,
+      849
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/desktop-dark-fi-FI.png",
+    "sha256": "7eacbc3fc0c3b32b8b7146455f0c5fac60881bd12e240023e51228bea92932ec",
+    "previous_size": [
+      1440,
+      1554
+    ],
+    "current_size": [
+      1440,
+      1554
+    ],
+    "changed_bbox": [
+      632,
+      819,
+      1368,
+      849
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/desktop-light-en-GB.png",
+    "sha256": "b3d5283f88800a60f5b1e1deff61c0d85568aad2ee4fac3b8b977477f60034bf",
+    "previous_size": [
+      1440,
+      1554
+    ],
+    "current_size": [
+      1440,
+      1554
+    ],
+    "changed_bbox": [
+      632,
+      819,
+      1368,
+      849
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/desktop-light-fi-FI.png",
+    "sha256": "b3d5283f88800a60f5b1e1deff61c0d85568aad2ee4fac3b8b977477f60034bf",
+    "previous_size": [
+      1440,
+      1554
+    ],
+    "current_size": [
+      1440,
+      1554
+    ],
+    "changed_bbox": [
+      632,
+      819,
+      1368,
+      849
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/phone-dark-en-GB.png",
+    "sha256": "fd8e724853b45e55bde6cab1e7283ffad46e48ec59be7d0a3d6171e9ae92d0c8",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1794
+    ],
+    "changed_bbox": [
+      52,
+      1178,
+      371,
+      1193
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/phone-dark-fi-FI.png",
+    "sha256": "fd8e724853b45e55bde6cab1e7283ffad46e48ec59be7d0a3d6171e9ae92d0c8",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1794
+    ],
+    "changed_bbox": [
+      52,
+      1178,
+      371,
+      1193
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/phone-light-en-GB.png",
+    "sha256": "7725670b2e694876cffcb334389e4639c3ef41266b84028720409b73b11c0413",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1794
+    ],
+    "changed_bbox": [
+      52,
+      1178,
+      371,
+      1193
+    ]
+  },
+  {
+    "path": "docs/design/baselines/tuotteet/phone-light-fi-FI.png",
+    "sha256": "7725670b2e694876cffcb334389e4639c3ef41266b84028720409b73b11c0413",
+    "previous_size": [
+      390,
+      1794
+    ],
+    "current_size": [
+      390,
+      1794
+    ],
+    "changed_bbox": [
+      52,
+      1178,
+      371,
+      1193
+    ]
+  }
+]

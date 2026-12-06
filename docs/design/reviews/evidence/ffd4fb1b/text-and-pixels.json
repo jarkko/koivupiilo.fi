@@ -1,0 +1,707 @@
+{
+  "softHyphenOccurrences": [
+    {
+      "file": "output/ratametsuri/index.html",
+      "occurrences": [
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "main",
+            "section",
+            "p",
+            "span"
+          ],
+          "text": "Kotonaan suunnistuksen sovellus\u00adekosysteemiss\u00e4.",
+          "inHead": false
+        },
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "main",
+            "section",
+            "p"
+          ],
+          "text": "Ratametsuri on sovellus suunnistus\u00adratojen suunnitteluun Macilla.",
+          "inHead": false
+        },
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "main",
+            "section",
+            "ol",
+            "li",
+            "h3"
+          ],
+          "text": "Rastin\u00adm\u00e4\u00e4ritteet asettuvat kartalle itsest\u00e4\u00e4n",
+          "inHead": false
+        },
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "main",
+            "section",
+            "ol",
+            "li",
+            "p"
+          ],
+          "text": ", ja MeOS lukee ne suoraan. Tulos\u00adpalvelussa ei tarvitse tehd\u00e4 mit\u00e4\u00e4n toisin.",
+          "inHead": false
+        }
+      ]
+    },
+    {
+      "file": "output/kvnn/b-rantalehti/index.html",
+      "occurrences": [
+        {
+          "tags": [
+            "html",
+            "body",
+            "main",
+            "section",
+            "div",
+            "ul",
+            "li",
+            "a",
+            "h3",
+            "span"
+          ],
+          "text": "Syys\u00adturnaus 2026",
+          "inHead": false
+        },
+        {
+          "tags": [
+            "html",
+            "body",
+            "main",
+            "section",
+            "div",
+            "ul",
+            "li",
+            "a",
+            "h3",
+            "span"
+          ],
+          "text": "Avajais\u00adturnaus",
+          "inHead": false
+        }
+      ]
+    },
+    {
+      "file": "output/valmennus/index.html",
+      "occurrences": [
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "div",
+            "main",
+            "section",
+            "div",
+            "ul",
+            "li",
+            "h3"
+          ],
+          "text": "Valmentaja\u00adkoulutus",
+          "inHead": false
+        },
+        {
+          "tags": [
+            "html",
+            "body",
+            "div",
+            "div",
+            "main",
+            "section",
+            "div",
+            "ul",
+            "li",
+            "h3"
+          ],
+          "text": "Esihenkil\u00f6\u00advalmennus",
+          "inHead": false
+        }
+      ]
+    }
+  ],
+  "defaultJPEGDifferences": [
+    {
+      "id": "_studio_-320-light-font16",
+      "width": 320,
+      "height": 1804,
+      "differentPixels": 106,
+      "pixelsAbove16": 7,
+      "fractionAbove16": 1.2125831485587583e-05,
+      "bounds": [
+        152,
+        472,
+        176,
+        1600
+      ]
+    },
+    {
+      "id": "_en_coaching_-390-light-font16",
+      "width": 390,
+      "height": 1979,
+      "differentPixels": 113,
+      "pixelsAbove16": 4,
+      "fractionAbove16": 5.182622666200231e-06,
+      "bounds": [
+        136,
+        1296,
+        152,
+        1312
+      ]
+    },
+    {
+      "id": "fi-1440-light-font16",
+      "width": 1440,
+      "height": 2259,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_en_ratametsuri_beta_-320-dark-font16",
+      "width": 320,
+      "height": 2078,
+      "differentPixels": 5816,
+      "pixelsAbove16": 35,
+      "fractionAbove16": 5.263474494706448e-05,
+      "bounds": [
+        24,
+        72,
+        280,
+        1569
+      ]
+    },
+    {
+      "id": "_yritys_-1440-light-font16",
+      "width": 1440,
+      "height": 2036,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_valmennus_-390-dark-font16",
+      "width": 390,
+      "height": 1900,
+      "differentPixels": 184,
+      "pixelsAbove16": 5,
+      "fractionAbove16": 6.747638326585695e-06,
+      "bounds": [
+        152,
+        1208,
+        216,
+        1424
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_beta_-390-dark-font16",
+      "width": 390,
+      "height": 1800,
+      "differentPixels": 6983,
+      "pixelsAbove16": 37,
+      "fractionAbove16": 5.2706552706552706e-05,
+      "bounds": [
+        24,
+        104,
+        368,
+        1361
+      ]
+    },
+    {
+      "id": "en-390-light-font16",
+      "width": 390,
+      "height": 2208,
+      "differentPixels": 310,
+      "pixelsAbove16": 9,
+      "fractionAbove16": 1.0451505016722408e-05,
+      "bounds": [
+        136,
+        1080,
+        200,
+        1760
+      ]
+    },
+    {
+      "id": "_studio_-320-dark-font16",
+      "width": 320,
+      "height": 1804,
+      "differentPixels": 105,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        152,
+        472,
+        176,
+        1600
+      ]
+    },
+    {
+      "id": "en-390-dark-font16",
+      "width": 390,
+      "height": 2208,
+      "differentPixels": 280,
+      "pixelsAbove16": 8,
+      "fractionAbove16": 9.29022668153103e-06,
+      "bounds": [
+        136,
+        1080,
+        200,
+        1760
+      ]
+    },
+    {
+      "id": "_ratametsuri_-390-light-font16",
+      "width": 390,
+      "height": 1548,
+      "differentPixels": 5778,
+      "pixelsAbove16": 6,
+      "fractionAbove16": 9.938382031405287e-06,
+      "bounds": [
+        31,
+        232,
+        385,
+        776
+      ]
+    },
+    {
+      "id": "_en_privacy_-390-dark-font16",
+      "width": 390,
+      "height": 3147,
+      "differentPixels": 121,
+      "pixelsAbove16": 8,
+      "fractionAbove16": 6.518214335182877e-06,
+      "bounds": [
+        184,
+        2392,
+        216,
+        2672
+      ]
+    },
+    {
+      "id": "_en_privacy_-1440-light-font16",
+      "width": 1440,
+      "height": 2949,
+      "differentPixels": 664,
+      "pixelsAbove16": 5,
+      "fractionAbove16": 1.1774236087562639e-06,
+      "bounds": [
+        0,
+        1128,
+        64,
+        2880
+      ]
+    },
+    {
+      "id": "en-320-light-font16",
+      "width": 320,
+      "height": 2559,
+      "differentPixels": 187,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        136,
+        1280,
+        152,
+        1296
+      ]
+    },
+    {
+      "id": "_en_company_-1440-light-font16",
+      "width": 1440,
+      "height": 2062,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_ratametsuri_-320-light-font16",
+      "width": 320,
+      "height": 1799,
+      "differentPixels": 193,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        32,
+        1552,
+        48,
+        1624
+      ]
+    },
+    {
+      "id": "fi-390-light-font16",
+      "width": 390,
+      "height": 2208,
+      "differentPixels": 249,
+      "pixelsAbove16": 2,
+      "fractionAbove16": 2.3225566703827574e-06,
+      "bounds": [
+        152,
+        1080,
+        216,
+        1752
+      ]
+    },
+    {
+      "id": "_en_coaching_-390-dark-font16",
+      "width": 390,
+      "height": 1979,
+      "differentPixels": 247,
+      "pixelsAbove16": 8,
+      "fractionAbove16": 1.0365245332400462e-05,
+      "bounds": [
+        136,
+        1288,
+        216,
+        1504
+      ]
+    },
+    {
+      "id": "_valmennus_-390-light-font16",
+      "width": 390,
+      "height": 1900,
+      "differentPixels": 146,
+      "pixelsAbove16": 2,
+      "fractionAbove16": 2.699055330634278e-06,
+      "bounds": [
+        152,
+        1208,
+        168,
+        1232
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_-390-dark-font16",
+      "width": 390,
+      "height": 1520,
+      "differentPixels": 4138,
+      "pixelsAbove16": 2,
+      "fractionAbove16": 3.3738191632928476e-06,
+      "bounds": [
+        31,
+        64,
+        376,
+        680
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_-390-light-font16",
+      "width": 390,
+      "height": 1520,
+      "differentPixels": 4105,
+      "pixelsAbove16": 2,
+      "fractionAbove16": 3.3738191632928476e-06,
+      "bounds": [
+        31,
+        232,
+        385,
+        512
+      ]
+    },
+    {
+      "id": "_ratametsuri_-390-dark-font16",
+      "width": 390,
+      "height": 1548,
+      "differentPixels": 2758,
+      "pixelsAbove16": 3,
+      "fractionAbove16": 4.969191015702643e-06,
+      "bounds": [
+        31,
+        120,
+        376,
+        609
+      ]
+    },
+    {
+      "id": "en-1440-light-font16",
+      "width": 1440,
+      "height": 2259,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_yritys_-320-dark-font16",
+      "width": 320,
+      "height": 2195,
+      "differentPixels": 56,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        120,
+        392,
+        128,
+        400
+      ]
+    },
+    {
+      "id": "_ratametsuri_beta_-390-dark-font16",
+      "width": 390,
+      "height": 1848,
+      "differentPixels": 6328,
+      "pixelsAbove16": 42,
+      "fractionAbove16": 5.8275058275058275e-05,
+      "bounds": [
+        24,
+        104,
+        272,
+        1409
+      ]
+    },
+    {
+      "id": "_en_studio_-1440-light-font16",
+      "width": 1440,
+      "height": 1775,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_404-1440-light-font16",
+      "width": 1440,
+      "height": 1166,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_ratametsuri_beta_-390-light-font16",
+      "width": 390,
+      "height": 1848,
+      "differentPixels": 6946,
+      "pixelsAbove16": 45,
+      "fractionAbove16": 6.243756243756244e-05,
+      "bounds": [
+        15,
+        96,
+        248,
+        1409
+      ]
+    },
+    {
+      "id": "fi-320-dark-font16",
+      "width": 320,
+      "height": 2515,
+      "differentPixels": 176,
+      "pixelsAbove16": 5,
+      "fractionAbove16": 6.21272365805169e-06,
+      "bounds": [
+        200,
+        1944,
+        216,
+        1968
+      ]
+    },
+    {
+      "id": "fi-390-dark-font16",
+      "width": 390,
+      "height": 2208,
+      "differentPixels": 327,
+      "pixelsAbove16": 5,
+      "fractionAbove16": 5.8063916759568935e-06,
+      "bounds": [
+        136,
+        1080,
+        216,
+        1760
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_beta_-320-light-font16",
+      "width": 320,
+      "height": 2078,
+      "differentPixels": 8604,
+      "pixelsAbove16": 36,
+      "fractionAbove16": 5.41385948026949e-05,
+      "bounds": [
+        15,
+        64,
+        208,
+        1569
+      ]
+    },
+    {
+      "id": "_en_studio_-1440-dark-font16",
+      "width": 1440,
+      "height": 1775,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_valmennus_-1440-light-font16",
+      "width": 1440,
+      "height": 2114,
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": null
+    },
+    {
+      "id": "_ratametsuri_-320-dark-font16",
+      "width": 320,
+      "height": 1799,
+      "differentPixels": 2862,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        31,
+        112,
+        304,
+        1521
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_beta_-390-light-font16",
+      "width": 390,
+      "height": 1800,
+      "differentPixels": 6314,
+      "pixelsAbove16": 47,
+      "fractionAbove16": 6.695156695156696e-05,
+      "bounds": [
+        15,
+        96,
+        208,
+        1361
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_-1440-dark-font16",
+      "width": 1440,
+      "height": 1460,
+      "differentPixels": 54440,
+      "pixelsAbove16": 19,
+      "fractionAbove16": 9.037290715372907e-06,
+      "bounds": [
+        127,
+        136,
+        1336,
+        1025
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_-320-dark-font16",
+      "width": 320,
+      "height": 1773,
+      "differentPixels": 1746,
+      "pixelsAbove16": 10,
+      "fractionAbove16": 1.762549351381839e-05,
+      "bounds": [
+        31,
+        288,
+        304,
+        1048
+      ]
+    },
+    {
+      "id": "_en_ratametsuri_-1440-light-font16",
+      "width": 1440,
+      "height": 1460,
+      "differentPixels": 54635,
+      "pixelsAbove16": 18,
+      "fractionAbove16": 8.561643835616438e-06,
+      "bounds": [
+        127,
+        208,
+        1344,
+        992
+      ]
+    },
+    {
+      "id": "_ratametsuri_-1440-light-font16",
+      "width": 1440,
+      "height": 1460,
+      "differentPixels": 54639,
+      "pixelsAbove16": 18,
+      "fractionAbove16": 8.561643835616438e-06,
+      "bounds": [
+        127,
+        208,
+        1344,
+        992
+      ]
+    },
+    {
+      "id": "_tietosuoja_-320-dark-font16",
+      "width": 320,
+      "height": 3956,
+      "differentPixels": 118,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        184,
+        3368,
+        192,
+        3384
+      ]
+    },
+    {
+      "id": "_yritys_-320-light-font16",
+      "width": 320,
+      "height": 2195,
+      "differentPixels": 59,
+      "pixelsAbove16": 0,
+      "fractionAbove16": 0.0,
+      "bounds": [
+        120,
+        392,
+        128,
+        400
+      ]
+    }
+  ],
+  "settledPNGComparisons": [
+    {
+      "id": "paint-_studio_-font16-current",
+      "comparison": "prior",
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "bounds": null
+    },
+    {
+      "id": "paint-_studio_-font16-current",
+      "comparison": "restored",
+      "differentPixels": 1,
+      "pixelsAbove16": 0,
+      "bounds": [
+        154,
+        475,
+        155,
+        476
+      ]
+    },
+    {
+      "id": "paint-_valmennus_-font16-current",
+      "comparison": "prior",
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "bounds": null
+    },
+    {
+      "id": "paint-_valmennus_-font16-current",
+      "comparison": "restored",
+      "differentPixels": 0,
+      "pixelsAbove16": 0,
+      "bounds": null
+    }
+  ]
+}

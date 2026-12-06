@@ -1,0 +1,11 @@
+{
+  "id": "97bcd523-ea0a-48f1-af96-f1ec7b1f5705",
+  "ok": true,
+  "result": {
+    "result": "[{\"query\":\"Valmentajakoulutus\",\"found\":true,\"selection\":\"Valmentaja­koulutus\"},{\"query\":\"Esihenkilövalmennus\",\"found\":true,\"selection\":\"Esihenkilö­valmennus\"}]",
+    "origin": "http://127.0.0.1:4190/valmennus/"
+  },
+  "_meta": {
+    "runtimeId": "ffefa43d-605b-4389-b9c9-07618c60564c"
+  }
+}
