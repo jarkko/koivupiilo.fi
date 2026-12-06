@@ -21,8 +21,8 @@ install:
 steps_heading: "Your first course"
 steps:
   - title: "Create an event"
-    text: "Choose **New Event…** (⌘N), type the event's name, pick a folder and click **Create**. An event is one file that holds the map and the courses. Ratametsuri saves your changes automatically."
-    note: "When you open Ratametsuri, the Events window lets you create a new event or open an earlier one."
+    text: "Choose **New Event…** (⌘N), type the event's name and click **Create**. The event opens in its own window. Ratametsuri saves your changes automatically."
+    note: "All your events are in the Event Library (⇧⌘L). Open an earlier event from there."
   - title: "Open the map"
     text: "Choose **Open Map…** (⇧⌘O). The map can be a PDF or a PNG, JPEG or TIFF image. A PDF opens at its first page only. If the map is an image, enter its width on paper under **Paper Width (mm)** in the Inspector."
   - title: "Place the start, controls and finish"
