@@ -276,17 +276,15 @@ p { margin: 0; text-wrap: pretty; }
   .ig-top { display: inline-grid; }
 }
 
-/* mini sun in the header (phones and tablets): where KVNN is, and what time it is there */
+/* mini sun in the header (phones and tablets): where KVNN is */
 .minisun {
   display: inline-flex; align-items: center; gap: 0.45rem;
   margin-left: auto; padding: 0 0.25rem;
   font: 600 0.95rem/1 var(--display); font-stretch: 120%;
   font-variant-numeric: tabular-nums;
 }
-.minisun-time { display: grid; gap: 0.12rem; min-width: 3.1rem; }
-.minisun-time small { font: 600 0.66rem/1 var(--text); letter-spacing: 0.02em; opacity: 0.85; }
-.minisun-time small .m { display: none; }
-.minisun-time small, .sunrail-time small { white-space: nowrap; }
+.minisun-place { min-width: 3.6rem; font: 600 0.8rem/1 var(--text); white-space: nowrap; }
+.minisun-place .m { display: none; }
 .minisun-win {
   position: relative; width: 1.75rem; height: 1.75rem; overflow: hidden; border-radius: 50%;
   background: color-mix(in oklab, currentColor 10%, transparent);
@@ -369,19 +367,18 @@ p { margin: 0; text-wrap: pretty; }
 }
 .sunrail-sun.below i { opacity: 0.4; }
 .sunrail-sun.below::before { opacity: 0.2; }
-/* place, month and time stack beside the sun and stay inside the margin, clear of the content column */
-.sunrail-time {
+/* place and month stack beside the sun and stay inside the margin, clear of the content column */
+.sunrail-place {
   position: absolute; right: calc(100% + 0.55rem); top: 50%; translate: 0 -50%; white-space: nowrap;
   display: grid; justify-items: end; gap: 0.25rem; text-align: right;
   font: 560 0.9rem/1 var(--display); font-stretch: 120%;
   font-variant-numeric: tabular-nums;
 }
-.sunrail-time small { display: grid; justify-items: end; gap: 0.18rem; font: 600 0.68rem/1 var(--text); letter-spacing: 0.02em; }
-.sunrail-time small .m { opacity: 0.85; }
-.sunrail-time, .minisun-time { transition: opacity 0.3s var(--ease-out); }
-.sunrail-time.swap, .minisun-time.swap { opacity: 0; }
-/* over the hero the horizon line carries the place and time */
-body.on-hero .sunrail-time { opacity: 0; }
+.sunrail-place .m { font: 600 0.75rem/1 var(--text); letter-spacing: 0.02em; }
+.sunrail-place, .minisun-place { transition: opacity 0.3s var(--ease-out); }
+.sunrail-place.swap, .minisun-place.swap { opacity: 0; }
+/* over the hero the horizon line carries the place */
+body.on-hero .sunrail-place { opacity: 0; }
 
 /* ---------- sky sections ---------- */
 
@@ -392,39 +389,10 @@ body.on-hero .sunrail-time { opacity: 0; }
 }
 /* each section names its light in the markup: style="--from: var(--sea); --to: var(--sand)" */
 
-/* section head: the place-and-time stamp and the heading */
-.shead {
-  display: grid; gap: 0.25rem 2rem;
-  margin-bottom: clamp(2rem, 5vw, 3.5rem);
-}
-.stamp { display: grid; gap: 0.5rem; margin: 0; }
-.stamp-place {
-  display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.15rem 0.6rem;
-  font: 640 clamp(1.2rem, 2.3vw, 1.65rem)/1 var(--display);
-  font-stretch: 125%; letter-spacing: 0;
-}
-.stamp-place small { font: 500 0.98rem/1 var(--text); color: var(--ink-soft); letter-spacing: 0; }
-.stamp-time {
-  display: flex; align-items: center; gap: 0.9rem;
-  font: 300 clamp(3.25rem, 11vw, 6rem)/0.9 var(--display);
-  font-stretch: 140%;
-  letter-spacing: -0.035em;
-  font-variant-numeric: tabular-nums lining-nums;
-}
-.stamp-time::after {
-  content: ""; flex: 1; height: 1px; background: var(--line-strong); min-width: 2rem; max-width: 10rem;
-}
-.shead h2 {
-  font-size: clamp(2.35rem, 6.4vw, 4.4rem);
-}
+/* section head */
+.shead { margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+.shead h2 { font-size: clamp(2.35rem, 6.4vw, 4.8rem); }
 .shead .lede { max-width: 38rem; color: var(--ink-soft); margin-top: 0.9rem; font-size: 1.125rem; }
-@media (min-width: 860px) {
-  /* the heading stands on the numerals' baseline */
-  .shead { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: end; align-items: last baseline; }
-  .shead .lede { grid-column: 2; }
-}
-/* in the narrower two-column head the heading steps down so "camps & events" holds one line */
-@media (min-width: 860px) and (max-width: 1279px) { .shead h2 { font-size: clamp(2.6rem, 5.2vw, 4.4rem); } }
 
 /* ---------- hero ---------- */
 
@@ -547,70 +515,56 @@ body.on-hero .sunrail-time { opacity: 0; }
   .sheet { transition: none; }
 }
 
-/* ---------- camps timetable ---------- */
+/* ---------- camps timetable: the season on one board ---------- */
 
 .timetable { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
 .trow { border-bottom: 1px solid var(--line-strong); }
 .trow > a {
-  display: grid; gap: 0.35rem 1.25rem;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
-  padding: 1.25rem 0; text-decoration: none;
+  display: grid; gap: 0.5rem 1rem; align-items: baseline;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 1.15rem 0; text-decoration: none;
   transition: background-color 0.3s var(--ease-out);
 }
-.trow-img { grid-row: span 3; width: 5.5rem; aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; position: relative; }
-.trow-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease-out); }
-.trow-date { font: 400 1.35rem/1 var(--display); font-stretch: 125%; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; white-space: nowrap; }
-.trow-name { font: 760 1.45rem/1.05 var(--display); font-stretch: 90%; }
+.trow-date, .trow-price { font: 400 1.3rem/1.1 var(--display); font-stretch: 120%; letter-spacing: -0.02em; }
+.trow-date { white-space: nowrap; }
+.trow-date { grid-area: 1 / 1; }
+.trow-price { grid-area: 1 / 2; text-align: right; }
+.trow-price small { display: block; margin-top: 0.3rem; font: 500 0.9rem/1.2 var(--text); letter-spacing: 0; color: var(--ink-soft); }
+.trow-what { grid-column: 1 / -1; display: grid; gap: 0.3rem; }
+.trow-name { font: 760 1.5rem/1.05 var(--display); font-stretch: 90%; }
 .trow-meta { color: var(--ink-soft); font-size: 0.98rem; }
-.trow-side { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem; margin-top: 0.35rem; }
-.price { font-weight: 700; font-variant-numeric: tabular-nums; }
-.left {
-  display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 650; font-size: 0.95rem;
+.trow-seats { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
+.left { font-weight: 650; font-size: 0.95rem; }
+/* one bar per place, as on the ticket: faint is taken, solid is free */
+.seatbar {
+  --step: 6px;
+  width: calc(var(--n) * var(--step) - 2px); height: 0.8rem;
+  background: linear-gradient(90deg, color-mix(in oklab, var(--ink) 26%, transparent) calc((var(--n) - var(--free)) * var(--step) - 1px), var(--ink) 0);
+  -webkit-mask: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px var(--step));
+  mask: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px var(--step));
 }
-.left::before { content: ""; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 1.5px var(--ink); }
-.left.few::before { background: #e5532d; }
-.left.later::before { background: transparent; }
 .trow-go { display: none; }
 .trow > a:hover .trow-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
-.trow > a:hover .trow-img img { transform: scale(1.06); }
+.next .trow-name { font-size: clamp(1.9rem, 3vw, 2.2rem); }
+.next .btn { grid-column: 1 / -1; justify-self: start; margin-top: 0.4rem; }
 
-.trow.featured > a { grid-template-columns: minmax(0, 1fr); }
-.featured .trow-img { grid-row: auto; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius); margin-bottom: 0.75rem; }
-.featured .trow-side { grid-column: 1; }
-.featured .trow-name { font-size: clamp(1.9rem, 5vw, 2.8rem); }
-
-@media (min-width: 860px) {
-  .trow > a {
-    grid-template-columns: 7rem 11.75rem minmax(0, 1fr) 11rem;
-    align-items: center; padding: 1.1rem 0.75rem;
-    border-radius: 12px;
-  }
-  .trow > a:hover { background: color-mix(in oklab, var(--ink) 6%, transparent); }
-  .trow-img { grid-row: auto; width: 7rem; aspect-ratio: 3 / 2; }
-  .trow-side { grid-column: auto; flex-direction: column; align-items: flex-start; margin: 0; }
-  .trow-go { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--line-strong); }
-  .trow > a:hover .trow-go { background: var(--sun); color: var(--on-sun); box-shadow: none; }
-  .trow.featured > a {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    padding: 1.5rem 0.75rem 2rem; gap: 0.5rem 2.5rem; align-items: end;
-  }
-  .trow.featured > a { grid-template-rows: 1fr repeat(5, auto); }
-  .featured .trow-img { grid-row: 1 / -1; grid-column: 1; aspect-ratio: 16 / 10; margin: 0; }
-  .featured .trow-date { grid-row: 2; grid-column: 2; } .featured .trow-name { grid-row: 3; grid-column: 2; } .featured .trow-meta { grid-row: 4; grid-column: 2; }
-  .featured .trow-side { grid-row: 5; } .featured > a > .btn { grid-row: 6; grid-column: 2; }
-  .featured .trow-side { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; margin-top: 0.75rem; }
-  .featured .trow-go { display: none; }
-  .featured .btn { margin-top: 1rem; justify-self: start; }
-}
-.featured .btn { justify-self: start; margin-top: 0.75rem; }
-/* the table opens up with the width: the arrow joins at 1100, full-size columns at 1280 */
-@media (min-width: 860px) and (max-width: 1099px) { .trow-go { display: none; } }
-@media (min-width: 860px) and (max-width: 1279px) { .trow-date { font-size: 1.2rem; } }
-@media (min-width: 1100px) { .trow > a { grid-template-columns: 7rem 11.75rem minmax(0, 1fr) 11rem 2.75rem; } }
+/* the place label beside the sun reaches a little into the column: keep prices, buttons and arrows clear of it */
+@media (min-width: 1100px) { .trow > a { padding-right: 1.5rem; } }
 @media (min-width: 1280px) {
-  .trow > a { grid-template-columns: 9rem 13rem minmax(0, 1fr) 13rem 2.75rem; }
-  .trow-img { width: 9rem; }
+  .timetable { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content max-content max-content; column-gap: clamp(1.25rem, 2vw, 2rem); }
+  .trow, .trow > a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+  .trow > a { align-items: center; column-gap: inherit; padding-block: 1.05rem; }
+  .trow { column-gap: inherit; }
+  .trow-date, .trow-price { grid-area: auto; }
+  .trow > a:hover { background: color-mix(in oklab, var(--ink) 6%, transparent); }
+  .trow-what, .trow-seats, .next .btn { grid-column: auto; }
+  .trow-seats { display: grid; justify-items: start; }
+  .trow-go { display: grid; place-items: center; justify-self: end; width: 2.75rem; height: 2.75rem; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--line-strong); }
+  .trow > a:hover .trow-go { background: var(--sun); color: var(--on-sun); box-shadow: none; }
+  .next > a { padding-block: 1.6rem; }
+  .next .btn { margin: 0; }
 }
+@media (min-width: 1280px) { .trow-date, .trow-price { font-size: 1.5rem; } .trow-name { font-size: 1.7rem; } }
 
 /* ---------- what we do ---------- */
 
@@ -639,14 +593,14 @@ body.on-hero .sunrail-time { opacity: 0; }
 .ph { position: relative; overflow: hidden; }
 .ph-tag {
   position: absolute; left: 0.6rem; bottom: 0.6rem; z-index: 2;
-  font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.5rem; border-radius: 999px;
+  font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.5rem; border-radius: 999px;
   background: rgb(10 14 26 / 0.72); color: #fbe9c8;
 }
 
 /* ---------- team ---------- */
 
 .team { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 0.9rem; }
-.team li { display: grid; gap: 0.7rem; }
+.team li { display: grid; gap: 0.7rem; align-content: start; }
 .team figure { margin: 0; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; position: relative; box-shadow: var(--shadow-1); }
 .team img { width: 100%; height: 100%; object-fit: cover; }
 .team b { display: block; font: 740 1.2rem/1.1 var(--display); font-stretch: 92%; }
@@ -699,8 +653,8 @@ body.on-hero .sunrail-time { opacity: 0; }
 /* ---------- dawn close ---------- */
 
 .dawn { padding-bottom: 0; }
-.dawn-cta { display: grid; gap: 1.5rem; padding-bottom: clamp(4rem, 9vw, 7rem); }
-.dawn-cta h2 { font-size: clamp(2.6rem, 8vw, 5.6rem); font-stretch: 84%; font-weight: 800; max-width: 16ch; }
+.dawn-cta { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-bottom: clamp(4rem, 9vw, 7rem); }
+.dawn-cta h2 { font-size: clamp(2.6rem, 8vw, 5.6rem); font-stretch: 84%; font-weight: 800; max-width: 16ch; overflow-wrap: anywhere; }
 .dawn-cta p { font-size: 1.15rem; color: var(--ink-soft); max-width: 34rem; }
 .dawn-cta .row { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; }
 
@@ -922,9 +876,10 @@ body.on-hero .sunrail-time { opacity: 0; }
 .locked-panel .meta { color: color-mix(in oklab, #fbe9c8 80%, transparent); margin-top: 0.4rem; }
 .lock-round { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: rgb(251 233 200 / 0.14); }
 .lock-round .i { width: 1.6rem; height: 1.6rem; }
-.pw { margin-top: 1.75rem; display: grid; gap: 0.6rem; max-width: 30rem; }
+.pw { margin-top: 1.75rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.6rem; max-width: 30rem; }
 .pw label { font-weight: 650; }
 .pw-row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.pw-row > * { min-width: 0; max-width: 100%; }
 .pw input {
   flex: 1 1 12rem; min-height: 3.25rem; padding: 0 1.1rem;
   border-radius: 999px; border: 1.5px solid rgb(251 233 200 / 0.5);
@@ -1000,4 +955,12 @@ body.on-hero .sunrail-time { opacity: 0; }
   .top-tools { gap: 0; }
   .wordmark b { font-size: 1.35rem; }
   .minisun { padding: 0; gap: 0.35rem; }
+}
+@media (max-width: 359px) { .minisun-place { display: none; } }
+/* em widths follow the reader's own text size: when date and price no longer fit side by side, the price gets its own line */
+@media (max-width: 22.4em) { .trow-date, .trow-price { font-size: 1.1rem; } }
+@media (max-width: 19.9em) {
+  .trow > a { grid-template-columns: minmax(0, 1fr); }
+  .trow-date, .trow-price { grid-area: auto; text-align: left; white-space: normal; }
+  .trow-name, .next .trow-name { font-size: 1.5rem; overflow-wrap: anywhere; }
 }
