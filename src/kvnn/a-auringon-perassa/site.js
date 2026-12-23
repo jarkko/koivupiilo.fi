@@ -52,28 +52,16 @@
     applyLang(sw.dataset.lang);
   });
 
-  /* ---------- following the sun: place, local time, sun and sky ----------
-     Each section carries where KVNN is and the local light there:
-     data-place, data-time ("16.40"), data-month / data-month-en, data-elev (sun elevation, degrees)
-     and data-sky (the sky token). Between two sections in the same place and month the clock runs;
-     across a journey (Valencia to Helsinki) the label changes over at the midpoint. */
-  const sections = [...document.querySelectorAll("[data-time]")];
-  const toMin = (t) => {
-    const [h, m] = t.split(".").map(Number);
-    return h * 60 + m;
-  };
-  const fmt = (raw) => {
-    const min = Math.round(raw); // round first, so 17.59,6 reads 18.00 and never 17.60
-    const h = Math.floor(min / 60) % 24;
-    const m = min % 60;
-    const mm = String(m).padStart(2, "0");
-    return lang === "en" ? `${h}:${mm}` : `${h}.${mm}`;
-  };
+  /* ---------- following the sun: sun, sky and place ----------
+     Each section carries the sun's elevation (data-elev, degrees) and its sky token (data-sky).
+     data-place and data-month mark only what really happens in that place and month (a camp, an album);
+     the label beside the sun names the one at mid-screen and stays empty everywhere else. */
+  const sections = [...document.querySelectorAll("[data-elev]")];
+  const places = [...document.querySelectorAll("[data-place]")];
   const month = (el) => (lang === "en" ? el.dataset.monthEn : el.dataset.month) || "";
   const place = (el) => (lang === "en" && el.dataset.placeEn) || el.dataset.place;
-  // where an anchor jump parks a section: the stamp on screen and the clock must then agree
+  // where an anchor jump parks a section under the header
   const PARK = parseFloat(getComputedStyle(root).scrollPaddingTop) || 80;
-  const sameStop = (a, b) => b && a.dataset.place === b.dataset.place && a.dataset.month === b.dataset.month;
 
   const hex = (h) => h.trim().replace("#", "").match(/../g).map((x) => parseInt(x, 16));
   const mix = (a, b, t) => {
@@ -91,10 +79,10 @@
 
   const rail = document.querySelector(".sunrail");
   const railSun = rail?.querySelector(".sunrail-sun");
-  const railTime = rail?.querySelector(".sunrail-time");
+  const railPlace = rail?.querySelector(".sunrail-place");
   const mini = document.querySelector(".minisun");
   const miniDisc = mini?.querySelector(".minisun-disc");
-  const miniTime = mini?.querySelector(".minisun-time");
+  const miniPlace = mini?.querySelector(".minisun-place");
   const top = document.querySelector(".top");
   const hero = document.querySelector(".hero");
 
@@ -113,8 +101,7 @@
     const skyA = skyOf(sections[s]), skyB = sections[s + 1] ? skyOf(sections[s + 1]) : skyA;
     if (skyA && skyB) root.style.setProperty("--sky-now", mix(skyA, skyB, clamp01((probe - tops[s]) / Math.max(1, sEnd - tops[s]))));
 
-    // the clock is judged where a section parks under the header, so it reads exactly what the
-    // stamp on screen says: 16.40 at the top of the page, 17.30 after a jump to #leirit
+    // the sun is judged where a section parks under the header
     const maxY = Math.max(0, root.scrollHeight - innerHeight);
     const park = tops.map((t, k) => (k === 0 ? 0 : Math.min(Math.max(0, t - PARK), maxY)));
     let i = 0;
@@ -122,28 +109,23 @@
     const a = sections[i], b = sections[i + 1];
     const f = b ? clamp01((scrollY - park[i]) / Math.max(1, park[i + 1] - park[i])) : 0;
 
-    // the clock runs within one place; a journey switches place and time when the next stamp arrives
-    let at = a, min = toMin(a.dataset.time);
-    if (sameStop(a, b)) {
-      let mb = toMin(b.dataset.time);
-      if (mb < min) mb += 1440; // past midnight in Helsinki
-      min = min + (mb - min) * f;
-    } else if (b && tops[i + 1] - scrollY <= innerHeight * 0.5) {
-      at = b; min = toMin(b.dataset.time); // the next stop's stamp has reached mid-screen
-    }
     const ea = Number(a.dataset.elev || 0), eb = b ? Number(b.dataset.elev || 0) : ea;
     const e = ea + (eb - ea) * f; // degrees
     // square-root scale: the golden hours near the horizon get most of the travel
     const lift = (e >= 0 ? 1 : -1) * Math.sqrt(Math.min(1, Math.abs(e) / 32));
-    const label = `<small><span class="p">${place(at)}</span><span class="m">${month(at)}</span></small>${fmt(min)}`;
+    const mid = innerHeight * 0.45;
+    const at = places.filter((el) => {
+      const r = el.getBoundingClientRect();
+      return r.top <= mid && r.bottom > mid;
+    }).pop();
+    const label = at ? `<span class="p">${place(at)}</span><span class="m">${month(at)}</span>` : "";
     const setLabel = (el) => {
-      if (el.innerHTML === label) return;
-      const placeChanged = el.dataset.stop !== at.dataset.place + month(at);
-      el.dataset.stop = at.dataset.place + month(at);
-      if (placeChanged && el.innerHTML && !reduce.matches) {
-        el.classList.add("swap");
-        setTimeout(() => { el.innerHTML = label; el.classList.remove("swap"); }, 160);
-      } else el.innerHTML = label;
+      if (el.nextLabel === label) return;
+      const first = el.nextLabel === undefined;
+      el.nextLabel = label;
+      if (first || reduce.matches) { el.innerHTML = label; return; }
+      el.classList.add("swap");
+      setTimeout(() => { el.innerHTML = el.nextLabel; el.classList.remove("swap"); }, 160);
     };
     if (rail && railSun) {
       const h = rail.clientHeight, horizon = h * 0.64;
@@ -151,13 +133,13 @@
       railSun.style.setProperty("--sun-y", Math.min(h - 28, Math.max(0, y - 14)) + "px");
       railSun.classList.toggle("below", e < 0);
       rail.style.setProperty("--glow", String(Math.max(0.25, 1 - Math.abs(e) / 10)));
-      setLabel(railTime);
+      setLabel(railPlace);
     }
     if (mini && miniDisc) {
       const y = 11 - lift * 15; // px within a 28px window, horizon at ~17px
       miniDisc.style.setProperty("--mini-y", Math.max(-4, Math.min(24, y)) + "px");
       miniDisc.classList.toggle("below", e < 0);
-      setLabel(miniTime);
+      setLabel(miniPlace);
     }
 
     if (top) {
