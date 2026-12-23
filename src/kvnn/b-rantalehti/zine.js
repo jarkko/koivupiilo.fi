@@ -38,8 +38,13 @@
   /* ---------- Header over the cover ---------- */
   var mast = document.querySelector(".mast");
   if (mast && document.body.classList.contains("on-cover")) {
-    var cover = document.querySelector(".cover");
-    var onScroll = function () { mast.classList.toggle("is-solid", window.scrollY > cover.offsetHeight - 72); };
+    var big = document.querySelector(".cover .mh");
+    var onScroll = function () { 
+      /* solid as soon as the cover moves, so nothing on it slides under a clear bar;
+         the small mark arrives once the big masthead has gone */
+      mast.classList.toggle("is-solid", window.scrollY > 4);
+      mast.classList.toggle("has-mark", big.getBoundingClientRect().bottom < mast.offsetHeight);
+    };
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     onScroll();
@@ -108,14 +113,7 @@
   document.querySelectorAll("[data-seats]").forEach(function (el) {
     var v = el.getAttribute("data-seats").split("/");
     var free = +v[0], total = +v[1], html = "";
-    if (el.classList.contains("compact")) {
-      /* coupons: one row, the free places plus a count of the taken ones */
-      for (var k = 0; k < free; k++) html += "<i></i>";
-      var taken = total - free;
-      if (taken) html += '<span class="taken"><span data-l="fi">+' + taken + ' varattu</span><span data-l="en">+' + taken + " taken</span></span>";
-    } else {
-      for (var i = 0; i < total; i++) html += i < total - free ? '<i class="t"></i>' : "<i></i>";
-    }
+    for (var i = 0; i < total; i++) html += i < total - free ? '<i class="t"></i>' : "<i></i>";
     el.innerHTML = html;
   });
 

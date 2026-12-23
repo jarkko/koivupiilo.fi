@@ -4,9 +4,9 @@ All imagery is free-licensed stock used as **placeholders** and labeled on the p
 
 How the files were made:
 
-- `photos/*-800.webp` (grid) and `photos/*-1800.webp` (viewer): the stock photo, resized, in full colour. Only the gallery and the gallery teaser show colour.
-- `riso/*-ht.webp`: the same photo (some cropped), greyscale, levels/gamma/sigmoidal contrast adjusted (some with a light base tint), converted to a 6 px ordered-dither halftone, 1-bit, lossless WebP. The page prints it in teal (dark mode: aqua ink on black stock, so the light parts of the photo glow).
-- `riso/*-tone.webp`: the same crop in greyscale, used as the pink tint plate (dark mode: inverted and thresholded, so pink lands on the subject's shadows).
+- `photos/*-800.webp` (grid) and `photos/*-1800.webp` (viewer): the stock photo, resized, in full colour. The gallery, the camp photos and the team portraits show colour; the cover, section openers and album covers are printed.
+- `riso/*-ht.webp`: the same photo (some cropped), greyscale, levels/gamma/sigmoidal contrast adjusted (some with a light base tint), converted to a 6 px ordered-dither halftone, 1-bit, lossless WebP. The page prints it in teal on paper, in light and dark mode alike.
+- `riso/*-tone.webp`: the same crop in greyscale, used as the pink tint plate.
 - `video/cover*.mp4`: the drone clip, trimmed to an 8 s cross-faded loop, H.264, no audio (1280×720 ≈1.1 MB, portrait 540×960 ≈0.63 MB). The page prints it into the teal cover with CSS.
 - `video/cover-poster*.webp`: a frame of the clip, greyscale.
 - Shop garments (tee, hoodie, cap) are inline SVG drawings made for the mockup, printed like the photos (teal plate, off-register pink plate, halftone shading), no source photo.
@@ -33,5 +33,9 @@ How the files were made:
 | photos/spike-block-* | https://unsplash.com/photos/a-couple-of-men-playing-a-game-of-volleyball-kJqoqKDQhwM | Stephen Han | Unsplash License |
 | photos/ball-on-sand-* | https://unsplash.com/photos/yellow-and-white-volleyball-on-brown-sand-during-daytime-VDkRsT649C0 | Miguel Teirlinck | Unsplash License |
 | photos/reach-ball-*, riso/aino-* (sample portrait for "Aino Lehtinen") | https://unsplash.com/photos/a-woman-reaching-up-to-hit-a-volleyball-0xFEL_vDU5I | Junior REIS | Unsplash License |
+| photos/portrait-aino-reis-800 (sample portrait for "Aino Lehtinen") | https://unsplash.com/photos/a-young-woman-holding-a-volleyball-on-a-beach-Ey_gAr6cd3g | Junior REIS | Unsplash License |
+| photos/portrait-laura-reis-800 (sample portrait for "Laura Virtanen") | https://unsplash.com/photos/a-woman-standing-in-front-of-a-volleyball-net-qD1WtoyAEbg | Junior REIS | Unsplash License |
+| photos/portrait-mikko-lifephotography-800 (sample portrait for "Mikko Saarinen") | https://unsplash.com/photos/man-holding-ball-GCrBq6iaYdk | Lifephotography | Unsplash License |
+| photos/portrait-joonas-kalligas-800 (sample portrait for "Joonas Heikkilä") | https://unsplash.com/photos/man-playing-volleyball-at-daytime-Ky74LRFzhtk | Alex Kalligas | Unsplash License |
 
 Licenses: Pexels License https://www.pexels.com/license/ · Unsplash License https://unsplash.com/license

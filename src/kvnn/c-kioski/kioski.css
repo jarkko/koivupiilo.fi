@@ -126,7 +126,7 @@ html { scrollbar-color: var(--paint) var(--enamel-2); }
 .k-mnav { display: none; }
 
 @media (max-width: 1100px) { .k-season { display: none; } }
-@media (max-width: 900px) {
+@media (max-width: 1020px) {
   .k-nav { display: none; }
   .k-menu-btn { display: grid; }
   .k-fascia-in { gap: 6px; min-height: 60px; }
@@ -654,7 +654,7 @@ img { height: auto; }
   background: var(--badge); color: #0d6e50; padding: 8px 12px 7px; border-radius: 2px;
   box-shadow: inset 0 0 0 2px #0d6e50, inset 0 0 0 4px var(--badge), inset 0 0 0 5px #0d6e50;
 }
-@media (max-width: 900px) { .k-fascia-in { min-height: 64px; } .k-logo b { font-size: 30px; } }
+@media (max-width: 1020px) { .k-fascia-in { min-height: 64px; } .k-logo b { font-size: 30px; } }
 html { scroll-padding-top: 96px; }
 /* hero seams: plank joints only at the wall edges, never through the headline */
 .k-front::before { background: none; }
@@ -817,7 +817,7 @@ html { scroll-padding-top: 96px; }
 /* ===== publish review: measured fixes ===== */
 /* focus ring takes the text colour of the surface it sits on (pink failed 3:1 on paint and enamel) */
 :root { --focus: var(--ink); --hdr: 84px; }
-@media (max-width: 900px) { :root { --hdr: 64px; } }
+@media (max-width: 1020px) { :root { --hdr: 64px; } }
 .k-fascia, .k-front, .k-sec--paint, .k-plank { --focus: var(--on-paint); }
 .k-board { --focus: var(--letter); }
 .k-sill, .k-plate { --focus: var(--steel-ink); }
@@ -884,24 +884,17 @@ p, dd, li, .k-row-meta, .k-plank-text, .k-pkg-inc, .k-board-foot, .k-sill-note {
   #leirit .k-row--top .k-row-meta { grid-row: 3; }
 }
 
-/* hero on desktop: the buy button stays in the first viewport on a laptop, and the kiosk wall
-   runs down under the counter to the foot of the board */
+/* hero on desktop: the buy button stays in the first viewport on a laptop, and the hatch
+   follows down beside the board */
 @media (min-width: 961px) {
   .k-front-grid { align-items: stretch; }
   .k-front-main { display: flex; flex-direction: column; }
-  .k-front-main .k-hatch { flex: 1 1 auto; display: flex; flex-direction: column; }
+  .k-front-main .k-hatch { position: sticky; top: 112px; display: flex; flex-direction: column; }
   .k-front-main .k-hatch::before { flex: none; }
   /* full width always: cap the height instead of letting aspect-ratio + max-height narrow the window */
   .k-front-main .k-hatch { container-type: inline-size; }
   .k-front-main .k-window { flex: none; width: 100%; aspect-ratio: auto; height: min(56.25cqi, max(220px, calc(100svh - 540px))); }
   .k-front-main .k-sill { flex: none; }
-  .k-front-main .k-hatch::after {
-    content: ""; flex: 1 1 0; min-height: 0;
-    background:
-      linear-gradient(180deg, rgba(0,0,0,.2), rgba(0,0,0,0) 20px),
-      repeating-linear-gradient(90deg, transparent 0 calc(12.5% - 2px), rgba(0,0,0,.14) calc(12.5% - 2px) 12.5%);
-    box-shadow: inset 0 -6px 0 var(--paint-deep);
-  }
 }
 
 /* gallery teaser: captions always stacked; the big print runs the full height of the pair beside it */
@@ -937,3 +930,5 @@ p, dd, li, .k-row-meta, .k-plank-text, .k-pkg-inc, .k-board-foot, .k-sill-note {
 /* viewer: counter over the album name, never a ragged two-line wrap */
 .kv-top > div { display: grid; min-width: 0; }
 .kv-title { margin-left: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* the longest button label fits a 320px screen */
+@media (max-width: 339px) { .k-btn--ink { padding-inline: 12px; } }
